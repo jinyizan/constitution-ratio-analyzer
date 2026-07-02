@@ -1,3 +1,4 @@
 *.csv
 .omc/
 .obsidian/
+__pycache__/

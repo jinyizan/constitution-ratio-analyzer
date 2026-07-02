@@ -152,10 +152,8 @@
   table.data-table td[tabindex] { cursor: default; }
   table.data-table td[tabindex]:hover,
   table.data-table td[tabindex]:focus-visible { background: var(--gridline); outline: none; }
+  table.data-table td.zero-cell { color: var(--text-muted); }
 
-  .sources { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--gridline); }
-  .sources ul { margin: 0; padding-left: 18px; }
-  .sources li { color: var(--text-muted); font-size: 12px; line-height: 1.7; }
 </style>
 </head>
 <body>
@@ -187,16 +185,6 @@
     </div>
     <div id="chart-view"></div>
     <div id="table-view" hidden></div>
-  </div>
-
-  <div class="sources">
-    <ul>
-      <li>이제마: 《동의수세보원》, 《동의수세보원사상초본권》</li>
-      <li>원지상: 《동의사상신편》</li>
-      <li>김주: 《성리임상론》</li>
-      <li>손영석: 《사상약물방제대전》</li>
-      <li>류주열: 《새로쓴사상의학(개정판)》</li>
-    </ul>
   </div>
 
   <div id="tooltip" role="tooltip"></div>
@@ -400,6 +388,7 @@ function renderTable(byDoctor) {
     for (const c of CATEGORIES) {
       const td = document.createElement("td");
       td.textContent = r.total > 0 ? `${formatDetail(r, c)} (${r.percentages[c]}%)` : "-";
+      if (r.total > 0 && r.counts[c] === 0) td.classList.add("zero-cell");
       if (r.herbs[c].length > 0) {
         td.tabIndex = 0;
         attachTooltip(td, doctor, c, formatDetail(r, c), r.percentages[c], r.herbs[c]);

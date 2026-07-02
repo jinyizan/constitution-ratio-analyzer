@@ -137,6 +137,7 @@
   table.data-table td[tabindex] { cursor: default; }
   table.data-table td[tabindex]:hover,
   table.data-table td[tabindex]:focus-visible { background: var(--gridline); outline: none; }
+  table.data-table td.zero-cell { color: var(--text-muted); }
 </style>
 </head>
 <body>
@@ -353,6 +354,7 @@ function renderTable(byDoctor) {
     for (const c of CATEGORIES) {
       const td = document.createElement("td");
       td.textContent = r.total > 0 ? `${formatDetail(r, c)} (${r.percentages[c]}%)` : "-";
+      if (r.total > 0 && r.counts[c] === 0) td.classList.add("zero-cell");
       if (r.herbs[c].length > 0) {
         td.tabIndex = 0;
         attachTooltip(td, doctor, c, formatDetail(r, c), r.percentages[c], r.herbs[c]);

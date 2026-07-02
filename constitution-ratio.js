@@ -23,6 +23,14 @@ function formulaHasDosage(formula) {
   });
 }
 
+// 소수 덧셈에서 생기는 이진 부동소수점 표현 오차를 제거한다
+// (예: 3.75+3.75+1.88 계산 시 9.379999999999999가 되는 문제).
+// 실제 약재 용량 데이터는 소수점 6자리보다 훨씬 낮은 정밀도이므로, 1e-6 단위로
+// 반올림해도 진짜 값(정수든, 소수점 3자리든)은 그대로 보존되고 노이즈만 사라진다.
+function roundGrams(value) {
+  return Math.round(value * 1e6) / 1e6;
+}
+
 // db: herb-db.json 파싱 결과, formulaName: formulas[].name
 // opts.weighted: true면 본초 개수 대신 약재량(g)으로 가중 계산 (해당 처방에 grams가 모두 있어야 함)
 // 반환: { [의가]: { herbs, counts, weight, total, percentages, weighted } } | null
@@ -45,10 +53,13 @@ function calcConstitutionRatio(db, formulaName, opts = {}) {
       herbs[constitution].push(name);
       weight[constitution] += weighted ? grams : 1;
     }
+    for (const cat of CATEGORIES) {
+      weight[cat] = roundGrams(weight[cat]);
+    }
 
-    const total = weighted
-      ? entries.reduce((sum, e) => sum + e.grams, 0)
-      : entries.length;
+    const total = roundGrams(
+      weighted ? entries.reduce((sum, e) => sum + e.grams, 0) : entries.length
+    );
     const counts = {};
     const percentages = {};
     for (const cat of CATEGORIES) {
@@ -103,18 +114,28 @@ if (typeof require !== "undefined" && require.main === module) {
     }
   }
 
-  // 약재량이 있는 처방 하나를 찾아 가중 계산도 합계가 맞는지 검증
-  const dosedFormula = db.formulas.find((f) => formulaHasDosage(f));
-  if (dosedFormula) {
-    const key = dosedFormula.displayName || dosedFormula.name;
-    const weighted = calcConstitutionRatio(db, key, { weighted: true });
-    for (const doctor of DOCTORS) {
-      const r = weighted[doctor];
-      assert.strictEqual(r.weighted, true, `${key}/${doctor}: weighted 플래그`);
-      const weightSum = CATEGORIES.reduce((s, c) => s + r.weight[c], 0);
-      assert.strictEqual(weightSum, r.total, `${key}/${doctor}: 가중치 합계 불일치`);
+  // 약재량이 있는 처방 전부에 대해 가중 계산 합계와 표시값에 부동소수점 노이즈가
+  // 없는지 검증한다. weightSum은 이미 반올림된 카테고리별 값을 다시 더한 것이라
+  // 재합산 과정에서 1e-6 미만의 새 오차가 생길 수 있으므로 엡실론 허용 비교를 쓴다.
+  const dosedFormulas = db.formulas.filter((f) => formulaHasDosage(f));
+  if (dosedFormulas.length > 0) {
+    for (const f of dosedFormulas) {
+      const key = f.displayName || f.name;
+      const weighted = calcConstitutionRatio(db, key, { weighted: true });
+      for (const doctor of DOCTORS) {
+        const r = weighted[doctor];
+        assert.strictEqual(r.weighted, true, `${key}/${doctor}: weighted 플래그`);
+        for (const c of CATEGORIES) {
+          assert(String(r.weight[c]).length <= 10, `${key}/${doctor}/${c}: 부동소수점 노이즈 (${r.weight[c]})`);
+        }
+        assert(String(r.total).length <= 10, `${key}/${doctor}: total에 부동소수점 노이즈 (${r.total})`);
+        const weightSum = CATEGORIES.reduce((s, c) => s + r.weight[c], 0);
+        assert(Math.abs(weightSum - r.total) < 1e-6, `${key}/${doctor}: 가중치 합계 불일치 (${weightSum} vs ${r.total})`);
+      }
     }
-    console.log(`가중치 검증에 사용된 처방: ${key} (총 ${weighted["이제마"].total}g)`);
+    const sample = dosedFormulas[0].displayName || dosedFormulas[0].name;
+    const sampleRatio = calcConstitutionRatio(db, sample, { weighted: true });
+    console.log(`가중치 검증: 약재량 있는 처방 ${dosedFormulas.length}개 전수 통과 (예시: ${sample}, 총 ${sampleRatio["이제마"].total}g)`);
   } else {
     console.log("경고: 약재량(g) 데이터가 있는 처방이 하나도 없음 - 가중치 로직 미검증");
   }

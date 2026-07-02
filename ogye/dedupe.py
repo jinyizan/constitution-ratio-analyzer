@@ -60,6 +60,17 @@ def _assign_tags(subgroups):
         for sg in untagged:
             sg["tag"] = _diff_tag_by_dose(mode_dose, sg["herbs"])
 
+    # 용량 차이로도 못 가른(둘 다 tag=None인) 완전 동률이 남으면, "용량 정보가 아예 없는" 항목과
+    # "있는" 항목으로 최후 구분한다 - 책마다 용량을 명시하거나 각등분/공란으로 남기는 실제 사례
+    # (예: 사군자탕)에서 발생. 한쪽에만 용량 정보가 있을 때만 적용한다(둘 다 없으면 구분할 정보 자체가 없음).
+    still_tied = [sg for sg in untagged if sg["tag"] is None]
+    if len(still_tied) > 1:
+        no_dose = [sg for sg in still_tied if not any(h["grams"] is not None for h in sg["herbs"])]
+        has_dose = [sg for sg in still_tied if any(h["grams"] is not None for h in sg["herbs"])]
+        if no_dose and has_dose:
+            for sg in no_dose:
+                sg["tag"] = "용량미상"
+
     # 같은 태그가 여러 항목에 붙으면(예: 감초 용량만 다른 두 변형이 둘 다 "계지"로 구분되는 경우)
     # 순번을 덧붙여 구분한다. tag가 None인 항목(용량 정보 자체가 없어 끝까지 구분 못한 변형)은 그대로 둔다.
     by_tag = defaultdict(list)

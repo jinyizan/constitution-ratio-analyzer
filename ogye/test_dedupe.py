@@ -69,6 +69,22 @@ class TestDedupeFormulas(unittest.TestCase):
         self.assertEqual(len(result), 5)
         self.assertIn("생맥산(부자·산수유)", display_names)
 
+    def test_dose_present_vs_dose_missing_variants_get_distinct_tags(self):
+        # 실제 교과서 데이터에서 발견된 사례(사군자탕): 한 책은 용량을 명시하고 다른 책은
+        # 전혀 명시하지 않으면(각등분), 용량 차이 계산이 아예 불가능해 둘 다 tag=None으로
+        # 조용히 충돌해서는 안 된다.
+        records = [
+            {"name": "사군자탕", "source": "간계내과학",
+             "herbs": [{"name": "인삼", "grams": 4.7, "unit": "g"}, {"name": "백출", "grams": 4.7, "unit": "g"},
+                       {"name": "복령", "grams": 4.7, "unit": "g"}, {"name": "감초", "grams": 4.7, "unit": "g"}]},
+            {"name": "사군자탕", "source": "비계내과학",
+             "herbs": [{"name": "인삼", "grams": None, "unit": "각등분"}, {"name": "백출", "grams": None, "unit": "각등분"},
+                       {"name": "복령", "grams": None, "unit": "각등분"}, {"name": "감초", "grams": None, "unit": "각등분"}]},
+        ]
+        result = dedupe_formulas(records)
+        display_names = sorted(r["displayName"] for r in result)
+        self.assertEqual(display_names, ["사군자탕", "사군자탕(용량미상)"])
+
 
 class TestAssignTagsCollision(unittest.TestCase):
     def test_collision_gets_circled_suffix(self):

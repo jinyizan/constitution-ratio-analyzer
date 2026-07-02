@@ -47,6 +47,28 @@ class TestDedupeFormulas(unittest.TestCase):
         display_names = sorted(r["displayName"] for r in result)
         self.assertEqual(display_names, ["이중탕", "이중탕(인삼9g)"])
 
+    def test_mixed_name_and_dose_variants_all_get_distinct_tags(self):
+        # 실제 교과서 데이터에서 발견된 사례(생맥산): 이름이 다른 변형(부자/산수유 추가)이 하나
+        # 섞여 있으면, 나머지 이름은 같고 용량만 다른 변형들이 전부 태그 없이 뭉쳐버리면 안 된다.
+        records = [
+            {"name": "생맥산", "source": "간계내과학",
+             "herbs": [{"name": "맥문동", "grams": 7.5, "unit": "g"}, {"name": "인삼", "grams": 3.75, "unit": "g"}, {"name": "오미자", "grams": 3.75, "unit": "g"}]},
+            {"name": "생맥산", "source": "심계내과학",
+             "herbs": [{"name": "맥문동", "grams": 8.0, "unit": "g"}, {"name": "인삼", "grams": 4.0, "unit": "g"}, {"name": "오미자", "grams": 4.0, "unit": "g"}]},
+            {"name": "생맥산", "source": "폐계내과학",
+             "herbs": [{"name": "맥문동", "grams": None, "unit": ""}, {"name": "인삼", "grams": None, "unit": ""}, {"name": "오미자", "grams": None, "unit": ""}]},
+            {"name": "생맥산", "source": "폐계내과학",
+             "herbs": [{"name": "오미자", "grams": 8.0, "unit": "g"}, {"name": "맥문동", "grams": 4.0, "unit": "g"}, {"name": "인삼", "grams": 4.0, "unit": "g"}]},
+            {"name": "생맥산", "source": "폐계내과학",
+             "herbs": [{"name": "맥문동", "grams": 8.0, "unit": "g"}, {"name": "인삼", "grams": 4.0, "unit": "g"}, {"name": "오미자", "grams": 4.0, "unit": "g"},
+                       {"name": "부자", "grams": None, "unit": ""}, {"name": "산수유", "grams": None, "unit": ""}]},
+        ]
+        result = dedupe_formulas(records)
+        display_names = [r["displayName"] for r in result]
+        self.assertEqual(len(display_names), len(set(display_names)), f"duplicate display names: {display_names}")
+        self.assertEqual(len(result), 5)
+        self.assertIn("생맥산(부자·산수유)", display_names)
+
 
 class TestAssignTagsCollision(unittest.TestCase):
     def test_collision_gets_circled_suffix(self):

@@ -356,7 +356,15 @@ def _diff_tag_by_dose(mode_dose, herbs):
 
 
 def _assign_tags(subgroups):
-    """subgroups: [{"herbs": [...]}, ...]. 각 항목에 "tag" 키를 채워 넣는다(제자리 수정)."""
+    """subgroups: [{"herbs": [...]}, ...]. 각 항목에 "tag" 키를 채워 넣는다(제자리 수정).
+
+    이름 차이 태그를 먼저 전 항목에 매긴 뒤, 이름 차이가 없는(= core와 동일한) 항목들끼리만
+    따로 용량 차이로 재구분한다. 전체를 "이름 차이가 하나라도 있으면 용량 비교를 아예 건너뛴다"는
+    전역 플래그로 게이팅하면, 이름이 다른 변형과 이름이 같은(용량만 다른) 변형이 한 그룹에 섞일 때
+    후자끼리 전부 tag=None이 되어 서로 구분 안 된 채 조용히 충돌한다(실제 교과서 데이터의 "생맥산"
+    사례에서 관찰됨: 부자·산수유가 추가된 변형 때문에 나머지 4개의 용량-차이 변형이 전부 태그 없이
+    "생맥산"으로 뭉쳐버림). 이름 차이 유무를 "이름이 같은 항목들끼리의" 지역적 판단으로 바꿔 해결한다.
+    """
     if len(subgroups) == 1:
         subgroups[0]["tag"] = None
         return
@@ -364,26 +372,34 @@ def _assign_tags(subgroups):
     name_sets = [set(h["name"] for h in sg["herbs"]) for sg in subgroups]
     core_names = set.intersection(*name_sets)
 
-    any_name_diff = False
     for sg in subgroups:
-        tag = _diff_tag_by_name(core_names, sg["herbs"])
-        sg["tag"] = tag
-        if tag:
-            any_name_diff = True
+        sg["tag"] = _diff_tag_by_name(core_names, sg["herbs"])
 
-    if not any_name_diff:
-        # 본초 구성(이름)은 같고 용량만 다름 - 본초별 최빈 용량과 가장 차이나는 항목을 태그로 사용
+    # 이름 차이로 구분되지 않은(core와 동일한 이름 구성) 항목이 둘 이상이면, 그들끼리만 용량 차이로 재구분
+    untagged = [sg for sg in subgroups if sg["tag"] is None]
+    if len(untagged) > 1:
         dose_lists = defaultdict(list)
-        for sg in subgroups:
+        for sg in untagged:
             for h in sg["herbs"]:
                 if h["grams"] is not None:
                     dose_lists[h["name"]].append(h["grams"])
         mode_dose = {name: Counter(doses).most_common(1)[0][0] for name, doses in dose_lists.items()}
-        for sg in subgroups:
+        for sg in untagged:
             sg["tag"] = _diff_tag_by_dose(mode_dose, sg["herbs"])
 
+    # 용량 차이로도 못 가른(둘 다 tag=None인) 완전 동률이 남으면, "용량 정보가 아예 없는" 항목과
+    # "있는" 항목으로 최후 구분한다 - 책마다 용량을 명시하거나 각등분/공란으로 남기는 실제 사례
+    # (예: 사군자탕)에서 발생. 한쪽에만 용량 정보가 있을 때만 적용한다(둘 다 없으면 구분할 정보 자체가 없음).
+    still_tied = [sg for sg in untagged if sg["tag"] is None]
+    if len(still_tied) > 1:
+        no_dose = [sg for sg in still_tied if not any(h["grams"] is not None for h in sg["herbs"])]
+        has_dose = [sg for sg in still_tied if any(h["grams"] is not None for h in sg["herbs"])]
+        if no_dose and has_dose:
+            for sg in no_dose:
+                sg["tag"] = "용량미상"
+
     # 같은 태그가 여러 항목에 붙으면(예: 감초 용량만 다른 두 변형이 둘 다 "계지"로 구분되는 경우)
-    # 순번을 덧붙여 구분한다. tag가 None인 항목(용량까지 완전히 대표값인 변형)은 그대로 둔다.
+    # 순번을 덧붙여 구분한다. tag가 None인 항목(용량 정보 자체가 없어 끝까지 구분 못한 변형)은 그대로 둔다.
     by_tag = defaultdict(list)
     for sg in subgroups:
         by_tag[sg["tag"]].append(sg)

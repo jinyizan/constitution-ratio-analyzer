@@ -30,13 +30,15 @@ class TestLoadTextbookFormulas(unittest.TestCase):
             writer.writerow(_row("FO3", "모모탕", "백주", "0.5", "L"))
             writer.writerow(_row("FO4", "모모산", "사향", "", "소량"))
             writer.writerow(_row("FO5", "모모환", "생강", "3", "개"))
+            writer.writerow(_row("FO6", "모모탕2", "두시", "1", "合"))
+            writer.writerow(_row("FO7", "모모산2", "저대장", "60-100", "cm"))
 
     def tearDown(self):
         os.remove(self.path)
 
     def test_filters_blank_herb_rows_and_groups_by_id(self):
         result = load_textbook_formulas(self.path, "간계내과학")
-        self.assertEqual(len(result), 5)
+        self.assertEqual(len(result), 7)
         self.assertEqual(result[0]["id"], "FO1")
         self.assertEqual(result[0]["name"], "계지탕")
         self.assertEqual(result[0]["source"], "간계내과학")
@@ -63,10 +65,22 @@ class TestLoadTextbookFormulas(unittest.TestCase):
             {"name": "사향", "grams": 0.0, "unit": "소량", "amount": None},
         ])
 
-    def test_count_unit_keeps_amount_but_no_grams(self):
+    def test_count_unit_counts_as_zero_grams_but_keeps_amount(self):
         result = load_textbook_formulas(self.path, "간계내과학")
         self.assertEqual(result[4]["herbs"], [
-            {"name": "생강", "grams": None, "unit": "개", "amount": "3"},
+            {"name": "생강", "grams": 0.0, "unit": "개", "amount": "3"},
+        ])
+
+    def test_hap_unit_counts_as_zero_grams_but_keeps_amount(self):
+        result = load_textbook_formulas(self.path, "간계내과학")
+        self.assertEqual(result[5]["herbs"], [
+            {"name": "두시", "grams": 0.0, "unit": "合", "amount": "1"},
+        ])
+
+    def test_cm_unit_counts_as_zero_grams_but_keeps_amount(self):
+        result = load_textbook_formulas(self.path, "간계내과학")
+        self.assertEqual(result[6]["herbs"], [
+            {"name": "저대장", "grams": 0.0, "unit": "cm", "amount": "60-100"},
         ])
 
 

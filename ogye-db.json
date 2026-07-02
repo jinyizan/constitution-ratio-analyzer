@@ -13280,7 +13280,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -13397,7 +13397,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "6"
         }
@@ -13514,13 +13514,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -13625,7 +13625,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -13766,13 +13766,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -13907,13 +13907,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -14000,13 +14000,13 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -14070,13 +14070,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -14287,7 +14287,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -14344,13 +14344,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -14414,13 +14414,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -14519,7 +14519,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -14813,7 +14813,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -14906,13 +14906,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -15056,13 +15056,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -15155,13 +15155,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -15242,13 +15242,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -15329,13 +15329,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -15404,7 +15404,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -15500,7 +15500,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         }
@@ -15563,7 +15563,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -15608,7 +15608,7 @@
         },
         {
           "name": "두시",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "1"
         }
@@ -16863,7 +16863,7 @@
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -17284,13 +17284,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -17575,7 +17575,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -17620,7 +17620,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "12"
         }
@@ -17655,13 +17655,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -17694,13 +17694,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -18135,7 +18135,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -18210,7 +18210,7 @@
         },
         {
           "name": "나미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "50"
         }
@@ -18537,7 +18537,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -18871,7 +18871,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -19144,13 +19144,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -19208,13 +19208,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -19368,19 +19368,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -19524,19 +19524,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -19605,19 +19605,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -19807,7 +19807,7 @@
         },
         {
           "name": "파두",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -19870,7 +19870,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -19934,7 +19934,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -20054,7 +20054,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -20131,13 +20131,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -20281,13 +20281,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -20362,13 +20362,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -20443,13 +20443,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -20607,7 +20607,7 @@
         },
         {
           "name": "부자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -20772,7 +20772,7 @@
         },
         {
           "name": "부자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
@@ -20925,13 +20925,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -21420,13 +21420,13 @@
         },
         {
           "name": "건강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -21537,13 +21537,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -22251,7 +22251,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -22578,7 +22578,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -22913,7 +22913,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -22952,7 +22952,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -23024,7 +23024,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -23111,13 +23111,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "도인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -23498,13 +23498,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -23711,7 +23711,7 @@
       "herbs": [
         {
           "name": "오공",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -23804,13 +23804,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -23958,7 +23958,7 @@
       "herbs": [
         {
           "name": "자하거",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
@@ -24240,13 +24240,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -24366,7 +24366,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -24513,7 +24513,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -24645,19 +24645,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -24795,7 +24795,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -24879,19 +24879,19 @@
         },
         {
           "name": "행인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -24957,19 +24957,19 @@
         },
         {
           "name": "행인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -25002,13 +25002,13 @@
         },
         {
           "name": "행인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -25299,7 +25299,7 @@
         },
         {
           "name": "석고",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -25455,7 +25455,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -25749,7 +25749,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -26064,7 +26064,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -26281,7 +26281,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "15"
         }
@@ -26338,7 +26338,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "15"
         }
@@ -26395,7 +26395,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "16"
         }
@@ -26607,7 +26607,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -26760,7 +26760,7 @@
         },
         {
           "name": "도인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
@@ -27030,13 +27030,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -27117,13 +27117,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -27279,7 +27279,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -27618,7 +27618,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -27735,7 +27735,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -27822,13 +27822,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -28206,7 +28206,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "9"
         },
@@ -28803,13 +28803,13 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -29442,7 +29442,7 @@
       "herbs": [
         {
           "name": "자하거",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
@@ -29622,7 +29622,7 @@
         },
         {
           "name": "행인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -29673,7 +29673,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -29754,7 +29754,7 @@
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "0.1"
         },
@@ -29766,13 +29766,13 @@
         },
         {
           "name": "행인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
@@ -29844,7 +29844,7 @@
         },
         {
           "name": "저대장",
-          "grams": null,
+          "grams": 0.0,
           "unit": "cm",
           "amount": "60-100"
         }
@@ -30616,13 +30616,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -30907,13 +30907,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -31000,19 +31000,19 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
         {
           "name": "부소맥",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "100"
         }
@@ -31156,7 +31156,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -31213,7 +31213,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -31333,7 +31333,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -31949,19 +31949,19 @@
         },
         {
           "name": "등심초",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -32078,19 +32078,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "등심초",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -32330,13 +32330,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -32459,19 +32459,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "등심초",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -32951,13 +32951,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -33104,7 +33104,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -33417,7 +33417,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -33429,7 +33429,7 @@
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -33516,7 +33516,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -33528,7 +33528,7 @@
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -33621,7 +33621,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -33633,7 +33633,7 @@
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -34018,7 +34018,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -34087,13 +34087,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -34162,13 +34162,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -34365,13 +34365,13 @@
         },
         {
           "name": "연자육",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "사인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
@@ -34383,13 +34383,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -34533,13 +34533,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -34587,7 +34587,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -34731,13 +34731,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -34848,7 +34848,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -34925,13 +34925,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -35006,13 +35006,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -35087,7 +35087,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -35151,13 +35151,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -35518,13 +35518,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -35692,13 +35692,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -35967,13 +35967,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -36030,13 +36030,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -36093,13 +36093,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -36156,13 +36156,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -36285,7 +36285,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -36384,7 +36384,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -36441,7 +36441,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -36749,7 +36749,7 @@
         },
         {
           "name": "도인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "14"
         },
@@ -37063,19 +37063,19 @@
         },
         {
           "name": "괄루",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -37150,13 +37150,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -37253,7 +37253,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -37370,7 +37370,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -37526,7 +37526,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -37701,13 +37701,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -37863,13 +37863,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -37914,13 +37914,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -37966,13 +37966,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -38056,13 +38056,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -38167,7 +38167,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -38402,7 +38402,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -38495,7 +38495,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -39111,7 +39111,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -39232,7 +39232,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -39313,7 +39313,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -39439,7 +39439,7 @@
         },
         {
           "name": "연자육",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "20"
         }
@@ -39553,7 +39553,7 @@
         },
         {
           "name": "천초",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "20"
         }
@@ -39628,13 +39628,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -40315,13 +40315,13 @@
         },
         {
           "name": "계심",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -40465,7 +40465,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -40534,13 +40534,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -40660,13 +40660,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -40723,13 +40723,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -40780,13 +40780,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -40843,13 +40843,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -40912,19 +40912,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -40981,13 +40981,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -41045,13 +41045,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -41108,13 +41108,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -41183,7 +41183,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -41309,13 +41309,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -41475,7 +41475,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -41532,7 +41532,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -42142,13 +42142,13 @@
       "herbs": [
         {
           "name": "전갈",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "파두",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         },
@@ -42182,13 +42182,13 @@
       "herbs": [
         {
           "name": "전갈",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "파두",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         },
@@ -42221,13 +42221,13 @@
       "herbs": [
         {
           "name": "전갈",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "파두상",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         },
@@ -42374,7 +42374,7 @@
         },
         {
           "name": "백규화",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -42668,7 +42668,7 @@
         },
         {
           "name": "백규화",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -42755,7 +42755,7 @@
         },
         {
           "name": "등심초",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -42830,13 +42830,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -42911,13 +42911,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -43016,13 +43016,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -43191,13 +43191,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -43272,13 +43272,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -43353,13 +43353,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -43393,7 +43393,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -43478,7 +43478,7 @@
         },
         {
           "name": "죽엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -43535,7 +43535,7 @@
         },
         {
           "name": "죽엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
@@ -43700,7 +43700,7 @@
         },
         {
           "name": "죽엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
@@ -43763,7 +43763,7 @@
         },
         {
           "name": "죽엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
@@ -43925,13 +43925,13 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "14"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -44228,13 +44228,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "죽여",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -44555,7 +44555,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -44654,7 +44654,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -44753,7 +44753,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -44852,7 +44852,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -45361,7 +45361,7 @@
         },
         {
           "name": "죽엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -45813,13 +45813,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -45916,13 +45916,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -45997,13 +45997,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -46510,7 +46510,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -47014,7 +47014,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "20"
         },
@@ -47026,7 +47026,7 @@
         },
         {
           "name": "금박",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "120"
         }
@@ -47034,7 +47034,7 @@
     },
     {
       "name": "우황청심원",
-      "displayName": "우황청심원(산약28g)",
+      "displayName": "우황청심원(금박2.8g)",
       "source": [
         "심계내과학"
       ],
@@ -47215,7 +47215,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "20"
         }
@@ -47242,13 +47242,13 @@
         },
         {
           "name": "금박",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "은박",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
@@ -47458,7 +47458,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -47510,13 +47510,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -47567,13 +47567,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -47688,7 +47688,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -47820,7 +47820,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -47931,13 +47931,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -47970,13 +47970,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -48225,7 +48225,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -48661,7 +48661,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -48766,7 +48766,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -48886,7 +48886,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "9"
         }
@@ -49015,13 +49015,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -49694,13 +49694,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -49787,13 +49787,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -49881,13 +49881,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -49974,13 +49974,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -50067,13 +50067,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -50223,7 +50223,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "30"
         }
@@ -50286,7 +50286,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "13"
         }
@@ -50986,13 +50986,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -51067,13 +51067,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -51149,13 +51149,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -51230,13 +51230,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -51311,13 +51311,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -51392,13 +51392,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -51479,13 +51479,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -51578,13 +51578,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -51920,19 +51920,19 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "9"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -52189,19 +52189,19 @@
       "herbs": [
         {
           "name": "수질",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         },
         {
           "name": "맹충",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         },
         {
           "name": "도인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         },
@@ -52355,7 +52355,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "9"
         }
@@ -52433,7 +52433,7 @@
       "herbs": [
         {
           "name": "전갈미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -52448,7 +52448,7 @@
       "herbs": [
         {
           "name": "전록",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
@@ -52757,13 +52757,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -52850,13 +52850,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -52944,13 +52944,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -53317,7 +53317,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -53380,7 +53380,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -53515,7 +53515,7 @@
         },
         {
           "name": "망초",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "5"
         }
@@ -53842,7 +53842,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -53941,7 +53941,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -54364,7 +54364,7 @@
       "herbs": [
         {
           "name": "모과",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -54476,7 +54476,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -54557,7 +54557,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -54621,13 +54621,13 @@
         },
         {
           "name": "죽엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -54999,13 +54999,13 @@
         },
         {
           "name": "은박",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "50"
         },
         {
           "name": "금박",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "50"
         },
@@ -55074,13 +55074,13 @@
         },
         {
           "name": "은박",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "50"
         },
         {
           "name": "금박",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "50"
         },
@@ -55212,13 +55212,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -55668,7 +55668,7 @@
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -55755,7 +55755,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -56022,13 +56022,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -56175,7 +56175,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -56244,7 +56244,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -56391,7 +56391,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -56460,7 +56460,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -56529,7 +56529,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -58261,7 +58261,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -58378,7 +58378,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -58732,7 +58732,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "50"
         }
@@ -58843,7 +58843,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -59533,7 +59533,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -59620,7 +59620,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -59798,7 +59798,7 @@
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -60059,7 +60059,7 @@
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -60176,7 +60176,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "9"
         }
@@ -60293,7 +60293,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "9"
         }
@@ -60362,7 +60362,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -60654,7 +60654,7 @@
         },
         {
           "name": "서미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "49"
         },
@@ -60780,7 +60780,7 @@
       "herbs": [
         {
           "name": "치자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "14"
         },
@@ -60792,13 +60792,13 @@
         },
         {
           "name": "지실",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "두시",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "10"
         }
@@ -60942,7 +60942,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -60983,7 +60983,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -61022,7 +61022,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -61322,7 +61322,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
@@ -61896,13 +61896,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -62074,13 +62074,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -62143,13 +62143,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -62188,13 +62188,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -62234,13 +62234,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -62312,13 +62312,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -62429,13 +62429,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -62663,13 +62663,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -62780,7 +62780,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -62927,13 +62927,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -63143,13 +63143,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -63224,7 +63224,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -63380,13 +63380,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -63473,13 +63473,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -63659,7 +63659,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -64133,7 +64133,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -64202,7 +64202,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -64277,7 +64277,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -64370,7 +64370,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -64611,7 +64611,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -64686,7 +64686,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -64825,7 +64825,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -65461,13 +65461,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         }
@@ -65512,13 +65512,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         }
@@ -65557,13 +65557,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         }
@@ -65596,13 +65596,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         },
@@ -65641,13 +65641,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         }
@@ -65734,13 +65734,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -66116,7 +66116,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -66326,7 +66326,7 @@
       "herbs": [
         {
           "name": "파두",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "6"
         },
@@ -66482,7 +66482,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -66533,7 +66533,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -66611,13 +66611,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -67229,7 +67229,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -67938,13 +67938,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -68113,13 +68113,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -68375,7 +68375,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "14"
         },
@@ -68462,13 +68462,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -68549,13 +68549,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -68711,13 +68711,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -68819,7 +68819,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         }
@@ -68912,7 +68912,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -68945,7 +68945,7 @@
         },
         {
           "name": "백주",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "100"
         }
@@ -68960,7 +68960,7 @@
       "herbs": [
         {
           "name": "괄루",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
@@ -68972,7 +68972,7 @@
         },
         {
           "name": "백주",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "70"
         }
@@ -69254,7 +69254,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -69374,7 +69374,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -69485,7 +69485,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -69524,7 +69524,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -69569,13 +69569,13 @@
         },
         {
           "name": "죽엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "100"
         },
@@ -69995,7 +69995,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -70133,7 +70133,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -70287,7 +70287,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -70326,7 +70326,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "25"
         },
@@ -70675,7 +70675,7 @@
         },
         {
           "name": "계자황",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -71128,7 +71128,7 @@
         },
         {
           "name": "도인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -71236,7 +71236,7 @@
         },
         {
           "name": "도인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -71431,7 +71431,7 @@
         },
         {
           "name": "죽엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -71530,7 +71530,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -71665,7 +71665,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -71776,13 +71776,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -71923,7 +71923,7 @@
         },
         {
           "name": "적소두",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "10"
         },
@@ -71935,19 +71935,19 @@
         },
         {
           "name": "생재백피",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "10"
         },
         {
           "name": "행인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "40"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "12"
         },
@@ -72010,7 +72010,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "15"
         }
@@ -72557,13 +72557,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -72653,7 +72653,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "12"
         },
@@ -72761,7 +72761,7 @@
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "0.5"
         }
@@ -72795,7 +72795,7 @@
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "0.5"
         }
@@ -72828,7 +72828,7 @@
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "0.5"
         }
@@ -72945,7 +72945,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -73026,13 +73026,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -73287,7 +73287,7 @@
         },
         {
           "name": "박하",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -73381,7 +73381,7 @@
         },
         {
           "name": "생부자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "0.5"
         }
@@ -73408,7 +73408,7 @@
         },
         {
           "name": "생부자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -73531,13 +73531,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -73609,13 +73609,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -73654,13 +73654,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -73699,13 +73699,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -73744,13 +73744,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -74035,7 +74035,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -74110,7 +74110,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -74342,7 +74342,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -74632,7 +74632,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -75028,13 +75028,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         },
@@ -75073,13 +75073,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         }
@@ -75112,13 +75112,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         }
@@ -75398,19 +75398,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "자소엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -75473,19 +75473,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "자소엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -75493,7 +75493,7 @@
     },
     {
       "name": "소함흉탕",
-      "displayName": "소함흉탕(황련18.25g)",
+      "displayName": "소함흉탕(반하0合)",
       "source": [
         "심계내과학"
       ],
@@ -75506,13 +75506,13 @@
         },
         {
           "name": "반하",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "5"
         },
         {
           "name": "괄루",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -75520,7 +75520,7 @@
     },
     {
       "name": "소함흉탕",
-      "displayName": "소함흉탕(①)",
+      "displayName": "소함흉탕(괄루0g)",
       "source": [
         "비계내과학",
         "폐계내과학"
@@ -75540,7 +75540,7 @@
         },
         {
           "name": "괄루",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "0.25"
         }
@@ -75548,7 +75548,7 @@
     },
     {
       "name": "소함흉탕",
-      "displayName": "소함흉탕(②)",
+      "displayName": "소함흉탕(괄루미상)",
       "source": [
         "폐계내과학"
       ],
@@ -76097,7 +76097,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -76229,7 +76229,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -76298,7 +76298,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -76355,13 +76355,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -76418,13 +76418,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -76482,13 +76482,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -76545,13 +76545,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -76686,7 +76686,7 @@
         },
         {
           "name": "반묘",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "20"
         },
@@ -76902,13 +76902,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -77100,13 +77100,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -77653,13 +77653,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -77773,13 +77773,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -78063,7 +78063,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -78276,7 +78276,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -78387,13 +78387,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -78498,13 +78498,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -78603,7 +78603,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -78666,19 +78666,19 @@
         },
         {
           "name": "죽엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "1"
         },
         {
           "name": "부소맥",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "2"
         }
@@ -78774,7 +78774,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -78826,13 +78826,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -79003,7 +79003,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -80493,7 +80493,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -80667,13 +80667,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -81004,7 +81004,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -81055,7 +81055,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -81230,7 +81230,7 @@
       "herbs": [
         {
           "name": "부자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -81342,7 +81342,7 @@
         },
         {
           "name": "조협",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
@@ -81546,13 +81546,13 @@
         },
         {
           "name": "죽엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "100"
         },
@@ -81603,13 +81603,13 @@
         },
         {
           "name": "죽엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "100"
         }
@@ -81654,13 +81654,13 @@
         },
         {
           "name": "죽엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "100"
         },
@@ -81762,7 +81762,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -81843,13 +81843,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -82308,7 +82308,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -82369,13 +82369,13 @@
       "herbs": [
         {
           "name": "치자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "49"
         },
         {
           "name": "부자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -82684,7 +82684,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -82765,7 +82765,7 @@
         },
         {
           "name": "우절",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -83173,7 +83173,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "9"
         }
@@ -83272,7 +83272,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "9"
         }
@@ -83371,7 +83371,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "9"
         }
@@ -83446,7 +83446,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -83936,7 +83936,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -84206,7 +84206,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -84506,7 +84506,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
@@ -84518,13 +84518,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -84696,13 +84696,13 @@
       "herbs": [
         {
           "name": "반묘",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "호초",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "49"
         }
@@ -84735,13 +84735,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -84762,7 +84762,7 @@
         },
         {
           "name": "부자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1.5"
         },
@@ -85341,7 +85341,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -85626,7 +85626,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -85677,13 +85677,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -86461,7 +86461,7 @@
         },
         {
           "name": "계자황",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -86539,7 +86539,7 @@
         },
         {
           "name": "계자황",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -86572,7 +86572,7 @@
         },
         {
           "name": "계자황",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -86693,13 +86693,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -86756,13 +86756,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -87875,13 +87875,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -87920,13 +87920,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -87971,13 +87971,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -88160,13 +88160,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -88235,13 +88235,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -88304,13 +88304,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -88559,7 +88559,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -88646,7 +88646,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -89249,25 +89249,25 @@
       "herbs": [
         {
           "name": "감수",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "반하",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "12"
         },
         {
           "name": "작약",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "감초",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -89324,13 +89324,13 @@
         },
         {
           "name": "파두",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "100"
         },
         {
           "name": "행인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "100"
         },
@@ -89546,7 +89546,7 @@
         },
         {
           "name": "부자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -89714,7 +89714,7 @@
         },
         {
           "name": "하체",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -89747,7 +89747,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -90278,7 +90278,7 @@
         },
         {
           "name": "하엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -90335,7 +90335,7 @@
         },
         {
           "name": "하엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -90482,7 +90482,7 @@
       "herbs": [
         {
           "name": "정향",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "100"
         },
@@ -90638,7 +90638,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -90671,7 +90671,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         },
@@ -92006,19 +92006,19 @@
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -92888,7 +92888,7 @@
       "herbs": [
         {
           "name": "뇌환",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
@@ -92936,7 +92936,7 @@
         },
         {
           "name": "백강잠",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "14"
         }
@@ -93032,13 +93032,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         }
@@ -93290,7 +93290,7 @@
       "herbs": [
         {
           "name": "반하",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "20"
         },
@@ -93302,7 +93302,7 @@
         },
         {
           "name": "봉밀",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "10"
         }
@@ -93395,13 +93395,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -93791,7 +93791,7 @@
         },
         {
           "name": "부자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -94460,7 +94460,7 @@
         },
         {
           "name": "도인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -94646,7 +94646,7 @@
       "herbs": [
         {
           "name": "호초",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "150"
         },
@@ -94658,7 +94658,7 @@
         },
         {
           "name": "전갈",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -95135,7 +95135,7 @@
         },
         {
           "name": "부소맥",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "0.5"
         },
@@ -95192,7 +95192,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -95237,7 +95237,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -95276,13 +95276,13 @@
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "1"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -95966,13 +95966,13 @@
         },
         {
           "name": "육두구",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         },
         {
           "name": "빈랑자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -96260,13 +96260,13 @@
       "herbs": [
         {
           "name": "속미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "10"
         },
         {
           "name": "반하",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "5"
         }
@@ -96542,25 +96542,25 @@
         },
         {
           "name": "정향",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "50"
         },
         {
           "name": "사인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "30"
         },
         {
           "name": "백두구",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "30"
         },
         {
           "name": "익지",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "20"
         }
@@ -96593,13 +96593,13 @@
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "10"
         },
         {
           "name": "나미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "10"
         },
@@ -96803,7 +96803,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -97151,13 +97151,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -97922,7 +97922,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -98675,13 +98675,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -98933,13 +98933,13 @@
         },
         {
           "name": "나미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "30"
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "70"
         }
@@ -99002,7 +99002,7 @@
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "1"
         }
@@ -99194,7 +99194,7 @@
         },
         {
           "name": "도인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "24"
         }
@@ -99494,7 +99494,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "100"
         }
@@ -99707,7 +99707,7 @@
         },
         {
           "name": "부자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
@@ -99719,7 +99719,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -100262,7 +100262,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -100424,13 +100424,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -101234,13 +101234,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -101303,13 +101303,13 @@
       "herbs": [
         {
           "name": "도인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "1"
         },
         {
           "name": "해송자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "1"
         },
@@ -101507,7 +101507,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -101778,7 +101778,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "20"
         }
@@ -101956,7 +101956,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -102340,7 +102340,7 @@
       "herbs": [
         {
           "name": "생도인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
@@ -102808,7 +102808,7 @@
         },
         {
           "name": "천산갑",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -102901,7 +102901,7 @@
         },
         {
           "name": "천산갑",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -103003,7 +103003,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         }
@@ -103011,7 +103011,7 @@
     },
     {
       "name": "선복화대자석탕",
-      "displayName": "선복화대자석탕(감초3.2g)",
+      "displayName": "선복화대자석탕(생강0개)",
       "source": [
         "폐계내과학"
       ],
@@ -103048,13 +103048,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -103552,7 +103552,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -103747,7 +103747,7 @@
         },
         {
           "name": "회향",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -103859,13 +103859,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -104709,13 +104709,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -105624,7 +105624,7 @@
         },
         {
           "name": "황미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "1"
         }
@@ -105762,13 +105762,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -106428,19 +106428,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -106479,13 +106479,13 @@
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "천초",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -106746,7 +106746,7 @@
       "herbs": [
         {
           "name": "나미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "10"
         },
@@ -106896,13 +106896,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -107526,7 +107526,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -107682,7 +107682,7 @@
       "herbs": [
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "15"
         },
@@ -109161,13 +109161,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -109236,13 +109236,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -109317,13 +109317,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -109434,13 +109434,13 @@
       "herbs": [
         {
           "name": "위피",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
         {
           "name": "별갑",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
@@ -109755,7 +109755,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -109995,13 +109995,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -110133,13 +110133,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -110184,13 +110184,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -110235,13 +110235,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -111033,13 +111033,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -111165,13 +111165,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -111240,19 +111240,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -111372,7 +111372,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "20"
         }
@@ -112446,7 +112446,7 @@
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "1"
         },
@@ -112464,7 +112464,7 @@
         },
         {
           "name": "두시",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "2"
         }
@@ -112594,7 +112594,7 @@
       "herbs": [
         {
           "name": "빈랑자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -112708,13 +112708,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -113749,13 +113749,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -115616,25 +115616,25 @@
         },
         {
           "name": "석련자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "300"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -115790,13 +115790,13 @@
         },
         {
           "name": "오수유",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "50"
         },
         {
           "name": "행인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "45"
         }
@@ -116009,25 +116009,25 @@
       "herbs": [
         {
           "name": "노근",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "20"
         },
         {
           "name": "의이인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "0.5"
         },
         {
           "name": "동과자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "0.5"
         },
         {
           "name": "도인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "30"
         }
@@ -116237,13 +116237,13 @@
         },
         {
           "name": "빈랑자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "천련자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -116498,13 +116498,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -116852,7 +116852,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -117092,13 +117092,13 @@
       "herbs": [
         {
           "name": "호초",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "49"
         },
         {
           "name": "녹두",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "49"
         }
@@ -117119,13 +117119,13 @@
         },
         {
           "name": "두시",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "27"
         },
         {
           "name": "파두",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -117263,7 +117263,7 @@
       "herbs": [
         {
           "name": "치자인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "15"
         },
@@ -117284,25 +117284,25 @@
       "herbs": [
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "행인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "사향",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -117434,7 +117434,7 @@
         },
         {
           "name": "도인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "12"
         }
@@ -119180,7 +119180,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -119552,7 +119552,7 @@
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "10"
         }
@@ -119660,13 +119660,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -119909,7 +119909,7 @@
         },
         {
           "name": "도인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "30"
         }
@@ -120698,7 +120698,7 @@
       "herbs": [
         {
           "name": "오귀",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
@@ -120860,7 +120860,7 @@
         },
         {
           "name": "석류피",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
@@ -120995,7 +120995,7 @@
         },
         {
           "name": "도인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "20"
         },
@@ -121628,13 +121628,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -121709,13 +121709,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -121760,13 +121760,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -121799,13 +121799,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -121889,7 +121889,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -121946,13 +121946,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -122009,7 +122009,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -122042,7 +122042,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -122231,13 +122231,13 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "20"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -122318,13 +122318,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -122468,7 +122468,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
@@ -122549,7 +122549,7 @@
         },
         {
           "name": "비파엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
@@ -122618,7 +122618,7 @@
         },
         {
           "name": "비파엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -122705,7 +122705,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -122831,7 +122831,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -122870,7 +122870,7 @@
         },
         {
           "name": "행인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -122996,7 +122996,7 @@
         },
         {
           "name": "죽엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
@@ -123065,7 +123065,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -123098,7 +123098,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -123149,7 +123149,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -123200,7 +123200,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -123233,7 +123233,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
@@ -123296,7 +123296,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -123341,7 +123341,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
@@ -123422,13 +123422,13 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -123647,7 +123647,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -123725,7 +123725,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "30"
         }
@@ -123935,7 +123935,7 @@
         },
         {
           "name": "흑상심",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "100"
         }
@@ -124472,13 +124472,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -125051,13 +125051,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -125279,7 +125279,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -125660,7 +125660,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -125735,7 +125735,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -125810,7 +125810,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -125885,7 +125885,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -126239,7 +126239,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -126620,7 +126620,7 @@
       "herbs": [
         {
           "name": "지룡",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         },
@@ -126719,7 +126719,7 @@
         },
         {
           "name": "금박",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -126971,7 +126971,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -127124,13 +127124,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "자소엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -127241,7 +127241,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -127352,7 +127352,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         }
@@ -127433,7 +127433,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -127670,13 +127670,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -127805,7 +127805,7 @@
         },
         {
           "name": "사인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
@@ -127823,7 +127823,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -128267,13 +128267,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -128723,13 +128723,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -129071,7 +129071,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -129194,13 +129194,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -129422,19 +129422,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -129497,19 +129497,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -129572,19 +129572,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -129929,19 +129929,19 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "0.5"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -130004,7 +130004,7 @@
         },
         {
           "name": "적소두",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "1"
         }
@@ -130133,13 +130133,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -130190,7 +130190,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         }
@@ -130244,7 +130244,7 @@
         },
         {
           "name": "파두상",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -130331,7 +130331,7 @@
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "0.5"
         }
@@ -130364,7 +130364,7 @@
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "0.5"
         }
@@ -130520,7 +130520,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -130826,7 +130826,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "15"
         }
@@ -130889,19 +130889,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -130988,7 +130988,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -131039,7 +131039,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -131297,13 +131297,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -131372,13 +131372,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -131687,7 +131687,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -131912,7 +131912,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -131939,7 +131939,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "5"
         },
@@ -132329,7 +132329,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -132398,7 +132398,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -132449,7 +132449,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -132518,13 +132518,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -132599,13 +132599,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -132680,7 +132680,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -132749,7 +132749,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -132878,13 +132878,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -133037,7 +133037,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -133082,7 +133082,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -133103,7 +133103,7 @@
         },
         {
           "name": "두시",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "3"
         },
@@ -133268,7 +133268,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -133325,7 +133325,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -133553,13 +133553,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -133625,7 +133625,7 @@
         },
         {
           "name": "행인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -134087,19 +134087,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -134225,19 +134225,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -134351,7 +134351,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -134390,7 +134390,7 @@
         },
         {
           "name": "행인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "21"
         },
@@ -134483,13 +134483,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "죽엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -134819,13 +134819,13 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -134906,13 +134906,13 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -134933,7 +134933,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "20"
         }
@@ -135116,13 +135116,13 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "15"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -135161,7 +135161,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -135176,31 +135176,31 @@
       "herbs": [
         {
           "name": "자소자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "10"
         },
         {
           "name": "행인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "10"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "10"
         },
         {
           "name": "생지황",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "10"
         },
         {
           "name": "봉밀",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "10"
         }
@@ -135563,7 +135563,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -136154,7 +136154,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -136217,13 +136217,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -136355,7 +136355,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -136448,7 +136448,7 @@
         },
         {
           "name": "파두",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "21"
         }
@@ -136580,13 +136580,13 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "9"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -136736,13 +136736,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -136841,13 +136841,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -137048,7 +137048,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -137105,7 +137105,7 @@
         },
         {
           "name": "죽엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -137134,14 +137134,14 @@
     },
     {
       "name": "현상설이고",
-      "displayName": "현상설이고(①)",
+      "displayName": "현상설이고",
       "source": [
         "폐계내과학"
       ],
       "herbs": [
         {
           "name": "소리",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "60"
         },
@@ -137179,7 +137179,7 @@
     },
     {
       "name": "현상설이고",
-      "displayName": "현상설이고(②)",
+      "displayName": "현상설이고(용량미상)",
       "source": [
         "폐계내과학"
       ],
@@ -137273,7 +137273,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -137288,43 +137288,43 @@
       "herbs": [
         {
           "name": "반하",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "행인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "앵속각",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "아교",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         },
         {
           "name": "자소엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         },
@@ -137429,7 +137429,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -137573,13 +137573,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -137855,7 +137855,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -138164,7 +138164,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -138179,7 +138179,7 @@
       "herbs": [
         {
           "name": "반하",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
@@ -138203,7 +138203,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -138218,7 +138218,7 @@
       "herbs": [
         {
           "name": "반하",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
@@ -138899,7 +138899,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -138989,13 +138989,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -139055,13 +139055,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -139229,7 +139229,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -139277,7 +139277,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -139340,7 +139340,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -139481,7 +139481,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -139709,7 +139709,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -139754,13 +139754,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -139811,13 +139811,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -139907,7 +139907,7 @@
         },
         {
           "name": "자소엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -139997,7 +139997,7 @@
         },
         {
           "name": "백과",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "21"
         }
@@ -140051,7 +140051,7 @@
       "herbs": [
         {
           "name": "반하",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
@@ -140093,7 +140093,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -140186,7 +140186,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -140243,7 +140243,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -140399,13 +140399,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -140606,7 +140606,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "30"
         },
@@ -140618,7 +140618,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -140687,13 +140687,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "오매육",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -140855,19 +140855,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -140954,7 +140954,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -141029,13 +141029,13 @@
         },
         {
           "name": "자소엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -141116,7 +141116,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -141203,7 +141203,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -141302,7 +141302,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -141632,13 +141632,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "4"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -141695,7 +141695,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -141758,7 +141758,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -141818,7 +141818,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -142010,13 +142010,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -142118,13 +142118,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -142232,13 +142232,13 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "100"
         }
@@ -142370,7 +142370,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -142475,7 +142475,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -142580,7 +142580,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -142853,7 +142853,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -142946,7 +142946,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -143375,7 +143375,7 @@
         },
         {
           "name": "백과",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "21"
         }
@@ -143510,7 +143510,7 @@
       "herbs": [
         {
           "name": "조협",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
@@ -143528,7 +143528,7 @@
         },
         {
           "name": "시병",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -143603,13 +143603,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -144605,13 +144605,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -144677,7 +144677,7 @@
         },
         {
           "name": "빈랑자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
@@ -144797,13 +144797,13 @@
         },
         {
           "name": "청대",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "연수총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -144833,7 +144833,7 @@
       "herbs": [
         {
           "name": "자하거",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
@@ -145028,13 +145028,13 @@
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -145172,13 +145172,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -145682,7 +145682,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "9"
         }
@@ -146072,7 +146072,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "21"
         }
@@ -146171,7 +146171,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -146447,7 +146447,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -146531,7 +146531,7 @@
         },
         {
           "name": "금박",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -146639,13 +146639,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -146711,7 +146711,7 @@
       "herbs": [
         {
           "name": "가자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "49"
         },
@@ -146822,7 +146822,7 @@
         },
         {
           "name": "오미자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "20"
         }
@@ -146936,13 +146936,13 @@
         },
         {
           "name": "박하",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -147155,7 +147155,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -147242,7 +147242,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -147329,7 +147329,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -147458,13 +147458,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -147563,13 +147563,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -147659,7 +147659,7 @@
         },
         {
           "name": "고주",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "10"
         }
@@ -147716,7 +147716,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -147932,13 +147932,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -148175,13 +148175,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -148340,13 +148340,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -148421,13 +148421,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -148544,13 +148544,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -148637,7 +148637,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -148724,13 +148724,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "박하",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -148859,19 +148859,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -149291,13 +149291,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -149336,7 +149336,7 @@
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "1"
         }
@@ -149435,13 +149435,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -149639,13 +149639,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -149765,13 +149765,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -149855,13 +149855,13 @@
       "herbs": [
         {
           "name": "부자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "0.5"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -149876,13 +149876,13 @@
       "herbs": [
         {
           "name": "녹두",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "49"
         },
         {
           "name": "흑두",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "49"
         },
@@ -149915,7 +149915,7 @@
       "herbs": [
         {
           "name": "흑두",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "49"
         },
@@ -150161,7 +150161,7 @@
       "herbs": [
         {
           "name": "지룡",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -150248,7 +150248,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -150350,19 +150350,19 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "오매",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -150488,13 +150488,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -150533,7 +150533,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "15"
         },
@@ -150545,7 +150545,7 @@
         },
         {
           "name": "반하",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "5"
         }
@@ -151565,13 +151565,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -151730,13 +151730,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -151868,13 +151868,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -152294,13 +152294,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -153797,13 +153797,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -153977,13 +153977,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -154409,7 +154409,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -154454,13 +154454,13 @@
         },
         {
           "name": "부자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "12"
         }
@@ -154511,7 +154511,7 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "12"
         }
@@ -155237,13 +155237,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -155336,7 +155336,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -155612,7 +155612,7 @@
       "herbs": [
         {
           "name": "흑두",
-          "grams": null,
+          "grams": 0.0,
           "unit": "合",
           "amount": "1"
         },
@@ -155624,7 +155624,7 @@
         },
         {
           "name": "적피총",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
@@ -155735,13 +155735,13 @@
         },
         {
           "name": "죽엽",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "등심초",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "10"
         }
@@ -156491,7 +156491,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         }
@@ -156743,7 +156743,7 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -156848,13 +156848,13 @@
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -157214,13 +157214,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -157439,7 +157439,7 @@
         },
         {
           "name": "노총",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -157667,7 +157667,7 @@
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         },
@@ -157742,13 +157742,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -158009,7 +158009,7 @@
       "herbs": [
         {
           "name": "상표초",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "15"
         },
@@ -158468,7 +158468,7 @@
         },
         {
           "name": "총백",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         }
@@ -160163,13 +160163,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "3"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }
@@ -161075,13 +161075,13 @@
       "herbs": [
         {
           "name": "조각자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "비조자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
@@ -161099,19 +161099,19 @@
         },
         {
           "name": "행인",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "백강잠",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
         {
           "name": "선퇴",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         },
@@ -161141,7 +161141,7 @@
         },
         {
           "name": "조협",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "1"
         }
@@ -161996,7 +161996,7 @@
         },
         {
           "name": "전갈",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "13"
         },
@@ -162521,7 +162521,7 @@
         },
         {
           "name": "여지육",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "7"
         }
@@ -162536,7 +162536,7 @@
       "herbs": [
         {
           "name": "천련자",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "49"
         },
@@ -164417,13 +164417,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "5"
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 0.0,
           "unit": "개",
           "amount": "2"
         }

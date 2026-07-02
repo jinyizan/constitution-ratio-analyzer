@@ -336,14 +336,15 @@ function renderBar(doctor, ratio) {
   return row;
 }
 
-// 약재량 반영이 지원되지 않는 단위 - 화면엔 원본 용량+단위(또는 단위만)를 그대로 표기한다.
-const NO_WEIGHT_UNITS = new Set(["각등분", "合", "개", "cm"]);
+// 무게로 환산할 수 없는(항상 grams가 0 또는 null인) 단위 - 화면엔 원본 용량+단위를
+// 그대로 표기한다. 소량/合/개/cm은 약재량 반영 시 0g으로 계산되고(grams===0), 각등분은
+// 계산 자체가 불가능해 처방 전체의 약재량 반영이 비활성화된다(grams===null).
+const DISPLAY_ONLY_UNITS = new Set(["소량", "合", "개", "cm", "각등분"]);
 
 function formatHerbLabel(entry) {
   const { name, grams, unit, amount } = entry;
-  if (unit === "소량") return `${name}(소량)`;
   if (typeof grams === "number" && grams > 0) return `${name}(${grams}g)`;
-  if (NO_WEIGHT_UNITS.has(unit)) return amount ? `${name}(${amount}${unit})` : `${name}(${unit})`;
+  if (DISPLAY_ONLY_UNITS.has(unit)) return amount ? `${name}(${amount}${unit})` : `${name}(${unit})`;
   return name;
 }
 
@@ -361,7 +362,7 @@ function renderHerbList(db, formula, weighted) {
       classes.push("unclassified");
       span.title = herb?.note || "체질 미분류";
     }
-    if (weighted && entry.unit === "소량") classes.push("dose-zero");
+    if (weighted && entry.grams === 0) classes.push("dose-zero");
     if (classes.length > 0) span.className = classes.join(" ");
     span.textContent = formatHerbLabel(entry);
     el.appendChild(span);
@@ -439,13 +440,20 @@ async function main() {
 
   renderLegend();
 
-  function renderFormula(name) {
+  // resetToggle: 처방을 새로 "선택"할 때만 true로 넘긴다(검색/칩/초기 로드) - 약재량
+  // 데이터가 있으면 기본으로 체크된 상태로 시작한다. 체크박스 자체를 토글할 때는 false로
+  // 호출되어(기본 인자) 사용자가 방금 누른 값을 그대로 존중한다.
+  function renderFormula(name, resetToggle = false) {
     const formula = db.formulas.find((f) => displayNameOf(f) === name);
     if (!formula) return;
 
     const hasDosage = formulaHasDosage(formula);
     weightToggle.disabled = !hasDosage;
-    if (!hasDosage) weightToggle.checked = false;
+    if (resetToggle) {
+      weightToggle.checked = hasDosage;
+    } else if (!hasDosage) {
+      weightToggle.checked = false;
+    }
     weightToggleLabel.title = hasDosage ? "" : "이 처방은 약재량(g) 데이터가 없어 개수 기준으로만 계산됩니다.";
 
     const byDoctor = calcConstitutionRatio(db, name, { weighted: weightToggle.checked });
@@ -541,7 +549,7 @@ async function main() {
 
   function selectFormula(name) {
     input.value = name;
-    renderFormula(name);
+    renderFormula(name, true);
     closeListbox();
   }
 
@@ -586,12 +594,12 @@ async function main() {
       input.value = pool[0] || "";
       renderListbox(input.value);
       closeListbox();
-      renderFormula(input.value);
+      renderFormula(input.value, true);
     });
   });
 
   input.value = displayNameOf(db.formulas[0]);
-  renderFormula(input.value);
+  renderFormula(input.value, true);
 
   const toggle = document.getElementById("view-toggle");
   toggle.addEventListener("click", () => {

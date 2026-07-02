@@ -32,13 +32,23 @@ class TestLoadTextbookFormulas(unittest.TestCase):
             writer.writerow(_row("FO5", "모모환", "생강", "3", "개"))
             writer.writerow(_row("FO6", "모모탕2", "두시", "1", "合"))
             writer.writerow(_row("FO7", "모모산2", "저대장", "60-100", "cm"))
+            writer.writerow(_row("FO8", "모모탕3", "당귀", "7.5-11.25", "g"))
+            writer.writerow(_row("FO9", "모모환2", "복령", "4,200", "g"))
+            writer.writerow(_row("FO10", "모모산3", "인삼", "9", "g"))
+            writer.writerow(_row("FO10", "모모산3", "감초", "9", "g"))
+            writer.writerow(_row("FO10", "모모산3", "생강", "", ""))
+            writer.writerow(_row("FO11", "모모탕4", "인삼", "9", "g"))
+            writer.writerow(_row("FO11", "모모탕4", "감초", "6", "g"))
+            writer.writerow(_row("FO11", "모모탕4", "생강", "", ""))
+            writer.writerow(_row("FO12", "모모환3", "인삼", "", ""))
+            writer.writerow(_row("FO12", "모모환3", "감초", "", ""))
 
     def tearDown(self):
         os.remove(self.path)
 
     def test_filters_blank_herb_rows_and_groups_by_id(self):
         result = load_textbook_formulas(self.path, "간계내과학")
-        self.assertEqual(len(result), 7)
+        self.assertEqual(len(result), 12)
         self.assertEqual(result[0]["id"], "FO1")
         self.assertEqual(result[0]["name"], "계지탕")
         self.assertEqual(result[0]["source"], "간계내과학")
@@ -82,6 +92,40 @@ class TestLoadTextbookFormulas(unittest.TestCase):
         self.assertEqual(result[6]["herbs"], [
             {"name": "저대장", "grams": 0.0, "unit": "cm", "amount": "60-100"},
         ])
+
+    def test_range_amount_uses_midpoint(self):
+        result = load_textbook_formulas(self.path, "간계내과학")
+        self.assertEqual(result[7]["herbs"], [
+            {"name": "당귀", "grams": 9.375, "unit": "g", "amount": "7.5-11.25"},
+        ])
+
+    def test_comma_thousands_separator_is_stripped(self):
+        result = load_textbook_formulas(self.path, "간계내과학")
+        self.assertEqual(result[8]["herbs"], [
+            {"name": "복령", "grams": 4200.0, "unit": "g", "amount": "4,200"},
+        ])
+
+    def test_uniform_sibling_dose_is_inferred_for_blank_unit(self):
+        result = load_textbook_formulas(self.path, "간계내과학")
+        herbs = {h["name"]: h for h in result[9]["herbs"]}
+        self.assertEqual(herbs["인삼"], {"name": "인삼", "grams": 9.0, "unit": "g", "amount": "9"})
+        self.assertEqual(herbs["감초"], {"name": "감초", "grams": 9.0, "unit": "g", "amount": "9"})
+        # 계산용 grams는 채워지지만(형제 본초와 동일한 9g), 표시용 unit/amount는
+        # 원문 그대로 공백으로 남아야 한다 - "inferred" 플래그로만 구분한다.
+        self.assertEqual(herbs["생강"], {
+            "name": "생강", "grams": 9.0, "unit": "", "amount": None, "inferred": True,
+        })
+
+    def test_non_uniform_sibling_dose_is_not_inferred(self):
+        result = load_textbook_formulas(self.path, "간계내과학")
+        herbs = {h["name"]: h for h in result[10]["herbs"]}
+        self.assertEqual(herbs["생강"], {"name": "생강", "grams": None, "unit": "", "amount": None})
+
+    def test_all_blank_has_nothing_to_infer_from(self):
+        result = load_textbook_formulas(self.path, "간계내과학")
+        for h in result[11]["herbs"]:
+            self.assertIsNone(h["grams"])
+            self.assertNotIn("inferred", h)
 
 
 if __name__ == "__main__":

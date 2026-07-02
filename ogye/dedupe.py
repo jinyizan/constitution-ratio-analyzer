@@ -6,7 +6,12 @@ CIRCLED = "①②③④⑤⑥⑦⑧⑨⑩"
 def composition_signature(herbs):
     # amount(원본 용량 문자열)도 포함한다 - 合/개/cm처럼 grams가 항상 None인 단위는
     # amount가 달라도 grams만 보면 같은 조성으로 잘못 합쳐질 수 있다(예: 두시 1合 vs 10合).
-    return frozenset((h["name"], h["grams"], h["unit"], h.get("amount")) for h in herbs)
+    # inferred(공백 본초에 형제 본초 용량을 추론해 채운 것)도 포함한다 - 표시상으로는
+    # 똑같이 공백이라도 계산에 쓰이는 grams 출처가 다르면 다른 조성으로 취급한다.
+    return frozenset(
+        (h["name"], h["grams"], h["unit"], h.get("amount"), h.get("inferred", False))
+        for h in herbs
+    )
 
 
 def _diff_tag_by_name(core_names, herbs):

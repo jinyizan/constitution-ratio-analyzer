@@ -16398,9 +16398,10 @@
         },
         {
           "name": "용뇌",
-          "grams": null,
+          "grams": 1.875,
           "unit": "",
-          "amount": "1"
+          "amount": "1",
+          "inferred": true
         }
       ]
     },
@@ -21161,7 +21162,7 @@
     },
     {
       "name": "난간전",
-      "displayName": "난간전(구기자11.25g)",
+      "displayName": "난간전(육계5.625g)",
       "source": [
         "신계내과학"
       ],
@@ -21174,7 +21175,7 @@
         },
         {
           "name": "당귀",
-          "grams": null,
+          "grams": 9.375,
           "unit": "g",
           "amount": "7.5-11.25"
         },
@@ -21198,7 +21199,7 @@
         },
         {
           "name": "육계",
-          "grams": null,
+          "grams": 5.625,
           "unit": "g",
           "amount": "3.75-7.50"
         },
@@ -23132,7 +23133,7 @@
       "herbs": [
         {
           "name": "인삼",
-          "grams": null,
+          "grams": 6.0,
           "unit": "g",
           "amount": "4-8"
         },
@@ -23144,7 +23145,7 @@
         },
         {
           "name": "숙지황",
-          "grams": null,
+          "grams": 10.0,
           "unit": "g",
           "amount": "8-12"
         },
@@ -23156,7 +23157,7 @@
         },
         {
           "name": "당귀",
-          "grams": null,
+          "grams": 10.0,
           "unit": "g",
           "amount": "8-12"
         },
@@ -23168,13 +23169,13 @@
         },
         {
           "name": "구기자",
-          "grams": null,
+          "grams": 10.0,
           "unit": "g",
           "amount": "8-12"
         },
         {
           "name": "감초",
-          "grams": null,
+          "grams": 6.0,
           "unit": "g",
           "amount": "4-8"
         }
@@ -23246,7 +23247,7 @@
       "herbs": [
         {
           "name": "인삼",
-          "grams": null,
+          "grams": 39.375,
           "unit": "g",
           "amount": "3.75-75"
         },
@@ -23258,7 +23259,7 @@
         },
         {
           "name": "숙지황",
-          "grams": null,
+          "grams": 9.375,
           "unit": "g",
           "amount": "7.5-11.25"
         },
@@ -23270,13 +23271,13 @@
         },
         {
           "name": "당귀",
-          "grams": null,
+          "grams": 9.375,
           "unit": "g",
           "amount": "7.5-11.25"
         },
         {
           "name": "감초",
-          "grams": null,
+          "grams": 5.625,
           "unit": "g",
           "amount": "3.75-7.5"
         }
@@ -23609,13 +23610,13 @@
       "herbs": [
         {
           "name": "숙지황",
-          "grams": null,
+          "grams": 15.0,
           "unit": "g",
           "amount": "11.25-18.75"
         },
         {
           "name": "당귀",
-          "grams": null,
+          "grams": 9.375,
           "unit": "g",
           "amount": "7.5-11.25"
         },
@@ -23653,20 +23654,20 @@
     },
     {
       "name": "대영전",
-      "displayName": "대영전(우슬5.62g)",
+      "displayName": "대영전(숙지황18.75g)",
       "source": [
         "신계내과학"
       ],
       "herbs": [
         {
           "name": "숙지황",
-          "grams": null,
+          "grams": 18.75,
           "unit": "g",
           "amount": "11.25-26.25"
         },
         {
           "name": "당귀",
-          "grams": null,
+          "grams": 13.125,
           "unit": "g",
           "amount": "7.50-18.75"
         },
@@ -23690,13 +23691,13 @@
         },
         {
           "name": "육계",
-          "grams": null,
+          "grams": 5.625,
           "unit": "g",
           "amount": "3.75-7.50"
         },
         {
           "name": "감초",
-          "grams": null,
+          "grams": 5.625,
           "unit": "g",
           "amount": "3.75-7.50"
         }
@@ -33522,9 +33523,10 @@
         },
         {
           "name": "갱미",
-          "grams": null,
+          "grams": 3.0,
           "unit": "",
-          "amount": "1"
+          "amount": "1",
+          "inferred": true
         },
         {
           "name": "오매",
@@ -39391,7 +39393,7 @@
       "herbs": [
         {
           "name": "인삼",
-          "grams": null,
+          "grams": 60.0,
           "unit": "g",
           "amount": "40-80"
         },
@@ -46669,7 +46671,7 @@
       "herbs": [
         {
           "name": "숙지황",
-          "grams": null,
+          "grams": 15.0,
           "unit": "g",
           "amount": "11.25-18.75"
         },
@@ -47997,7 +47999,7 @@
         },
         {
           "name": "석고",
-          "grams": null,
+          "grams": 9.0,
           "unit": "g",
           "amount": "8-10"
         },
@@ -54867,9 +54869,10 @@
       "herbs": [
         {
           "name": "육미지황탕",
-          "grams": null,
+          "grams": 2.0,
           "unit": "",
-          "amount": null
+          "amount": null,
+          "inferred": true
         },
         {
           "name": "지모",
@@ -57130,7 +57133,7 @@
       "herbs": [
         {
           "name": "양육",
-          "grams": null,
+          "grams": 4200.0,
           "unit": "g",
           "amount": "4,200"
         },
@@ -61430,9 +61433,10 @@
         },
         {
           "name": "용뇌",
-          "grams": null,
+          "grams": 1.875,
           "unit": "",
-          "amount": "1"
+          "amount": "1",
+          "inferred": true
         }
       ]
     },
@@ -64852,9 +64856,10 @@
         },
         {
           "name": "대산",
-          "grams": null,
+          "grams": 37.5,
           "unit": "",
-          "amount": null
+          "amount": null,
+          "inferred": true
         }
       ]
     },
@@ -68339,13 +68344,13 @@
       "herbs": [
         {
           "name": "인삼",
-          "grams": null,
+          "grams": 16.0,
           "unit": "g",
           "amount": "12-20"
         },
         {
           "name": "숙지황",
-          "grams": null,
+          "grams": 16.0,
           "unit": "g",
           "amount": "12-20"
         },
@@ -68369,7 +68374,7 @@
         },
         {
           "name": "감초",
-          "grams": null,
+          "grams": 6.0,
           "unit": "g",
           "amount": "4-8"
         },
@@ -68381,7 +68386,7 @@
         },
         {
           "name": "토사자",
-          "grams": null,
+          "grams": 10.0,
           "unit": "g",
           "amount": "8-12"
         }
@@ -68774,7 +68779,7 @@
         },
         {
           "name": "부자",
-          "grams": null,
+          "grams": 6.0,
           "unit": "g",
           "amount": "4-8"
         }
@@ -69512,15 +69517,17 @@
         },
         {
           "name": "용골",
-          "grams": null,
+          "grams": 10.0,
           "unit": "",
-          "amount": null
+          "amount": null,
+          "inferred": true
         },
         {
           "name": "모려",
-          "grams": null,
+          "grams": 10.0,
           "unit": "",
-          "amount": null
+          "amount": null,
+          "inferred": true
         },
         {
           "name": "생강",
@@ -71398,9 +71405,10 @@
         },
         {
           "name": "등심초",
-          "grams": null,
+          "grams": 4.0,
           "unit": "",
-          "amount": "1"
+          "amount": "1",
+          "inferred": true
         }
       ]
     },
@@ -71464,9 +71472,10 @@
         },
         {
           "name": "등심초",
-          "grams": null,
+          "grams": 3.75,
           "unit": "",
-          "amount": "1"
+          "amount": "1",
+          "inferred": true
         }
       ]
     },
@@ -74180,13 +74189,13 @@
       "herbs": [
         {
           "name": "인삼",
-          "grams": null,
+          "grams": 12.0,
           "unit": "g",
           "amount": "9-15"
         },
         {
           "name": "부자",
-          "grams": null,
+          "grams": 10.5,
           "unit": "g",
           "amount": "9-12"
         },
@@ -81363,7 +81372,7 @@
       "herbs": [
         {
           "name": "숙지황",
-          "grams": null,
+          "grams": 10.0,
           "unit": "g",
           "amount": "8-12"
         },
@@ -85036,7 +85045,7 @@
         },
         {
           "name": "오약",
-          "grams": null,
+          "grams": 7.0,
           "unit": "g",
           "amount": "6-8"
         },
@@ -87221,21 +87230,24 @@
       "herbs": [
         {
           "name": "인삼",
-          "grams": null,
+          "grams": 4.0,
           "unit": "",
-          "amount": null
+          "amount": null,
+          "inferred": true
         },
         {
           "name": "백출",
-          "grams": null,
+          "grams": 4.0,
           "unit": "",
-          "amount": null
+          "amount": null,
+          "inferred": true
         },
         {
           "name": "감초",
-          "grams": null,
+          "grams": 4.0,
           "unit": "",
-          "amount": null
+          "amount": null,
+          "inferred": true
         },
         {
           "name": "인삼",
@@ -87365,9 +87377,10 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 12.0,
           "unit": "",
-          "amount": "1"
+          "amount": "1",
+          "inferred": true
         }
       ]
     },
@@ -87776,9 +87789,10 @@
       "herbs": [
         {
           "name": "사군자탕",
-          "grams": null,
+          "grams": 4.0,
           "unit": "",
-          "amount": null
+          "amount": null,
+          "inferred": true
         },
         {
           "name": "육두구",
@@ -89633,7 +89647,7 @@
         },
         {
           "name": "사인각",
-          "grams": null,
+          "grams": 8.0,
           "unit": "g",
           "amount": "6-10"
         },
@@ -89645,7 +89659,7 @@
         },
         {
           "name": "강",
-          "grams": null,
+          "grams": 22.5,
           "unit": "g",
           "amount": "15-30"
         }
@@ -96947,7 +96961,7 @@
         },
         {
           "name": "오수유",
-          "grams": null,
+          "grams": 0.75,
           "unit": "g",
           "amount": "0.5-1"
         }
@@ -97961,13 +97975,13 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 1.25,
           "unit": "g",
           "amount": "1-1.5"
         },
         {
           "name": "지실",
-          "grams": null,
+          "grams": 1.25,
           "unit": "g",
           "amount": "1-1.5"
         }
@@ -98105,13 +98119,13 @@
       "herbs": [
         {
           "name": "후박",
-          "grams": null,
+          "grams": 22.5,
           "unit": "g",
           "amount": "15-30"
         },
         {
           "name": "내복자",
-          "grams": null,
+          "grams": 22.5,
           "unit": "g",
           "amount": "15-30"
         },
@@ -98141,7 +98155,7 @@
         },
         {
           "name": "망초",
-          "grams": null,
+          "grams": 12.0,
           "unit": "g",
           "amount": "9-15"
         }
@@ -103621,7 +103635,7 @@
         },
         {
           "name": "내복자",
-          "grams": null,
+          "grams": 22.5,
           "unit": "g",
           "amount": "15-30"
         },
@@ -106764,9 +106778,10 @@
         },
         {
           "name": "사당",
-          "grams": null,
+          "grams": 40.0,
           "unit": "",
-          "amount": "2"
+          "amount": "2",
+          "inferred": true
         }
       ]
     },
@@ -108351,9 +108366,10 @@
       "herbs": [
         {
           "name": "익원산",
-          "grams": null,
+          "grams": 40.0,
           "unit": "",
-          "amount": null
+          "amount": null,
+          "inferred": true
         },
         {
           "name": "건강",
@@ -108573,7 +108589,7 @@
         },
         {
           "name": "황기",
-          "grams": null,
+          "grams": 12.5,
           "unit": "g",
           "amount": "10-15"
         },
@@ -115604,9 +115620,10 @@
       "herbs": [
         {
           "name": "인삼패독산",
-          "grams": null,
+          "grams": 4.0,
           "unit": "",
-          "amount": null
+          "amount": null,
+          "inferred": true
         },
         {
           "name": "황련",
@@ -120359,13 +120376,13 @@
       "herbs": [
         {
           "name": "당귀",
-          "grams": null,
+          "grams": 15.0,
           "unit": "g",
           "amount": "11.25-18.75"
         },
         {
           "name": "숙지황",
-          "grams": null,
+          "grams": 9.375,
           "unit": "g",
           "amount": "7.5-11.25"
         },
@@ -121853,7 +121870,7 @@
       "herbs": [
         {
           "name": "숙지황",
-          "grams": null,
+          "grams": 14.0,
           "unit": "g",
           "amount": "12-16"
         },
@@ -121904,7 +121921,7 @@
       "herbs": [
         {
           "name": "숙지황",
-          "grams": null,
+          "grams": 16.0,
           "unit": "g",
           "amount": "12-20"
         },
@@ -121967,7 +121984,7 @@
       "herbs": [
         {
           "name": "숙지황",
-          "grams": null,
+          "grams": 15.0,
           "unit": "g",
           "amount": "11.25-18.75"
         },
@@ -127313,19 +127330,19 @@
       "herbs": [
         {
           "name": "숙지황",
-          "grams": null,
+          "grams": 50.0,
           "unit": "g",
           "amount": "20-80"
         },
         {
           "name": "감초",
-          "grams": null,
+          "grams": 8.0,
           "unit": "g",
           "amount": "4-12"
         },
         {
           "name": "당귀",
-          "grams": null,
+          "grams": 10.0,
           "unit": "g",
           "amount": "8-12"
         }
@@ -129239,15 +129256,17 @@
         },
         {
           "name": "생강",
-          "grams": null,
+          "grams": 8.0,
           "unit": "",
-          "amount": null
+          "amount": null,
+          "inferred": true
         },
         {
           "name": "대조",
-          "grams": null,
+          "grams": 8.0,
           "unit": "",
-          "amount": null
+          "amount": null,
+          "inferred": true
         }
       ]
     },
@@ -136118,7 +136137,7 @@
       "herbs": [
         {
           "name": "숙지황",
-          "grams": null,
+          "grams": 14.0,
           "unit": "g",
           "amount": "12-16"
         },
@@ -138185,15 +138204,17 @@
         },
         {
           "name": "조협",
-          "grams": null,
+          "grams": 4.0,
           "unit": "",
-          "amount": "1"
+          "amount": "1",
+          "inferred": true
         },
         {
           "name": "감초",
-          "grams": null,
+          "grams": 4.0,
           "unit": "",
-          "amount": "1"
+          "amount": "1",
+          "inferred": true
         },
         {
           "name": "천남성",
@@ -138224,13 +138245,13 @@
         },
         {
           "name": "조협",
-          "grams": null,
+          "grams": 2.65,
           "unit": "g",
           "amount": "2.3-3"
         },
         {
           "name": "감초",
-          "grams": null,
+          "grams": 2.65,
           "unit": "g",
           "amount": "2.3-3"
         },
@@ -139292,9 +139313,10 @@
       "herbs": [
         {
           "name": "이진탕",
-          "grams": null,
+          "grams": 2.0,
           "unit": "",
-          "amount": "1"
+          "amount": "1",
+          "inferred": true
         },
         {
           "name": "자소엽",
@@ -140081,15 +140103,17 @@
         },
         {
           "name": "조협",
-          "grams": null,
+          "grams": 4.0,
           "unit": "",
-          "amount": "1"
+          "amount": "1",
+          "inferred": true
         },
         {
           "name": "감초",
-          "grams": null,
+          "grams": 4.0,
           "unit": "",
-          "amount": "1"
+          "amount": "1",
+          "inferred": true
         },
         {
           "name": "생강",
@@ -141110,7 +141134,7 @@
         },
         {
           "name": "감초",
-          "grams": null,
+          "grams": 2.65,
           "unit": "g",
           "amount": "2.3-3"
         },
@@ -144599,9 +144623,10 @@
         },
         {
           "name": "원화",
-          "grams": null,
+          "grams": 2.0,
           "unit": "",
-          "amount": "1"
+          "amount": "1",
+          "inferred": true
         },
         {
           "name": "생강",
@@ -145322,15 +145347,17 @@
         },
         {
           "name": "당귀",
-          "grams": null,
+          "grams": 5.0,
           "unit": "",
-          "amount": null
+          "amount": null,
+          "inferred": true
         },
         {
           "name": "황기",
-          "grams": null,
+          "grams": 5.0,
           "unit": "",
-          "amount": null
+          "amount": null,
+          "inferred": true
         }
       ]
     },
@@ -146837,9 +146864,10 @@
       "herbs": [
         {
           "name": "합개",
-          "grams": null,
+          "grams": 20.0,
           "unit": "",
-          "amount": "1"
+          "amount": "1",
+          "inferred": true
         },
         {
           "name": "가자육",
@@ -149927,15 +149955,17 @@
         },
         {
           "name": "웅황",
-          "grams": null,
+          "grams": 4.0,
           "unit": "",
-          "amount": null
+          "amount": null,
+          "inferred": true
         },
         {
           "name": "주사",
-          "grams": null,
+          "grams": 4.0,
           "unit": "",
-          "amount": null
+          "amount": null,
+          "inferred": true
         }
       ]
     },
@@ -152231,7 +152261,7 @@
         },
         {
           "name": "부자",
-          "grams": null,
+          "grams": 2.4375,
           "unit": "g",
           "amount": "1.875-3"
         }
@@ -154106,7 +154136,7 @@
       "herbs": [
         {
           "name": "해삼",
-          "grams": null,
+          "grams": 15.0,
           "unit": "g",
           "amount": "11.25-18.75"
         },
@@ -155630,9 +155660,10 @@
         },
         {
           "name": "괴지",
-          "grams": null,
+          "grams": 37.5,
           "unit": "",
-          "amount": "60"
+          "amount": "60",
+          "inferred": true
         }
       ]
     },
@@ -157673,9 +157704,10 @@
         },
         {
           "name": "청염",
-          "grams": null,
+          "grams": 1.875,
           "unit": "",
-          "amount": "1"
+          "amount": "1",
+          "inferred": true
         }
       ]
     },
@@ -160295,7 +160327,7 @@
         },
         {
           "name": "부자",
-          "grams": null,
+          "grams": 6.0,
           "unit": "g",
           "amount": "4-8"
         }

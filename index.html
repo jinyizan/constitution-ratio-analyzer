@@ -342,8 +342,10 @@ function renderBar(doctor, ratio) {
 const DISPLAY_ONLY_UNITS = new Set(["소량", "合", "개", "cm", "각등분"]);
 
 function formatHerbLabel(entry) {
-  const { name, grams, unit, amount } = entry;
-  if (typeof grams === "number" && grams > 0) return `${name}(${grams}g)`;
+  const { name, grams, unit, amount, inferred } = entry;
+  // inferred=true: 계산에는 형제 본초와 동일한 용량을 쓰지만, 원문 자체엔 표기가
+  // 없었으므로 화면에는 그대로 공백(본초명만)으로 보여준다.
+  if (typeof grams === "number" && grams > 0 && !inferred) return `${name}(${grams}g)`;
   if (DISPLAY_ONLY_UNITS.has(unit)) return amount ? `${name}(${amount}${unit})` : `${name}(${unit})`;
   return name;
 }

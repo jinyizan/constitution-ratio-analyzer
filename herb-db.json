@@ -1,0 +1,2929 @@
+{
+  "herbs": [
+    {
+      "name": "갈근",
+      "csvId": "KMH3",
+      "csvName": "갈근",
+      "englishName": "Pueraria Root",
+      "latinName": "Puerariae Radix",
+      "originSpecies": "칡",
+      "scientificNames": "Pueraria lobata Ohwi",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "감수",
+      "csvId": "KMH8",
+      "csvName": "감수",
+      "englishName": null,
+      "latinName": "Euphorbiae Kansui Radix",
+      "originSpecies": "감수",
+      "scientificNames": "Euphorbia kansui Liou ex Wang",
+      "part": "덩이뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "감초",
+      "csvId": "KMH9",
+      "csvName": "감초",
+      "englishName": "Licorice",
+      "latinName": "Glycyrrhizae Radix et Rhizoma",
+      "originSpecies": "감초, 광과감초, 창과감초",
+      "scientificNames": "Glycyrrhiza uralensis Fischer, Glycyrrhiza glabra Linn, Glycyrrhiza inflata Batal.",
+      "part": "뿌리, 뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "갱미",
+      "csvId": "KMH19",
+      "csvName": "갱미",
+      "englishName": null,
+      "latinName": "Oryzae Semen",
+      "originSpecies": "벼",
+      "scientificNames": "Oryza sativa Linn",
+      "part": null,
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "태양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "건강",
+      "csvId": "KMH21",
+      "csvName": "건강",
+      "englishName": "Ginger",
+      "latinName": "Zingiberis Rhizoma",
+      "originSpecies": "생강",
+      "scientificNames": "Zingiber officile Roscoe",
+      "part": "뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "계자황",
+      "csvId": null,
+      "csvName": null,
+      "englishName": null,
+      "latinName": null,
+      "originSpecies": null,
+      "scientificNames": null,
+      "part": null,
+      "matched": false,
+      "matchType": "unmatched",
+      "note": "동물성(달걀노른자, 미등재)",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "unclassified"
+    },
+    {
+      "name": "계지",
+      "csvId": "KMH39",
+      "csvName": "계지",
+      "englishName": null,
+      "latinName": "Cinmomi Ramulus",
+      "originSpecies": "육계",
+      "scientificNames": "Cinmomum cassia J.Presl",
+      "part": "어린가지",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "과루근",
+      "csvId": null,
+      "csvName": null,
+      "englishName": null,
+      "latinName": null,
+      "originSpecies": null,
+      "scientificNames": null,
+      "part": null,
+      "matched": false,
+      "matchType": "unmatched",
+      "note": "CSV 미등재(과루 계열 전체 없음)",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "과루실",
+      "csvId": null,
+      "csvName": null,
+      "englishName": null,
+      "latinName": null,
+      "originSpecies": null,
+      "scientificNames": null,
+      "part": null,
+      "matched": false,
+      "matchType": "unmatched",
+      "note": "CSV 미등재(과루 계열 전체 없음)",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "alias"
+    },
+    {
+      "name": "과체",
+      "csvId": "KMH66",
+      "csvName": "과체",
+      "englishName": null,
+      "latinName": "Melonis Pedicellus",
+      "originSpecies": "참외",
+      "scientificNames": "Cucumis melo Linn",
+      "part": "열매꼭지",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "교이",
+      "csvId": "KMH80",
+      "csvName": "교이",
+      "englishName": null,
+      "latinName": "Oryzae Gluten",
+      "originSpecies": "벼, 찰벼",
+      "scientificNames": "Oryza sativa Linn, Oryza sativa Linn var. glutinosa Matsumura",
+      "part": "씨, 당화시켜 농축",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "unclassified"
+    },
+    {
+      "name": "길경",
+      "csvId": "KMH111",
+      "csvName": "길경",
+      "englishName": "Platycodon Root",
+      "latinName": "Platycodonis Radix",
+      "originSpecies": "도라지",
+      "scientificNames": "Platycodon grandiflorum A. De Candolle",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "당귀",
+      "csvId": "KMH158",
+      "csvName": "당귀",
+      "englishName": "Angelica Gigas Root",
+      "latinName": "Angelicae Gigantis Radix",
+      "originSpecies": "참당귀",
+      "scientificNames": "Angelica gigas kai",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "대극",
+      "csvId": "KMH162",
+      "csvName": "대극",
+      "englishName": null,
+      "latinName": "Euphorbiae Pekinensis Radix",
+      "originSpecies": "대극",
+      "scientificNames": "Euphorbia pekinensis Ruprecht",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": "소양인",
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "대자석",
+      "csvId": "KMH168",
+      "csvName": "대자석",
+      "englishName": "Haematite",
+      "latinName": "Haematitum",
+      "originSpecies": "산화물광물 적철석",
+      "scientificNames": null,
+      "part": null,
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "unclassified"
+    },
+    {
+      "name": "대조",
+      "csvId": "KMH171",
+      "csvName": "대추",
+      "englishName": "Jujube",
+      "latinName": "Zizyphi Fructus",
+      "originSpecies": "대추나무, 보은대추나무",
+      "scientificNames": "Zizyphus jujuba Miller var. inermis Rehder, Zizyphus jujuba Miller var. hoonensis T. B. Lee",
+      "part": "열매",
+      "matched": true,
+      "matchType": "alias",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "대황",
+      "csvId": "KMH173",
+      "csvName": "대황",
+      "englishName": "Rhubarb",
+      "latinName": "Rhei Radix et Rhizoma",
+      "originSpecies": "장엽대황, 탕구트대황, 약용대황",
+      "scientificNames": "Rheum palmatum Linn, Rheum tanguticum Maximowicz ex Balf, Rheum officile Baillon",
+      "part": "뿌리, 뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "도인",
+      "csvId": "KMH179",
+      "csvName": "도인",
+      "englishName": "Peach Kernel",
+      "latinName": "Persicae Semen",
+      "originSpecies": "복숭아나무, 산복사",
+      "scientificNames": "Prunus persica Batsch, Prunus davidia Franchet",
+      "part": "씨",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "태양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "마자인",
+      "csvId": "KMH215",
+      "csvName": "마인",
+      "englishName": null,
+      "latinName": "Canbis Semen",
+      "originSpecies": "삼",
+      "scientificNames": "Canbis sativa Linn",
+      "part": "씨",
+      "matched": true,
+      "matchType": "alias",
+      "constitutions": {
+        "이제마": null,
+        "원지상": "태음인",
+        "김주": null,
+        "손영석": null,
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "alias"
+    },
+    {
+      "name": "마황",
+      "csvId": "KMH219",
+      "csvName": "마황",
+      "englishName": "Ephedra Herb",
+      "latinName": "Ephedrae Herba",
+      "originSpecies": "초마황, 중마황, 목적마황",
+      "scientificNames": "Ephedra sinica Stapf, Ephedra intermedia Schrenk et C. A. Meyer, Ephedra equiseti Bunge",
+      "part": "초질경",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "망초",
+      "csvId": "KMH228",
+      "csvName": "망초",
+      "englishName": "Glauber's salt",
+      "latinName": "trii Sulfas",
+      "originSpecies": "황산염광물",
+      "scientificNames": null,
+      "part": null,
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "맥문동",
+      "csvId": "KMH231",
+      "csvName": "맥문동",
+      "englishName": "Liriope Tuber",
+      "latinName": "Liriopis seu Ophiopogonis Tuber",
+      "originSpecies": "맥문동, 소엽맥문동",
+      "scientificNames": "Liriope platyphylla Wang et Tang, Ophiopogon japonicus KerGawler",
+      "part": "뿌리의 팽대부",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "alias"
+    },
+    {
+      "name": "맹충",
+      "csvId": "KMH233",
+      "csvName": "맹충",
+      "englishName": null,
+      "latinName": "Tabanus",
+      "originSpecies": "재등에, 기타 동속곤충",
+      "scientificNames": "Tabanus mandarinus Schiner",
+      "part": "암컷 성충",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "unclassified"
+    },
+    {
+      "name": "모려",
+      "csvId": "KMH238",
+      "csvName": "모려",
+      "englishName": "Oyster Shell",
+      "latinName": "Ostreae Testa",
+      "originSpecies": "굴, 대련만모려, 근강모려",
+      "scientificNames": "Ostrea gigas Thunberg, Ostrea talienwhanensis Crosse, Ostrea rivularis Gould",
+      "part": "껍질",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "목통",
+      "csvId": "KMH252",
+      "csvName": "목통",
+      "englishName": "Akebia Stem",
+      "latinName": "Akebiae Caulis",
+      "originSpecies": "으름덩굴",
+      "scientificNames": "Akebia quita Decaisne",
+      "part": "줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "문합",
+      "csvId": "KMH259",
+      "csvName": "문합",
+      "englishName": null,
+      "latinName": "Meretricis Concha",
+      "originSpecies": "무명조개, 백합",
+      "scientificNames": "Meretrix meretrix Linn, Mereterix lusoria Rding",
+      "part": "껍질",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": "태양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "반하",
+      "csvId": "KMH276",
+      "csvName": "반하",
+      "englishName": "Pinellia Tuber",
+      "latinName": "Pinelliae Tuber",
+      "originSpecies": "반하",
+      "scientificNames": "Pinellia terta Breitenbach",
+      "part": "덩이줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "백두옹",
+      "csvId": "KMH288",
+      "csvName": "백두옹",
+      "englishName": null,
+      "latinName": "Pulsatillae Radix",
+      "originSpecies": "할미꽃, 백두옹",
+      "scientificNames": "Pulsatilla korea kai, Pulsatilla chinensis Regel",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": "태음인",
+        "류주열": null
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "백밀",
+      "csvId": null,
+      "csvName": null,
+      "englishName": null,
+      "latinName": null,
+      "originSpecies": null,
+      "scientificNames": null,
+      "part": null,
+      "matched": false,
+      "matchType": "unmatched",
+      "note": "식품(꿀, 미등재)",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "unclassified"
+    },
+    {
+      "name": "백분",
+      "csvId": null,
+      "csvName": null,
+      "englishName": null,
+      "latinName": null,
+      "originSpecies": null,
+      "scientificNames": null,
+      "part": null,
+      "matched": false,
+      "matchType": "unmatched",
+      "note": "미상(미등재)",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "unclassified"
+    },
+    {
+      "name": "백출",
+      "csvId": "KMH305",
+      "csvName": "백출",
+      "englishName": "Atractylodes Rhizome White",
+      "latinName": "Atractylodis Rhizoma Alba",
+      "originSpecies": "삽주, 백출",
+      "scientificNames": "Atractylodes japonica Koidzumi, Atractylodes macrocephala Koidzumi",
+      "part": "뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "복령",
+      "csvId": "KMH318",
+      "csvName": "복령",
+      "englishName": "Poria",
+      "latinName": "Poria Sclerotium",
+      "originSpecies": "복령",
+      "scientificNames": "Poria cocos Wolf",
+      "part": "균핵",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "봉밀",
+      "csvId": null,
+      "csvName": null,
+      "englishName": null,
+      "latinName": null,
+      "originSpecies": null,
+      "scientificNames": null,
+      "part": null,
+      "matched": false,
+      "matchType": "unmatched",
+      "note": "식품(꿀, 미등재)",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "부자",
+      "csvId": "KMH326",
+      "csvName": "부자",
+      "englishName": "Prepared Aconite",
+      "latinName": "Aconiti Lateralis Radix Preparata",
+      "originSpecies": "오두",
+      "scientificNames": "Aconitum carmichaeli Debeaux",
+      "part": "자근",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "상륙근",
+      "csvId": "KMH379",
+      "csvName": "상륙",
+      "englishName": null,
+      "latinName": "Phytolaccae Radix",
+      "originSpecies": "자리공, 미국자리공",
+      "scientificNames": "Phytolacca esculenta Houttuyn, Phytolacca america Linn",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "alias",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "unclassified"
+    },
+    {
+      "name": "생강",
+      "csvId": "KMH387",
+      "csvName": "생강",
+      "englishName": "raw ginger",
+      "latinName": "Zingiberis Rhizoma Recens",
+      "originSpecies": "생강",
+      "scientificNames": "Zingiber officile Roscoe",
+      "part": "뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "생재백피",
+      "csvId": "KMH380",
+      "csvName": "상백피",
+      "englishName": "Mulberry Root Bark",
+      "latinName": "Mori Radicis Cortex",
+      "originSpecies": "뽕나무",
+      "scientificNames": "Morus alba Linn",
+      "part": "뿌리껍질",
+      "matched": true,
+      "matchType": "alias",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "alias"
+    },
+    {
+      "name": "생지황",
+      "csvId": "KMH389",
+      "csvName": "생지황",
+      "englishName": "fresh rehmania root",
+      "latinName": "Rehmanniae Radix Recens",
+      "originSpecies": "지황",
+      "scientificNames": "Rehmannia glutinosa (Gaertner) Liboschitz ex Steudel",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "석고",
+      "csvId": "KMH396",
+      "csvName": "석고",
+      "englishName": null,
+      "latinName": "Gypsum Fibrosum",
+      "originSpecies": "황산염광물",
+      "scientificNames": null,
+      "part": null,
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "선복화",
+      "csvId": "KMH411",
+      "csvName": "선복화",
+      "englishName": null,
+      "latinName": "Inulae Flos",
+      "originSpecies": "금불초, 구아선복화",
+      "scientificNames": "Inula japonica Thunberg, Inula britannica Linn",
+      "part": "꽃",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": "소음인",
+        "류주열": null
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "세신",
+      "csvId": "KMH418",
+      "csvName": "세신",
+      "englishName": "Asiasarum Root and Rhizome",
+      "latinName": "Asiasari Radix et Rhizoma",
+      "originSpecies": "민족도리풀, 서울족도리풀",
+      "scientificNames": "Asiasarum heterotropoides F. Maekawa var. mandshuricum F. Maekawa, Asiasarum sieboldii Miquel var. seoulense kai",
+      "part": "뿌리, 뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "속옷",
+      "csvId": null,
+      "csvName": null,
+      "englishName": null,
+      "latinName": null,
+      "originSpecies": null,
+      "scientificNames": null,
+      "part": null,
+      "matched": false,
+      "matchType": "unmatched",
+      "note": "포목류(소곤산에 쓰인 헌 잠방이, 본초 아님)",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "unclassified"
+    },
+    {
+      "name": "수질",
+      "csvId": "KMH443",
+      "csvName": "수질",
+      "englishName": null,
+      "latinName": "Hirudo",
+      "originSpecies": "참거머리, 말거머리",
+      "scientificNames": "Hirudo niponica Whitman, Whitmania pigra Whitman",
+      "part": "몸체",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "승마",
+      "csvId": "KMH448",
+      "csvName": "승마",
+      "englishName": "Cimicifuga Rhizome",
+      "latinName": "Cimicifugae Rhizoma",
+      "originSpecies": "승마, 촛대승마, 눈빛승마, 황새승마",
+      "scientificNames": "Cimicifuga heracleifolia Komarov, Cimicifuga simplex Wormskjord, Cimicifuga dahurica Maximowicz, Cimicifuga foetida Linn",
+      "part": "뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "시호",
+      "csvId": "KMH453",
+      "csvName": "시호",
+      "englishName": "Bupleurum Root",
+      "latinName": "Bupleuri Radix",
+      "originSpecies": "시호, 변종",
+      "scientificNames": "Bupleurum falcatum Linn",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "식밀",
+      "csvId": null,
+      "csvName": null,
+      "englishName": null,
+      "latinName": null,
+      "originSpecies": null,
+      "scientificNames": null,
+      "part": null,
+      "matched": false,
+      "matchType": "unmatched",
+      "note": "식품(꿀, 미등재)",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "unclassified"
+    },
+    {
+      "name": "식초",
+      "csvId": null,
+      "csvName": null,
+      "englishName": null,
+      "latinName": null,
+      "originSpecies": null,
+      "scientificNames": null,
+      "part": null,
+      "matched": false,
+      "matchType": "unmatched",
+      "note": "식품(미등재)",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "unclassified"
+    },
+    {
+      "name": "아교",
+      "csvId": "KMH458",
+      "csvName": "아교",
+      "englishName": null,
+      "latinName": "Asini Corii Colla",
+      "originSpecies": "당나귀, 소",
+      "scientificNames": "Equus asinus Linne, Bos taurus Linn var. domesticus Gmelin",
+      "part": "교질",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "연교",
+      "csvId": "KMH491",
+      "csvName": "연교",
+      "englishName": "Forsythia Fruit",
+      "latinName": "Forsythiae Fructus",
+      "originSpecies": "의성개나리, 연교",
+      "scientificNames": "Forsythia viridissima Lindley, Forsythia suspensa Vahl",
+      "part": "열매",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "연단",
+      "csvId": null,
+      "csvName": null,
+      "englishName": null,
+      "latinName": null,
+      "originSpecies": null,
+      "scientificNames": null,
+      "part": null,
+      "matched": false,
+      "matchType": "unmatched",
+      "note": "광물(사산화삼납, 미등재)",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "unclassified"
+    },
+    {
+      "name": "오매",
+      "csvId": "KMH510",
+      "csvName": "오매",
+      "englishName": "Mume Fruit",
+      "latinName": "Mume Fructus",
+      "originSpecies": "매실나무",
+      "scientificNames": "Prunus mume Siebold et Zuccarini",
+      "part": "열매",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "오미자",
+      "csvId": "KMH511",
+      "csvName": "오미자",
+      "englishName": "Schisandra Fruit",
+      "latinName": "Schisandrae Fructus",
+      "originSpecies": "오미자",
+      "scientificNames": "Schisandra chinensis (Turcz.) Baillon",
+      "part": "열매",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "오수유",
+      "csvId": "KMH514",
+      "csvName": "오수유",
+      "englishName": "Evodia Fruit",
+      "latinName": "Evodiae Fructus",
+      "originSpecies": "오수유, 석호, 소모오수유",
+      "scientificNames": "Evodia rutaecarpa Bentham, Evodia rutaecarpa Bentham var. officilis Huang, Evodia rutaecarpa Bentham var. bodinieri Huang",
+      "part": "열매",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "용골",
+      "csvId": "KMH527",
+      "csvName": "용골",
+      "englishName": "Longgu",
+      "latinName": "Fossilia Ossis Mastodi",
+      "originSpecies": "큰 포유동물",
+      "scientificNames": null,
+      "part": "뼈",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "우여량",
+      "csvId": null,
+      "csvName": null,
+      "englishName": null,
+      "latinName": null,
+      "originSpecies": null,
+      "scientificNames": null,
+      "part": null,
+      "matched": false,
+      "matchType": "unmatched",
+      "note": "광물(禹餘糧, 미등재)",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "unclassified"
+    },
+    {
+      "name": "원화",
+      "csvId": "KMH556",
+      "csvName": "원화",
+      "englishName": null,
+      "latinName": "Genkwae Flos",
+      "originSpecies": "팥꽃나무",
+      "scientificNames": "Daphne genkwa Siebold et Zuccarini",
+      "part": "꽃봉오리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "unclassified"
+    },
+    {
+      "name": "위유",
+      "csvId": "KMH519",
+      "csvName": "옥죽",
+      "englishName": null,
+      "latinName": "Polygoti Odorati Rhizoma",
+      "originSpecies": "둥굴레, 동속근연식물",
+      "scientificNames": "Polygotum odoratum Druce var. pluriflorum Ohwi",
+      "part": "뿌리줄기",
+      "matched": true,
+      "matchType": "alias",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": "소음인",
+        "류주열": "태양인"
+      },
+      "constitutionMatchType": "alias"
+    },
+    {
+      "name": "인뇨",
+      "csvId": null,
+      "csvName": null,
+      "englishName": null,
+      "latinName": null,
+      "originSpecies": null,
+      "scientificNames": null,
+      "part": null,
+      "matched": false,
+      "matchType": "unmatched",
+      "note": "인체 유래(사람 오줌, 미등재)",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "unclassified"
+    },
+    {
+      "name": "인삼",
+      "csvId": "KMH584",
+      "csvName": "인삼",
+      "englishName": "Ginseng",
+      "latinName": "Ginseng Radix",
+      "originSpecies": "인삼",
+      "scientificNames": "Pax ginseng C. A. Meyer",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "인진호",
+      "csvId": "KMH587",
+      "csvName": "인진호",
+      "englishName": null,
+      "latinName": "Artemisiae Capillaris Herba",
+      "originSpecies": "사철쑥",
+      "scientificNames": "Artemisia capillaris Thunberg",
+      "part": "지상부",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "작약",
+      "csvId": "KMH614",
+      "csvName": "작약",
+      "englishName": "Peony Root",
+      "latinName": "Paeoniae Radix",
+      "originSpecies": "작약, 동속근연식물",
+      "scientificNames": "Paeonia lactiflora Pallas",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "alias"
+    },
+    {
+      "name": "저담",
+      "csvId": "KMH619",
+      "csvName": "저담",
+      "englishName": "Pig Bile",
+      "latinName": "Suis Fel",
+      "originSpecies": "멧돼지, 돼지",
+      "scientificNames": "Sus scrofa Linn, Sus scrofa domestica Brisson",
+      "part": "담즙",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "저담즙",
+      "csvId": "KMH619",
+      "csvName": "저담",
+      "englishName": "Pig Bile",
+      "latinName": "Suis Fel",
+      "originSpecies": "멧돼지, 돼지",
+      "scientificNames": "Sus scrofa Linn, Sus scrofa domestica Brisson",
+      "part": "담즙",
+      "matched": true,
+      "matchType": "alias",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "alias"
+    },
+    {
+      "name": "저령",
+      "csvId": "KMH620",
+      "csvName": "저령",
+      "englishName": "Polyporus Sclerotium",
+      "latinName": "Polyporus",
+      "originSpecies": "저령",
+      "scientificNames": "Polyporus umbellatus Fries",
+      "part": "균핵",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "저부",
+      "csvId": null,
+      "csvName": null,
+      "englishName": null,
+      "latinName": null,
+      "originSpecies": null,
+      "scientificNames": null,
+      "part": null,
+      "matched": false,
+      "matchType": "unmatched",
+      "note": "동물성(돼지 조직 관련, 미등재)",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "unclassified"
+    },
+    {
+      "name": "적석지",
+      "csvId": "KMH624",
+      "csvName": "적석지",
+      "englishName": "Halloysite",
+      "latinName": "Halloysitum Rubrum",
+      "originSpecies": "규산염광물 다수고령토",
+      "scientificNames": null,
+      "part": null,
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": null
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "적소두",
+      "csvId": "KMH627",
+      "csvName": "적소두",
+      "englishName": null,
+      "latinName": "Vige Angularis Semen",
+      "originSpecies": "팥, 덩굴팥",
+      "scientificNames": "Vig angularis (Willd.) Ohwi & H. Ohashi, Vig umbellata (Thunb.) Ohwi & H. Ohashi",
+      "part": "씨",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": "태음인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "정력",
+      "csvId": "KMH638",
+      "csvName": "정력자",
+      "englishName": null,
+      "latinName": "Lepidii seu Descurainiae Semen",
+      "originSpecies": "다닥냉이, 재쑥",
+      "scientificNames": "Lepidium apetalum Willdenow, Descurainia sophia Webb ex Prantl",
+      "part": "씨",
+      "matched": true,
+      "matchType": "alias",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": "태음인",
+        "류주열": null
+      },
+      "constitutionMatchType": "alias"
+    },
+    {
+      "name": "정력자",
+      "csvId": "KMH638",
+      "csvName": "정력자",
+      "englishName": null,
+      "latinName": "Lepidii seu Descurainiae Semen",
+      "originSpecies": "다닥냉이, 재쑥",
+      "scientificNames": "Lepidium apetalum Willdenow, Descurainia sophia Webb ex Prantl",
+      "part": "씨",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": "태음인",
+        "류주열": null
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "죽엽",
+      "csvId": "KMH157",
+      "csvName": "담죽엽",
+      "englishName": null,
+      "latinName": "Lophatheri Herba",
+      "originSpecies": "조릿대풀",
+      "scientificNames": "Lophatherum gracile Bronghiart",
+      "part": "지상부",
+      "matched": true,
+      "matchType": "alias",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "지모",
+      "csvId": "KMH666",
+      "csvName": "지모",
+      "englishName": "Anemarrhe Rhizome",
+      "latinName": "Anemarrhee Rhizoma",
+      "originSpecies": "지모",
+      "scientificNames": "Anemarrhe asphodeloides Bunge",
+      "part": "뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "지실",
+      "csvId": "KMH669",
+      "csvName": "지실",
+      "englishName": "Poncirus Immature Fruit",
+      "latinName": "Ponciri Fructus Immaturus",
+      "originSpecies": "탱자나무",
+      "scientificNames": "Poncirus trifoliata Rafinesque",
+      "part": "열매",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "진피",
+      "csvId": "KMH678",
+      "csvName": "진피",
+      "englishName": "Citrus Unshiu Peel",
+      "latinName": "Citri Unshius Pericarpium",
+      "originSpecies": "귤나무, Citrus reticulata",
+      "scientificNames": "Citrus unshiu Markovich, Citrus reticulata  Blanco",
+      "part": "열매껍질",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "천문동",
+      "csvId": "KMH697",
+      "csvName": "천문동",
+      "englishName": "Asparagus Tuber",
+      "latinName": "Asparagi Tuber",
+      "originSpecies": "천문동",
+      "scientificNames": "Asparagus cochinchinensis Merrill",
+      "part": "덩이뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "alias"
+    },
+    {
+      "name": "촉초",
+      "csvId": "KMH370",
+      "csvName": "산초",
+      "englishName": "Zanthoxylum Peel",
+      "latinName": "Zanthoxyli Pericarpium",
+      "originSpecies": "초피나무, 산초나무, 화초",
+      "scientificNames": "Zanthoxylum piperitum De Candolle, Zanthoxylum schinifolium Siebold et Zuccarini, Zanthoxylum bungeanum Maximowicz",
+      "part": "열매껍질",
+      "matched": true,
+      "matchType": "alias",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "alias"
+    },
+    {
+      "name": "촉칠",
+      "csvId": "KMH381",
+      "csvName": "상산",
+      "englishName": null,
+      "latinName": "Dichroae Radix",
+      "originSpecies": "상산",
+      "scientificNames": "Dichroa febrifuga Lour.",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "alias",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": "태음인",
+        "류주열": null
+      },
+      "constitutionMatchType": "alias"
+    },
+    {
+      "name": "총백",
+      "csvId": "KMH725",
+      "csvName": "총백",
+      "englishName": "Ciboule Root, Fistular onion stalk",
+      "latinName": "Allii Fistulosi Bulbus",
+      "originSpecies": "파",
+      "scientificNames": "Allium fistulosum Linn",
+      "part": "비늘줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "unclassified"
+    },
+    {
+      "name": "치자",
+      "csvId": "KMH730",
+      "csvName": "치자",
+      "englishName": "Gardenia Fruit",
+      "latinName": "Gardeniae Fructus",
+      "originSpecies": "치자나무",
+      "scientificNames": "Gardenia jasminoides Ellis",
+      "part": "열매",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "택사",
+      "csvId": "KMH737",
+      "csvName": "택사",
+      "englishName": "Alisma Rhizome",
+      "latinName": "Alismatis Rhizoma",
+      "originSpecies": "질경이택사",
+      "scientificNames": "Alisma orientale Juzepzuk",
+      "part": "덩이줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "토과근",
+      "csvId": null,
+      "csvName": null,
+      "englishName": null,
+      "latinName": null,
+      "originSpecies": null,
+      "scientificNames": null,
+      "part": null,
+      "matched": false,
+      "matchType": "unmatched",
+      "note": "CSV 미등재",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "unclassified"
+    },
+    {
+      "name": "파두",
+      "csvId": "KMH754",
+      "csvName": "파두",
+      "englishName": "Croton Seed",
+      "latinName": "Crotonis Semen",
+      "originSpecies": "파두",
+      "scientificNames": "Croton tiglium Linn",
+      "part": "씨",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "패모",
+      "csvId": "KMH635",
+      "csvName": "절패모",
+      "englishName": "Fritillaria Thunbergii Bulb",
+      "latinName": "Fritillariae Thunbergii Bulbus",
+      "originSpecies": "중국패모",
+      "scientificNames": "Fritillaria thunbergii Miquel",
+      "part": "비늘줄기",
+      "matched": true,
+      "matchType": "alias",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "alias"
+    },
+    {
+      "name": "해조",
+      "csvId": "KMH798",
+      "csvName": "해조",
+      "englishName": null,
+      "latinName": "Sargassum",
+      "originSpecies": "톳, 알쏭이모자반",
+      "scientificNames": "Hijikia fusiforme Okamura, Sargassum pallidum C. Agardh",
+      "part": "전조",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": "태음인",
+        "김주": null,
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "행인",
+      "csvId": "KMH801",
+      "csvName": "행인",
+      "englishName": "Apricot Kernel",
+      "latinName": "Armeniacae Semen",
+      "originSpecies": "살구나무, 개살구나무, 시베시아살구, 아르메니아살구",
+      "scientificNames": "Prunus armeniaca Linn var. ansu Maximowicz, Prunus mandshurica Koehne var. glabra kai, Prunus sibirica Linn, Prunus armeniaca Linn",
+      "part": "씨",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "향시",
+      "csvId": "KMH195",
+      "csvName": "두시",
+      "englishName": null,
+      "latinName": "Glycine Semen Preparata",
+      "originSpecies": "콩",
+      "scientificNames": "Glycine max Merrill",
+      "part": "씨를 발효시킨 것",
+      "matched": true,
+      "matchType": "alias",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": null,
+        "손영석": null,
+        "류주열": null
+      },
+      "constitutionMatchType": "unclassified"
+    },
+    {
+      "name": "활석",
+      "csvId": "KMH839",
+      "csvName": "활석",
+      "englishName": null,
+      "latinName": "Talcum",
+      "originSpecies": "함수규산마그네슘",
+      "scientificNames": null,
+      "part": null,
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "황금",
+      "csvId": "KMH841",
+      "csvName": "황금",
+      "englishName": "Scutellaria Root",
+      "latinName": "Scutellariae Radix",
+      "originSpecies": "속썩은풀",
+      "scientificNames": "Scutellaria baicalensis Georgi",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "황련",
+      "csvId": "KMH844",
+      "csvName": "황련",
+      "englishName": "Coptis Rhizome",
+      "latinName": "Coptidis Rhizoma",
+      "originSpecies": "황련, 중국황련, 삼각엽황련, 운련",
+      "scientificNames": "Coptis japonica Makino, Coptis chinensis Franchet, Coptis deltoidea C. Y. Cheng et Hsiao, Coptis teeta Wallich",
+      "part": "뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "황백",
+      "csvId": "KMH848",
+      "csvName": "황백",
+      "englishName": "Phellodendron Bark",
+      "latinName": "Phellodendri Cortex",
+      "originSpecies": "황벽나무, 황피수",
+      "scientificNames": "Phellodendron amurense Ruprecht, Phellodendron chinense Schneider",
+      "part": "줄기껍질",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "후박",
+      "csvId": "KMH860",
+      "csvName": "후박",
+      "englishName": "Magnolia Bark",
+      "latinName": "Magnoliae Cortex",
+      "originSpecies": "일본목련, 후박, 요엽후박",
+      "scientificNames": "Magnolia ovobata Thunberg, Magnolia officilis Rehder et Wilson, Magnolia officilis Rehder et Wilson var. biloba Rehder et Wilson",
+      "part": "줄기껍질",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    }
+  ],
+  "formulas": [
+    {
+      "name": "계지탕",
+      "herbs": [
+        "계지",
+        "작약",
+        "감초",
+        "생강",
+        "대조"
+      ]
+    },
+    {
+      "name": "계지가갈근탕",
+      "herbs": [
+        "갈근",
+        "작약",
+        "생강",
+        "감초",
+        "대조",
+        "계지"
+      ]
+    },
+    {
+      "name": "계지가부자탕",
+      "herbs": [
+        "계지",
+        "작약",
+        "감초",
+        "생강",
+        "대조",
+        "부자"
+      ]
+    },
+    {
+      "name": "계지거작약탕",
+      "herbs": [
+        "계지",
+        "감초",
+        "생강",
+        "대조"
+      ]
+    },
+    {
+      "name": "계지거작약가부자탕",
+      "herbs": [
+        "계지",
+        "감초",
+        "생강",
+        "대조",
+        "부자"
+      ]
+    },
+    {
+      "name": "계지마황각반탕",
+      "herbs": [
+        "계지",
+        "작약",
+        "생강",
+        "감초",
+        "마황",
+        "대조",
+        "행인"
+      ]
+    },
+    {
+      "name": "계지이마황일탕",
+      "herbs": [
+        "계지",
+        "작약",
+        "마황",
+        "생강",
+        "행인",
+        "감초",
+        "대조"
+      ]
+    },
+    {
+      "name": "계지이월비일탕",
+      "herbs": [
+        "계지",
+        "작약",
+        "마황",
+        "감초",
+        "대조",
+        "생강",
+        "석고"
+      ]
+    },
+    {
+      "name": "계지거계가복령백출탕",
+      "herbs": [
+        "작약",
+        "감초",
+        "생강",
+        "백출",
+        "복령",
+        "대조"
+      ]
+    },
+    {
+      "name": "감초건강탕",
+      "herbs": [
+        "감초",
+        "건강"
+      ]
+    },
+    {
+      "name": "작약감초탕",
+      "herbs": [
+        "작약",
+        "감초"
+      ]
+    },
+    {
+      "name": "갈근탕",
+      "herbs": [
+        "갈근",
+        "마황",
+        "계지",
+        "생강",
+        "감초",
+        "작약",
+        "대조"
+      ]
+    },
+    {
+      "name": "갈근가반하탕",
+      "herbs": [
+        "갈근",
+        "마황",
+        "감초",
+        "작약",
+        "계지",
+        "생강",
+        "반하",
+        "대조"
+      ]
+    },
+    {
+      "name": "갈근황련황금탕",
+      "herbs": [
+        "갈근",
+        "감초",
+        "황금",
+        "황련"
+      ]
+    },
+    {
+      "name": "마황탕",
+      "herbs": [
+        "마황",
+        "계지",
+        "감초",
+        "행인"
+      ]
+    },
+    {
+      "name": "대청룡탕",
+      "herbs": [
+        "마황",
+        "계지",
+        "감초",
+        "행인",
+        "생강",
+        "대조",
+        "석고"
+      ]
+    },
+    {
+      "name": "소청룡탕",
+      "herbs": [
+        "마황",
+        "작약",
+        "세신",
+        "건강",
+        "감초",
+        "계지",
+        "오미자",
+        "반하"
+      ]
+    },
+    {
+      "name": "계지가후박행자탕",
+      "herbs": [
+        "계지",
+        "감초",
+        "생강",
+        "작약",
+        "대조",
+        "후박",
+        "행인"
+      ]
+    },
+    {
+      "name": "계지가작약생강각일량인삼삼량신가탕",
+      "herbs": [
+        "계지",
+        "작약",
+        "감초",
+        "인삼",
+        "대조",
+        "생강"
+      ]
+    },
+    {
+      "name": "마황행인감초석고탕",
+      "herbs": [
+        "마황",
+        "행인",
+        "감초",
+        "석고"
+      ]
+    },
+    {
+      "name": "계지감초탕",
+      "herbs": [
+        "계지",
+        "감초"
+      ]
+    },
+    {
+      "name": "복령계지감초대조탕",
+      "herbs": [
+        "복령",
+        "계지",
+        "감초",
+        "대조"
+      ]
+    },
+    {
+      "name": "후박생강반하감초인삼탕",
+      "herbs": [
+        "후박",
+        "생강",
+        "반하",
+        "감초",
+        "인삼"
+      ]
+    },
+    {
+      "name": "복령계지백출감초탕",
+      "herbs": [
+        "복령",
+        "계지",
+        "백출",
+        "감초"
+      ]
+    },
+    {
+      "name": "작약감초부자탕",
+      "herbs": [
+        "작약",
+        "감초",
+        "부자"
+      ]
+    },
+    {
+      "name": "복령회역탕",
+      "herbs": [
+        "복령",
+        "인삼",
+        "부자",
+        "감초",
+        "건강"
+      ]
+    },
+    {
+      "name": "조위승기탕",
+      "herbs": [
+        "망초",
+        "감초",
+        "대황"
+      ]
+    },
+    {
+      "name": "오령산료",
+      "herbs": [
+        "저령",
+        "택사",
+        "백출",
+        "복령",
+        "계지"
+      ]
+    },
+    {
+      "name": "복령감초탕",
+      "herbs": [
+        "복령",
+        "계지",
+        "감초",
+        "생강"
+      ]
+    },
+    {
+      "name": "치자시탕",
+      "herbs": [
+        "치자",
+        "향시"
+      ]
+    },
+    {
+      "name": "치자감초시탕",
+      "herbs": [
+        "치자",
+        "감초",
+        "향시"
+      ]
+    },
+    {
+      "name": "치자생강시탕",
+      "herbs": [
+        "치자",
+        "생강",
+        "향시"
+      ]
+    },
+    {
+      "name": "치자후박탕",
+      "herbs": [
+        "치자",
+        "후박",
+        "지실"
+      ]
+    },
+    {
+      "name": "치자건강탕",
+      "herbs": [
+        "치자",
+        "건강"
+      ]
+    },
+    {
+      "name": "건강부자탕",
+      "herbs": [
+        "건강",
+        "부자"
+      ]
+    },
+    {
+      "name": "소시호탕",
+      "herbs": [
+        "시호",
+        "황금",
+        "인삼",
+        "반하",
+        "감초",
+        "생강",
+        "대조"
+      ]
+    },
+    {
+      "name": "소건중탕",
+      "herbs": [
+        "계지",
+        "감초",
+        "대조",
+        "작약",
+        "생강",
+        "교이"
+      ]
+    },
+    {
+      "name": "대시호탕",
+      "herbs": [
+        "시호",
+        "황금",
+        "작약",
+        "반하",
+        "생강",
+        "지실",
+        "대조"
+      ]
+    },
+    {
+      "name": "시호가망초탕",
+      "herbs": [
+        "시호",
+        "황금",
+        "인삼",
+        "감초",
+        "생강",
+        "반하",
+        "대조",
+        "망초"
+      ]
+    },
+    {
+      "name": "도핵승기탕",
+      "herbs": [
+        "도인",
+        "대황",
+        "계지",
+        "감초",
+        "망초"
+      ]
+    },
+    {
+      "name": "시호가용골모려탕",
+      "herbs": [
+        "시호",
+        "용골",
+        "황금",
+        "생강",
+        "연단",
+        "인삼",
+        "계지",
+        "복령",
+        "반하",
+        "대황",
+        "모려",
+        "대조"
+      ]
+    },
+    {
+      "name": "계지거작약가촉칠모려용골구역탕",
+      "herbs": [
+        "계지",
+        "감초",
+        "생강",
+        "대조",
+        "모려",
+        "촉칠",
+        "용골"
+      ]
+    },
+    {
+      "name": "계지가계탕",
+      "herbs": [
+        "계지",
+        "작약",
+        "감초",
+        "생강",
+        "대조"
+      ]
+    },
+    {
+      "name": "계지감초용골모려탕",
+      "herbs": [
+        "계지",
+        "감초",
+        "모려",
+        "용골"
+      ]
+    },
+    {
+      "name": "저당탕",
+      "herbs": [
+        "수질",
+        "맹충",
+        "도인",
+        "대황"
+      ]
+    },
+    {
+      "name": "저당환",
+      "herbs": [
+        "수질",
+        "맹충",
+        "도인",
+        "대황"
+      ]
+    },
+    {
+      "name": "대함흉탕",
+      "herbs": [
+        "대황",
+        "망초",
+        "감수"
+      ]
+    },
+    {
+      "name": "대함흉환",
+      "herbs": [
+        "대황",
+        "정력",
+        "행인",
+        "망초",
+        "감수"
+      ]
+    },
+    {
+      "name": "소함흉탕",
+      "herbs": [
+        "황련",
+        "반하",
+        "과루실"
+      ]
+    },
+    {
+      "name": "문합산",
+      "herbs": [
+        "문합"
+      ]
+    },
+    {
+      "name": "백산",
+      "herbs": [
+        "길경",
+        "파두",
+        "패모"
+      ]
+    },
+    {
+      "name": "시호계지탕",
+      "herbs": [
+        "계지",
+        "황금",
+        "인삼",
+        "감초",
+        "반하",
+        "작약",
+        "대조",
+        "생강",
+        "시호"
+      ]
+    },
+    {
+      "name": "시호계지건강탕",
+      "herbs": [
+        "시호",
+        "계지",
+        "건강",
+        "과루근",
+        "황금",
+        "모려",
+        "감초"
+      ]
+    },
+    {
+      "name": "반하사심탕",
+      "herbs": [
+        "반하",
+        "황금",
+        "건강",
+        "인삼",
+        "감초",
+        "황련",
+        "대조"
+      ]
+    },
+    {
+      "name": "십조탕",
+      "herbs": [
+        "대조",
+        "원화",
+        "감수",
+        "대극"
+      ]
+    },
+    {
+      "name": "대황황련사심탕",
+      "herbs": [
+        "대황",
+        "황련",
+        "황금"
+      ]
+    },
+    {
+      "name": "부자사심탕",
+      "herbs": [
+        "대황",
+        "황련",
+        "황금",
+        "부자"
+      ]
+    },
+    {
+      "name": "생강사심탕",
+      "herbs": [
+        "생강",
+        "감초",
+        "인삼",
+        "건강",
+        "황금",
+        "반하",
+        "황련",
+        "대조"
+      ]
+    },
+    {
+      "name": "감초사심탕",
+      "herbs": [
+        "감초",
+        "황금",
+        "건강",
+        "반하",
+        "대조",
+        "황련",
+        "인삼"
+      ]
+    },
+    {
+      "name": "적석지우여량탕",
+      "herbs": [
+        "적석지",
+        "우여량"
+      ]
+    },
+    {
+      "name": "선복대자탕",
+      "herbs": [
+        "선복화",
+        "인삼",
+        "생강",
+        "대자석",
+        "감초",
+        "반하",
+        "대조"
+      ]
+    },
+    {
+      "name": "계지인삼탕",
+      "herbs": [
+        "계지",
+        "감초",
+        "백출",
+        "인삼",
+        "건강"
+      ]
+    },
+    {
+      "name": "과체산",
+      "herbs": [
+        "과체",
+        "적소두",
+        "향시"
+      ]
+    },
+    {
+      "name": "백호가인삼탕",
+      "herbs": [
+        "지모",
+        "석고",
+        "감초",
+        "인삼",
+        "갱미"
+      ]
+    },
+    {
+      "name": "황금탕",
+      "herbs": [
+        "황금",
+        "작약",
+        "감초",
+        "대조"
+      ]
+    },
+    {
+      "name": "황금가반하생강탕",
+      "herbs": [
+        "황금",
+        "작약",
+        "감초",
+        "대조",
+        "반하",
+        "생강"
+      ]
+    },
+    {
+      "name": "황련탕",
+      "herbs": [
+        "황련",
+        "감초",
+        "건강",
+        "계지",
+        "인삼",
+        "반하",
+        "대조"
+      ]
+    },
+    {
+      "name": "계지부자탕",
+      "herbs": [
+        "계지",
+        "부자",
+        "생강",
+        "대조",
+        "감초"
+      ]
+    },
+    {
+      "name": "계지부자거계가백출탕",
+      "herbs": [
+        "부자",
+        "백출",
+        "생강",
+        "감초",
+        "대조"
+      ]
+    },
+    {
+      "name": "감초부자탕",
+      "herbs": [
+        "감초",
+        "부자",
+        "백출",
+        "계지"
+      ]
+    },
+    {
+      "name": "백호탕",
+      "herbs": [
+        "지모",
+        "석고",
+        "감초",
+        "갱미"
+      ]
+    },
+    {
+      "name": "자감초탕",
+      "herbs": [
+        "감초",
+        "생강",
+        "인삼",
+        "생지황",
+        "계지",
+        "아교",
+        "맥문동",
+        "마자인",
+        "대조"
+      ]
+    },
+    {
+      "name": "대승기탕",
+      "herbs": [
+        "대황",
+        "후박",
+        "지실",
+        "망초"
+      ]
+    },
+    {
+      "name": "소승기탕",
+      "herbs": [
+        "대황",
+        "후박",
+        "지실"
+      ]
+    },
+    {
+      "name": "밀전도, 토과근",
+      "herbs": [
+        "식밀",
+        "토과근"
+      ]
+    },
+    {
+      "name": "대저담즙",
+      "herbs": [
+        "저담"
+      ]
+    },
+    {
+      "name": "인진호탕",
+      "herbs": [
+        "인진호",
+        "치자",
+        "대황"
+      ]
+    },
+    {
+      "name": "마자인환",
+      "herbs": [
+        "마자인",
+        "작약",
+        "지실",
+        "대황",
+        "후박",
+        "행인",
+        "봉밀"
+      ]
+    },
+    {
+      "name": "치자벽피탕",
+      "herbs": [
+        "치자",
+        "감초",
+        "황백"
+      ]
+    },
+    {
+      "name": "마황연교적소두탕",
+      "herbs": [
+        "마황",
+        "연교",
+        "행인",
+        "적소두",
+        "대조",
+        "생재백피",
+        "생강",
+        "감초"
+      ]
+    },
+    {
+      "name": "계지가작약탕",
+      "herbs": [
+        "계지",
+        "작약",
+        "감초",
+        "대조",
+        "생강"
+      ]
+    },
+    {
+      "name": "계지가대황탕",
+      "herbs": [
+        "계지",
+        "대황",
+        "작약",
+        "생강",
+        "감초",
+        "대조"
+      ]
+    },
+    {
+      "name": "마황세신부자탕",
+      "herbs": [
+        "마황",
+        "세신",
+        "부자"
+      ]
+    },
+    {
+      "name": "마황부자감초탕",
+      "herbs": [
+        "마황",
+        "감초",
+        "부자"
+      ]
+    },
+    {
+      "name": "황련아교탕",
+      "herbs": [
+        "황련",
+        "황금",
+        "작약",
+        "계자황",
+        "아교"
+      ]
+    },
+    {
+      "name": "부자탕",
+      "herbs": [
+        "부자",
+        "복령",
+        "인삼",
+        "백출",
+        "작약"
+      ]
+    },
+    {
+      "name": "도화탕",
+      "herbs": [
+        "적석지",
+        "건강",
+        "갱미"
+      ]
+    },
+    {
+      "name": "오수유탕",
+      "herbs": [
+        "오수유",
+        "인삼",
+        "생강",
+        "대조"
+      ]
+    },
+    {
+      "name": "저부탕",
+      "herbs": [
+        "저부",
+        "백밀",
+        "백분"
+      ]
+    },
+    {
+      "name": "감초탕",
+      "herbs": [
+        "감초"
+      ]
+    },
+    {
+      "name": "길경탕",
+      "herbs": [
+        "길경",
+        "감초"
+      ]
+    },
+    {
+      "name": "반하고주탕",
+      "herbs": [
+        "반하",
+        "식초"
+      ]
+    },
+    {
+      "name": "반하산급탕",
+      "herbs": [
+        "반하",
+        "계지",
+        "감초"
+      ]
+    },
+    {
+      "name": "백통탕",
+      "herbs": [
+        "총백",
+        "건강",
+        "부자"
+      ]
+    },
+    {
+      "name": "백통가저담즙탕",
+      "herbs": [
+        "총백",
+        "건강",
+        "부자",
+        "인뇨",
+        "저담즙"
+      ]
+    },
+    {
+      "name": "현무탕",
+      "herbs": [
+        "복령",
+        "작약",
+        "백출",
+        "생강",
+        "부자"
+      ]
+    },
+    {
+      "name": "통맥회역탕",
+      "herbs": [
+        "감초",
+        "부자",
+        "건강"
+      ]
+    },
+    {
+      "name": "회역산(사역산)",
+      "herbs": [
+        "감초",
+        "지실",
+        "시호",
+        "작약"
+      ]
+    },
+    {
+      "name": "저령탕",
+      "herbs": [
+        "저령",
+        "복령",
+        "아교",
+        "택사",
+        "활석"
+      ]
+    },
+    {
+      "name": "회역탕(사역탕)",
+      "herbs": [
+        "감초",
+        "건강",
+        "부자"
+      ]
+    },
+    {
+      "name": "오매환",
+      "herbs": [
+        "오매",
+        "세신",
+        "건강",
+        "황련",
+        "당귀",
+        "부자",
+        "촉초",
+        "계지",
+        "인삼",
+        "황백",
+        "봉밀"
+      ]
+    },
+    {
+      "name": "당귀회역탕",
+      "herbs": [
+        "당귀",
+        "계지",
+        "작약",
+        "세신",
+        "감초",
+        "목통",
+        "대조"
+      ]
+    },
+    {
+      "name": "당귀회역가오수유생강탕",
+      "herbs": [
+        "당귀",
+        "작약",
+        "감초",
+        "목통",
+        "계지",
+        "세신",
+        "생강",
+        "오수유",
+        "대조"
+      ]
+    },
+    {
+      "name": "마황승마탕",
+      "herbs": [
+        "마황",
+        "승마",
+        "당귀",
+        "지모",
+        "황금",
+        "위유",
+        "작약",
+        "천문동",
+        "계지",
+        "복령",
+        "감초",
+        "석고",
+        "백출",
+        "건강"
+      ]
+    },
+    {
+      "name": "건강황금황련인삼탕",
+      "herbs": [
+        "건강",
+        "황금",
+        "황련",
+        "인삼"
+      ]
+    },
+    {
+      "name": "백두옹탕",
+      "herbs": [
+        "백두옹",
+        "황백",
+        "황련",
+        "진피"
+      ]
+    },
+    {
+      "name": "회역가인삼탕",
+      "herbs": [
+        "감초",
+        "부자",
+        "건강",
+        "인삼"
+      ]
+    },
+    {
+      "name": "이중환",
+      "herbs": [
+        "인삼",
+        "건강",
+        "감초",
+        "백출"
+      ]
+    },
+    {
+      "name": "통맥회역가저담즙탕",
+      "herbs": [
+        "감초",
+        "건강",
+        "부자",
+        "저담즙"
+      ]
+    },
+    {
+      "name": "소곤산",
+      "herbs": [
+        "속옷"
+      ]
+    },
+    {
+      "name": "지실치자탕",
+      "herbs": [
+        "지실",
+        "치자",
+        "향시"
+      ]
+    },
+    {
+      "name": "모려택사산",
+      "herbs": [
+        "모려",
+        "택사",
+        "촉칠",
+        "정력자",
+        "상륙근",
+        "해조",
+        "과루근"
+      ]
+    },
+    {
+      "name": "죽엽석고탕",
+      "herbs": [
+        "죽엽",
+        "석고",
+        "반하",
+        "맥문동",
+        "인삼",
+        "감초",
+        "갱미"
+      ]
+    }
+  ]
+}

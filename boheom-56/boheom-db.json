@@ -1,0 +1,4754 @@
+{
+  "herbs": [
+    {
+      "name": "갈근",
+      "csvId": "KMH3",
+      "csvName": "갈근",
+      "englishName": "Pueraria Root",
+      "latinName": "Puerariae Radix",
+      "originSpecies": "칡",
+      "scientificNames": "Pueraria lobata Ohwi",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "감국",
+      "csvId": "KMH6",
+      "csvName": "감국",
+      "englishName": null,
+      "latinName": "Chrysanthemi Indici Flos",
+      "originSpecies": "감국",
+      "scientificNames": "Chrysanthemum indicum Linn",
+      "part": "꽃",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "alias"
+    },
+    {
+      "name": "감초",
+      "csvId": "KMH9",
+      "csvName": "감초",
+      "englishName": "Licorice",
+      "latinName": "Glycyrrhizae Radix et Rhizoma",
+      "originSpecies": "감초, 광과감초, 창과감초",
+      "scientificNames": "Glycyrrhiza uralensis Fischer, Glycyrrhiza glabra Linn, Glycyrrhiza inflata Batal.",
+      "part": "뿌리, 뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "강활",
+      "csvId": "KMH15",
+      "csvName": "강활",
+      "englishName": "Ostericum Root",
+      "latinName": "Osterici seu Notopterygii Radix et Rhizoma",
+      "originSpecies": "강활, 중국강활, 관엽강활",
+      "scientificNames": "Ostericum koreanum Maximowicz, Notopterygium incisum Ting, Notopterygium forbesii Boissier",
+      "part": "뿌리, 뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "태양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "건강",
+      "csvId": "KMH21",
+      "csvName": "건강",
+      "englishName": "Ginger",
+      "latinName": "Zingiberis Rhizoma",
+      "originSpecies": "생강",
+      "scientificNames": "Zingiber officile Roscoe",
+      "part": "뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "계지",
+      "csvId": "KMH39",
+      "csvName": "계지",
+      "englishName": null,
+      "latinName": "Cinmomi Ramulus",
+      "originSpecies": "육계",
+      "scientificNames": "Cinmomum cassia J.Presl",
+      "part": "어린가지",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "곽향",
+      "csvId": "KMH67",
+      "csvName": "곽향",
+      "englishName": null,
+      "latinName": "Agastachis Herba",
+      "originSpecies": "배초향",
+      "scientificNames": "Agastache rugosa (Fischer et Meyer) O. Kuntze",
+      "part": "지상부",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "태양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "괄루인",
+      "csvId": "KMH73",
+      "csvName": "괄루인",
+      "englishName": "Trichosanthes Seed",
+      "latinName": "Trichosanthis Semen",
+      "originSpecies": "하늘타리, 쌍변괄루",
+      "scientificNames": "Trichosanthes kirilowii Maximowicz, Trichosanthes rosthornii Harms",
+      "part": "씨",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "alias"
+    },
+    {
+      "name": "금은화",
+      "csvId": "KMH108",
+      "csvName": "금은화",
+      "englishName": "Lonicera Flower",
+      "latinName": "Lonicerae Flos",
+      "originSpecies": "인동덩굴",
+      "scientificNames": "Lonicera japonica Thunberg",
+      "part": "꽃봉오리, 막 피기 시작한 꽃",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "길경",
+      "csvId": "KMH111",
+      "csvName": "길경",
+      "englishName": "Platycodon Root",
+      "latinName": "Platycodonis Radix",
+      "originSpecies": "도라지",
+      "scientificNames": "Platycodon grandiflorum A. De Candolle",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "당귀",
+      "csvId": "KMH158",
+      "csvName": "당귀",
+      "englishName": "Angelica Gigas Root",
+      "latinName": "Angelicae Gigantis Radix",
+      "originSpecies": "참당귀",
+      "scientificNames": "Angelica gigas kai",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "대추",
+      "csvId": "KMH171",
+      "csvName": "대추",
+      "englishName": "Jujube",
+      "latinName": "Zizyphi Fructus",
+      "originSpecies": "대추나무, 보은대추나무",
+      "scientificNames": "Zizyphus jujuba Miller var. inermis Rehder, Zizyphus jujuba Miller var. hoonensis T. B. Lee",
+      "part": "열매",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "alias"
+    },
+    {
+      "name": "대황",
+      "csvId": "KMH173",
+      "csvName": "대황",
+      "englishName": "Rhubarb",
+      "latinName": "Rhei Radix et Rhizoma",
+      "originSpecies": "장엽대황, 탕구트대황, 약용대황",
+      "scientificNames": "Rheum palmatum Linn, Rheum tanguticum Maximowicz ex Balf, Rheum officile Baillon",
+      "part": "뿌리, 뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "도인",
+      "csvId": "KMH179",
+      "csvName": "도인",
+      "englishName": "Peach Kernel",
+      "latinName": "Persicae Semen",
+      "originSpecies": "복숭아나무, 산복사",
+      "scientificNames": "Prunus persica Batsch, Prunus davidia Franchet",
+      "part": "씨",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "태양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "독활",
+      "csvId": "KMH183",
+      "csvName": "독활",
+      "englishName": "Aralia Continentalis Root",
+      "latinName": "Araliae Continentalis Radix",
+      "originSpecies": "독활",
+      "scientificNames": "Aralia continentalis Kitagawa",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "마황",
+      "csvId": "KMH219",
+      "csvName": "마황",
+      "englishName": "Ephedra Herb",
+      "latinName": "Ephedrae Herba",
+      "originSpecies": "초마황, 중마황, 목적마황",
+      "scientificNames": "Ephedra sinica Stapf, Ephedra intermedia Schrenk et C. A. Meyer, Ephedra equiseti Bunge",
+      "part": "초질경",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "만형자",
+      "csvId": "KMH224",
+      "csvName": "만형자",
+      "englishName": "Vitex Fruit",
+      "latinName": "Viticis Fructus",
+      "originSpecies": "순비기나무, 만형",
+      "scientificNames": "Vitex rotundifolia Linn fil., Vitex trifolia Linn",
+      "part": "열매",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": null,
+        "김주": "태음인",
+        "손영석": "소양인",
+        "류주열": null
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "망초",
+      "csvId": "KMH228",
+      "csvName": "망초",
+      "englishName": "Glauber's salt",
+      "latinName": "trii Sulfas",
+      "originSpecies": "황산염광물",
+      "scientificNames": null,
+      "part": null,
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "맥문동",
+      "csvId": "KMH231",
+      "csvName": "맥문동",
+      "englishName": "Liriope Tuber",
+      "latinName": "Liriopis seu Ophiopogonis Tuber",
+      "originSpecies": "맥문동, 소엽맥문동",
+      "scientificNames": "Liriope platyphylla Wang et Tang, Ophiopogon japonicus KerGawler",
+      "part": "뿌리의 팽대부",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "alias"
+    },
+    {
+      "name": "맥아",
+      "csvId": "KMH232",
+      "csvName": "맥아",
+      "englishName": null,
+      "latinName": "Hordei Fructus Germitus",
+      "originSpecies": "보리",
+      "scientificNames": "Hordeum vulgare Linn var. hexastichon Aschers",
+      "part": "열매 발아시킨 것",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "목단피",
+      "csvId": "KMH244",
+      "csvName": "목단피",
+      "englishName": "Moutan Root Bark",
+      "latinName": "Moutan Radicis Cortex",
+      "originSpecies": "목단",
+      "scientificNames": "Paeonia suffruticosa Andrews",
+      "part": "뿌리껍질",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "목향",
+      "csvId": "KMH253",
+      "csvName": "목향",
+      "englishName": null,
+      "latinName": "Aucklandiae Radix",
+      "originSpecies": "목향",
+      "scientificNames": "Aucklandia lappa Decne.",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "박하",
+      "csvId": "KMH270",
+      "csvName": "박하",
+      "englishName": "Mentha Herb",
+      "latinName": "Menthae Herba",
+      "originSpecies": "박하",
+      "scientificNames": "Mentha arvensis Linn var. piperascens Malinvaud ex Holmes",
+      "part": "지상부",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "반하",
+      "csvId": "KMH276",
+      "csvName": "반하",
+      "englishName": "Pinellia Tuber",
+      "latinName": "Pinelliae Tuber",
+      "originSpecies": "반하",
+      "scientificNames": "Pinellia terta Breitenbach",
+      "part": "덩이줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "방풍",
+      "csvId": "KMH281",
+      "csvName": "방풍",
+      "englishName": "Saposhnikovia Root",
+      "latinName": "Saposhnikoviae Radix",
+      "originSpecies": "방풍",
+      "scientificNames": "Saposhnikovia divaricata Schischkin",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "백지",
+      "csvId": "KMH303",
+      "csvName": "백지",
+      "englishName": "Angelica Dahurica Root",
+      "latinName": "Angelicae Dahuricae Radix",
+      "originSpecies": "구릿대, 항백지",
+      "scientificNames": "Angelica dahurica Bentham et Hooker f., Angelica dahurica Bentham et Hooker f. var. formosa Shan et Yuan",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "백출",
+      "csvId": "KMH305",
+      "csvName": "백출",
+      "englishName": "Atractylodes Rhizome White",
+      "latinName": "Atractylodis Rhizoma Alba",
+      "originSpecies": "삽주, 백출",
+      "scientificNames": "Atractylodes japonica Koidzumi, Atractylodes macrocephala Koidzumi",
+      "part": "뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "복령",
+      "csvId": "KMH318",
+      "csvName": "복령",
+      "englishName": "Poria",
+      "latinName": "Poria Sclerotium",
+      "originSpecies": "복령",
+      "scientificNames": "Poria cocos Wolf",
+      "part": "균핵",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "사인",
+      "csvId": "KMH350",
+      "csvName": "사인",
+      "englishName": "Amomum Fruit",
+      "latinName": "Amomi Fructus",
+      "originSpecies": "녹각사, 양춘사",
+      "scientificNames": "Amomum villosum Loureiro var. xanthioides T. L. Wu et Senjen, Amomum villosum Loureiro",
+      "part": "열매 또는 씨의 덩어리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "산사",
+      "csvId": "KMH362",
+      "csvName": "산사",
+      "englishName": "Hawthorn Fruit",
+      "latinName": "Crataegi Fructus",
+      "originSpecies": "산사나무, 변종",
+      "scientificNames": "Crataegus pintifida Bunge",
+      "part": "열매",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "삼릉",
+      "csvId": "KMH375",
+      "csvName": "삼릉",
+      "englishName": "Sparganium Rhizome",
+      "latinName": "Sparganii Rhizoma",
+      "originSpecies": "흑삼릉",
+      "scientificNames": "Sparganium stoloniferum Buchan Hamilton",
+      "part": "덩이줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "상백피",
+      "csvId": "KMH380",
+      "csvName": "상백피",
+      "englishName": "Mulberry Root Bark",
+      "latinName": "Mori Radicis Cortex",
+      "originSpecies": "뽕나무",
+      "scientificNames": "Morus alba Linn",
+      "part": "뿌리껍질",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "생강",
+      "csvId": "KMH387",
+      "csvName": "생강",
+      "englishName": "raw ginger",
+      "latinName": "Zingiberis Rhizoma Recens",
+      "originSpecies": "생강",
+      "scientificNames": "Zingiber officile Roscoe",
+      "part": "뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "생지황",
+      "csvId": "KMH389",
+      "csvName": "생지황",
+      "englishName": "fresh rehmania root",
+      "latinName": "Rehmanniae Radix Recens",
+      "originSpecies": "지황",
+      "scientificNames": "Rehmannia glutinosa (Gaertner) Liboschitz ex Steudel",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "석고",
+      "csvId": "KMH396",
+      "csvName": "석고",
+      "englishName": null,
+      "latinName": "Gypsum Fibrosum",
+      "originSpecies": "황산염광물",
+      "scientificNames": null,
+      "part": null,
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "세신",
+      "csvId": "KMH418",
+      "csvName": "세신",
+      "englishName": "Asiasarum Root and Rhizome",
+      "latinName": "Asiasari Radix et Rhizoma",
+      "originSpecies": "민족도리풀, 서울족도리풀",
+      "scientificNames": "Asiasarum heterotropoides F. Maekawa var. mandshuricum F. Maekawa, Asiasarum sieboldii Miquel var. seoulense kai",
+      "part": "뿌리, 뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "숙지황",
+      "csvId": "KMH446",
+      "csvName": "숙지황",
+      "englishName": "Prepared Rehmannia Root",
+      "latinName": "Rehmanniae Radix Preparata",
+      "originSpecies": "지황",
+      "scientificNames": "Rehmannia glutinosa Liboschitz ex Steudel",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "승마",
+      "csvId": "KMH448",
+      "csvName": "승마",
+      "englishName": "Cimicifuga Rhizome",
+      "latinName": "Cimicifugae Rhizoma",
+      "originSpecies": "승마, 촛대승마, 눈빛승마, 황새승마",
+      "scientificNames": "Cimicifuga heracleifolia Komarov, Cimicifuga simplex Wormskjord, Cimicifuga dahurica Maximowicz, Cimicifuga foetida Linn",
+      "part": "뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "시호",
+      "csvId": "KMH453",
+      "csvName": "시호",
+      "englishName": "Bupleurum Root",
+      "latinName": "Bupleuri Radix",
+      "originSpecies": "시호, 변종",
+      "scientificNames": "Bupleurum falcatum Linn",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "신곡",
+      "csvId": "KMH455",
+      "csvName": "신곡",
+      "englishName": null,
+      "latinName": "Massa Medicata Fermentata",
+      "originSpecies": "밀가루, 밀기울",
+      "scientificNames": null,
+      "part": "발효시킨 누룩",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "alias"
+    },
+    {
+      "name": "아출",
+      "csvId": "KMH464",
+      "csvName": "아출",
+      "englishName": "Zedoary",
+      "latinName": "Curcumae Rhizoma",
+      "originSpecies": "봉아출, 광서아출, 온울금",
+      "scientificNames": "Curcuma phaeocaulis Val., Curcuma kwangsiensis S. G. Lee et C. F. Liang, Curcuma wenyujin Y. H. Chen et C. Ling",
+      "part": "뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "연교",
+      "csvId": "KMH491",
+      "csvName": "연교",
+      "englishName": "Forsythia Fruit",
+      "latinName": "Forsythiae Fructus",
+      "originSpecies": "의성개나리, 연교",
+      "scientificNames": "Forsythia viridissima Lindley, Forsythia suspensa Vahl",
+      "part": "열매",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "오미자",
+      "csvId": "KMH511",
+      "csvName": "오미자",
+      "englishName": "Schisandra Fruit",
+      "latinName": "Schisandrae Fructus",
+      "originSpecies": "오미자",
+      "scientificNames": "Schisandra chinensis (Turcz.) Baillon",
+      "part": "열매",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "육계",
+      "csvId": "KMH565",
+      "csvName": "육계",
+      "englishName": "Cinmon Bark",
+      "latinName": "Cinmomi Cortex",
+      "originSpecies": "육계",
+      "scientificNames": "Cinmomum cassia J.Presl",
+      "part": "줄기껍질",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "인삼",
+      "csvId": "KMH584",
+      "csvName": "인삼",
+      "englishName": "Ginseng",
+      "latinName": "Ginseng Radix",
+      "originSpecies": "인삼",
+      "scientificNames": "Pax ginseng C. A. Meyer",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "인진호",
+      "csvId": "KMH587",
+      "csvName": "인진호",
+      "englishName": null,
+      "latinName": "Artemisiae Capillaris Herba",
+      "originSpecies": "사철쑥",
+      "scientificNames": "Artemisia capillaris Thunberg",
+      "part": "지상부",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "자소엽",
+      "csvId": "KMH604",
+      "csvName": "자소엽",
+      "englishName": "Perilla Leaf",
+      "latinName": "Perillae Folium",
+      "originSpecies": "차즈기, 주름소엽",
+      "scientificNames": "Perilla frutescens Britton var. acuta Kudo, Perilla frutescens Britton var. crispa Decaisne",
+      "part": "잎, 끝가지",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "작약",
+      "csvId": "KMH614",
+      "csvName": "작약",
+      "englishName": "Peony Root",
+      "latinName": "Paeoniae Radix",
+      "originSpecies": "작약, 동속근연식물",
+      "scientificNames": "Paeonia lactiflora Pallas",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "alias"
+    },
+    {
+      "name": "전호",
+      "csvId": "KMH634",
+      "csvName": "전호",
+      "englishName": null,
+      "latinName": "Peucedani Radix",
+      "originSpecies": "백화전호, 바디나물",
+      "scientificNames": "Peucedanum praeruptorum Dunn, Angelica decursiva Franchet et Savatier (=Peucedanum decursivum Maximowicz)",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "절패모",
+      "csvId": "KMH635",
+      "csvName": "절패모",
+      "englishName": "Fritillaria Thunbergii Bulb",
+      "latinName": "Fritillariae Thunbergii Bulbus",
+      "originSpecies": "중국패모",
+      "scientificNames": "Fritillaria thunbergii Miquel",
+      "part": "비늘줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "지각",
+      "csvId": "KMH661",
+      "csvName": "지각",
+      "englishName": null,
+      "latinName": "Aurantii Fructus Immaturus",
+      "originSpecies": "광귤나무, 하귤, 재배변종",
+      "scientificNames": "Citrus aurantium Linn, Citrus tsudaidai Hayata",
+      "part": "열매",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "지모",
+      "csvId": "KMH666",
+      "csvName": "지모",
+      "englishName": "Anemarrhe Rhizome",
+      "latinName": "Anemarrhee Rhizoma",
+      "originSpecies": "지모",
+      "scientificNames": "Anemarrhe asphodeloides Bunge",
+      "part": "뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "지실",
+      "csvId": "KMH669",
+      "csvName": "지실",
+      "englishName": "Poncirus Immature Fruit",
+      "latinName": "Ponciri Fructus Immaturus",
+      "originSpecies": "탱자나무",
+      "scientificNames": "Poncirus trifoliata Rafinesque",
+      "part": "열매",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "진피",
+      "csvId": "KMH678",
+      "csvName": "진피",
+      "englishName": "Citrus Unshiu Peel",
+      "latinName": "Citri Unshius Pericarpium",
+      "originSpecies": "귤나무, Citrus reticulata",
+      "scientificNames": "Citrus unshiu Markovich, Citrus reticulata  Blanco",
+      "part": "열매껍질",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "창출",
+      "csvId": "KMH686",
+      "csvName": "창출",
+      "englishName": "Atractylodes Rhizome",
+      "latinName": "Atractylodis Rhizoma",
+      "originSpecies": "모창출, 북창출",
+      "scientificNames": "Atractylodes lancea De Candlle, Atractylodes chinensis Koidzumi",
+      "part": "뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "천궁",
+      "csvId": "KMH689",
+      "csvName": "천궁",
+      "englishName": "Cnidium Rhizome",
+      "latinName": "Cnidii Rhizoma",
+      "originSpecies": "천궁, 중국천궁",
+      "scientificNames": "Cnidium officile Makino, Ligusticum chuanxiong Hort.",
+      "part": "뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "천마",
+      "csvId": "KMH695",
+      "csvName": "천마",
+      "englishName": "Gastrodia Rhizome",
+      "latinName": "Gastrodiae Rhizoma",
+      "originSpecies": "천마",
+      "scientificNames": "Gastrodia elata Blume",
+      "part": "덩이줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": null,
+        "원지상": "태음인",
+        "김주": "소음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "청피",
+      "csvId": "KMH715",
+      "csvName": "청피",
+      "englishName": "Citrii Unshiu Immature Peel",
+      "latinName": "Citri Unshius Pericarpium Immaturus",
+      "originSpecies": "귤나무, Citrus reticulata",
+      "scientificNames": "Citrus unshiu Markovich, Citrus reticulata Blanco",
+      "part": "열매껍질",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "치자",
+      "csvId": "KMH730",
+      "csvName": "치자",
+      "englishName": "Gardenia Fruit",
+      "latinName": "Gardeniae Fructus",
+      "originSpecies": "치자나무",
+      "scientificNames": "Gardenia jasminoides Ellis",
+      "part": "열매",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "택사",
+      "csvId": "KMH737",
+      "csvName": "택사",
+      "englishName": "Alisma Rhizome",
+      "latinName": "Alismatis Rhizoma",
+      "originSpecies": "질경이택사",
+      "scientificNames": "Alisma orientale Juzepzuk",
+      "part": "덩이줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "행인",
+      "csvId": "KMH801",
+      "csvName": "행인",
+      "englishName": "Apricot Kernel",
+      "latinName": "Armeniacae Semen",
+      "originSpecies": "살구나무, 개살구나무, 시베시아살구, 아르메니아살구",
+      "scientificNames": "Prunus armeniaca Linn var. ansu Maximowicz, Prunus mandshurica Koehne var. glabra kai, Prunus sibirica Linn, Prunus armeniaca Linn",
+      "part": "씨",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "향부자",
+      "csvId": "KMH803",
+      "csvName": "향부자",
+      "englishName": "Cyperus Rhizome",
+      "latinName": "Cyperi Rhizoma",
+      "originSpecies": "향부자",
+      "scientificNames": "Cyperus rotundus Linn",
+      "part": "뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "형개",
+      "csvId": "KMH816",
+      "csvName": "형개",
+      "englishName": "Schizonepeta Spike",
+      "latinName": "Schizonepetae Spica",
+      "originSpecies": "형개",
+      "scientificNames": "Schizonepeta tenuifolia Briquet",
+      "part": "꽃이삭",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "황금",
+      "csvId": "KMH841",
+      "csvName": "황금",
+      "englishName": "Scutellaria Root",
+      "latinName": "Scutellariae Radix",
+      "originSpecies": "속썩은풀",
+      "scientificNames": "Scutellaria baicalensis Georgi",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "황기",
+      "csvId": "KMH843",
+      "csvName": "황기",
+      "englishName": "Astragalus Root",
+      "latinName": "Astragali Radix",
+      "originSpecies": "황기, 몽골황기",
+      "scientificNames": "Astragalus membraceus Bunge, Astragalus membraceus Bunge var. mongholicus Hsiao",
+      "part": "뿌리",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "황련",
+      "csvId": "KMH844",
+      "csvName": "황련",
+      "englishName": "Coptis Rhizome",
+      "latinName": "Coptidis Rhizoma",
+      "originSpecies": "황련, 중국황련, 삼각엽황련, 운련",
+      "scientificNames": "Coptis japonica Makino, Coptis chinensis Franchet, Coptis deltoidea C. Y. Cheng et Hsiao, Coptis teeta Wallich",
+      "part": "뿌리줄기",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "황백",
+      "csvId": "KMH848",
+      "csvName": "황백",
+      "englishName": "Phellodendron Bark",
+      "latinName": "Phellodendri Cortex",
+      "originSpecies": "황벽나무, 황피수",
+      "scientificNames": "Phellodendron amurense Ruprecht, Phellodendron chinense Schneider",
+      "part": "줄기껍질",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
+      },
+      "constitutionMatchType": "exact"
+    },
+    {
+      "name": "후박",
+      "csvId": "KMH860",
+      "csvName": "후박",
+      "englishName": "Magnolia Bark",
+      "latinName": "Magnoliae Cortex",
+      "originSpecies": "일본목련, 후박, 요엽후박",
+      "scientificNames": "Magnolia ovobata Thunberg, Magnolia officilis Rehder et Wilson, Magnolia officilis Rehder et Wilson var. biloba Rehder et Wilson",
+      "part": "줄기껍질",
+      "matched": true,
+      "matchType": "exact",
+      "constitutions": {
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
+      },
+      "constitutionMatchType": "exact"
+    }
+  ],
+  "formulas": [
+    {
+      "number": 1,
+      "name": "가미소요산",
+      "displayName": "가미소요산",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "당귀",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "작약",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "복령",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "백출",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "시호",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "치자",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "목단피",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "박하",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "갈근탕",
+      "displayName": "갈근탕",
+      "origin": "醫學入門",
+      "herbs": [
+        {
+          "name": "갈근",
+          "grams": 11.25,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "마황",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "작약",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "계지",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "대추",
+          "grams": 2.0,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "name": "갈근해기탕",
+      "displayName": "갈근해기탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "갈근",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "시호",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황금",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "강활",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "석고",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "작약",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "승마",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "백지",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "길경",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "대추",
+          "grams": 2.0,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "name": "구미강활탕",
+      "displayName": "구미강활탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "강활",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "방풍",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "천궁",
+          "grams": 4.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "백지",
+          "grams": 4.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "창출",
+          "grams": 4.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황금",
+          "grams": 4.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생지황",
+          "grams": 4.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "세신",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "name": "궁소산",
+      "displayName": "궁소산",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "황금",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "전호",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "맥문동",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "천궁",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "백출",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "작약",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "자소엽",
+          "grams": 2.25,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "갈근",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.13,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "name": "궁하탕",
+      "displayName": "궁하탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "천궁",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "반하",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "복령",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "청피",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지각",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "백출",
+          "grams": 0.94,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 0.94,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 2.5,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "name": "내소산",
+      "displayName": "내소산",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "진피",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "반하",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "복령",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지실",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "산사",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "신곡",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "사인",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "향부자",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "삼릉",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "아출",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "건강",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "name": "당귀연교음",
+      "displayName": "당귀연교음",
+      "origin": "東醫寶鑑",
+      "herbs": [
+        {
+          "name": "백지",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "당귀",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생지황",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "천궁",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "연교",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "방풍",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "형개",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "강활",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황금",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "치자",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지각",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "세신",
+          "grams": 1.13,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "name": "당귀육황탕",
+      "displayName": "당귀육황탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "황기",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "당귀",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생지황",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "숙지황",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황백",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황련",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황금",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "name": "대시호탕",
+      "displayName": "대시호탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "시호",
+          "grams": 15.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황금",
+          "grams": 9.38,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "작약",
+          "grams": 9.38,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "대황",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지실",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "반하",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "name": "대청룡탕",
+      "displayName": "대청룡탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "마황",
+          "grams": 11.25,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "계지",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "행인",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "석고",
+          "grams": 15.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "대추",
+          "grams": 2.0,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "name": "대화중음",
+      "displayName": "대화중음",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "산사",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "맥아",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "후박",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "택사",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지실",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "사인",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "name": "대황목단피탕",
+      "displayName": "대황목단피탕",
+      "origin": null,
+      "herbs": [
+        {
+          "name": "목단피",
+          "grams": 9.38,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "도인",
+          "grams": 9.38,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "괄루인",
+          "grams": 9.38,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "대황",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "망초",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "name": "도인승기탕",
+      "displayName": "도인승기탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "대황",
+          "grams": 11.25,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "도인",
+          "grams": 10.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "계지",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "망초",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "name": "반하백출천마탕",
+      "displayName": "반하백출천마탕",
+      "origin": null,
+      "herbs": [
+        {
+          "name": "반하",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "맥아",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "백출",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "신곡",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "창출",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "인삼",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황기",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "천마",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "복령",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "택사",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "건강",
+          "grams": 1.13,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황백",
+          "grams": 0.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 2.5,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "name": "반하사심탕",
+      "displayName": "반하사심탕",
+      "origin": "東醫寶鑑",
+      "herbs": [
+        {
+          "name": "반하",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황금",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "인삼",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "건강",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황련",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "대추",
+          "grams": 2.0,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "name": "반하후박탕",
+      "displayName": "반하후박탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "반하",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "복령",
+          "grams": 6.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "후박",
+          "grams": 4.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "자소엽",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 3.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "대추",
+          "grams": 2.0,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "name": "백출탕",
+      "displayName": "백출탕",
+      "origin": "東醫寶鑑",
+      "herbs": [
+        {
+          "name": "백출",
+          "grams": 11.25,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "반하",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "복령",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "오미자",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 2.5,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "name": "보중익기탕",
+      "displayName": "보중익기탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "황기",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "인삼",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "백출",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "당귀",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "승마",
+          "grams": 1.13,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "시호",
+          "grams": 1.13,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "name": "보허탕",
+      "displayName": "보허탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "인삼",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "백출",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "당귀",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "천궁",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황기",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "name": "복령보심탕",
+      "displayName": "복령보심탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "작약",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "숙지황",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "당귀",
+          "grams": 4.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "천궁",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "복령",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "인삼",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "반하",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "전호",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지각",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "길경",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "갈근",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "자소엽",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 2.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "대추",
+          "grams": 2.0,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "name": "불환금정기산",
+      "displayName": "불환금정기산",
+      "origin": null,
+      "herbs": [
+        {
+          "name": "창출",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "후박",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "곽향",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "반하",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "대추",
+          "grams": 2.0,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "name": "삼소음",
+      "displayName": "삼소음",
+      "origin": "東醫寶鑑",
+      "herbs": [
+        {
+          "name": "인삼",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "자소엽",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "전호",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "반하",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "갈근",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "복령",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 2.81,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "길경",
+          "grams": 2.81,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지각",
+          "grams": 2.81,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 2.81,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "대추",
+          "grams": 2.0,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "name": "삼출건비탕",
+      "displayName": "삼출건비탕",
+      "origin": "東醫寶鑑",
+      "herbs": [
+        {
+          "name": "인삼",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "백출",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "복령",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "후박",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "산사",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지실",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "작약",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "사인",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "신곡",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "맥아",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "대추",
+          "grams": 2.0,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "name": "삼호작약탕",
+      "displayName": "삼호작약탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "생지황",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "인삼",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "시호",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "작약",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황금",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지모",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "맥문동",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지각",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.13,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "name": "삼황사심탕",
+      "displayName": "삼황사심탕",
+      "origin": "東醫寶鑑",
+      "herbs": [
+        {
+          "name": "대황",
+          "grams": 11.25,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생지황",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황련",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황금",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "name": "생맥산",
+      "displayName": "생맥산",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "맥문동",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "인삼",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "오미자",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "name": "소시호탕(삼금탕)",
+      "displayName": "소시호탕(삼금탕)",
+      "origin": null,
+      "herbs": [
+        {
+          "name": "시호",
+          "grams": 11.25,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황금",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "인삼",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "반하",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "대추",
+          "grams": 2.0,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "name": "소청룡탕",
+      "displayName": "소청룡탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "마황",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "작약",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "반하",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "오미자",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "계지",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "세신",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "건강",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "name": "승양보위탕",
+      "displayName": "승양보위탕",
+      "origin": "東醫寶鑑",
+      "herbs": [
+        {
+          "name": "작약",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "승마",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "강활",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황기",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생지황",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "독활",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "시호",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "방풍",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "목단피",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "당귀",
+          "grams": 1.13,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "갈근",
+          "grams": 1.13,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "육계",
+          "grams": 0.75,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "name": "시경반하탕",
+      "displayName": "시경반하탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "시호",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "괄루인",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "반하",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황금",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지각",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "길경",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "청피",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "행인",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "name": "시호계지탕",
+      "displayName": "시호계지탕",
+      "origin": "東醫寶鑑",
+      "herbs": [
+        {
+          "name": "시호",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "계지",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황금",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "인삼",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "작약",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "반하",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "대추",
+          "grams": 2.0,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "name": "시호소간탕",
+      "displayName": "시호소간탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "시호",
+          "grams": 4.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 4.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "천궁",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "작약",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지각",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "향부자",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "name": "시호청간탕",
+      "displayName": "시호청간탕",
+      "origin": "東醫寶鑑",
+      "herbs": [
+        {
+          "name": "시호",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "치자",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황금",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "인삼",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "천궁",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "청피",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "연교",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "길경",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "name": "안태음",
+      "displayName": "안태음",
+      "origin": "東醫寶鑑",
+      "herbs": [
+        {
+          "name": "백출",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황금",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "당귀",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "작약",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "숙지황",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "사인",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "천궁",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "자소엽",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "name": "연교패독산",
+      "displayName": "연교패독산",
+      "origin": "東醫寶鑑",
+      "herbs": [
+        {
+          "name": "연교",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "금은화",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "형개",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "방풍",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "강활",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "독활",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "시호",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "천궁",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지각",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "길경",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "복령",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "박하",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "name": "오림산",
+      "displayName": "오림산",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "작약",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "치자",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "당귀",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "복령",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황금",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "name": "오적산",
+      "displayName": "오적산",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "창출",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "마황",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "후박",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "길경",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지각",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "당귀",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "건강",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "작약",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "복령",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "천궁",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "백지",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "반하",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "육계",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 2.25,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "name": "이중탕",
+      "displayName": "이중탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "인삼",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "백출",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "건강",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "name": "이진탕",
+      "displayName": "이진탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "반하",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "복령",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "name": "익위승양탕",
+      "displayName": "익위승양탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "백출",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황기",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "인삼",
+          "grams": 2.81,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "신곡",
+          "grams": 2.81,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "당귀",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "승마",
+          "grams": 1.13,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "시호",
+          "grams": 1.13,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황금",
+          "grams": 0.75,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "name": "인삼패독산",
+      "displayName": "인삼패독산",
+      "origin": "東醫寶鑑",
+      "herbs": [
+        {
+          "name": "인삼",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "강활",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "독활",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "시호",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "천궁",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지각",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "길경",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "복령",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "박하",
+          "grams": 0.94,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "name": "인진호탕",
+      "displayName": "인진호탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "인진호",
+          "grams": 13.13,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "대황",
+          "grams": 13.13,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "치자",
+          "grams": 13.13,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "name": "자음강화탕",
+      "displayName": "자음강화탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "작약",
+          "grams": 4.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "당귀",
+          "grams": 4.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "숙지황",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "백출",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "맥문동",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생지황",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지모",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황백",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "대추",
+          "grams": 2.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "name": "조위승기탕",
+      "displayName": "조위승기탕",
+      "origin": "東醫寶鑑",
+      "herbs": [
+        {
+          "name": "대황",
+          "grams": 15.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "망초",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "name": "청상견통탕",
+      "displayName": "청상견통탕",
+      "origin": "濟衆新編",
+      "herbs": [
+        {
+          "name": "황금",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "창출",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "강활",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "독활",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "방풍",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "천궁",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "당귀",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "백지",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "맥문동",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "만형자",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감국",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "세신",
+          "grams": 1.13,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.13,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "name": "청서익기탕",
+      "displayName": "청서익기탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "창출",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황기",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "승마",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "인삼",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "백출",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "신곡",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "택사",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황백",
+          "grams": 1.13,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "당귀",
+          "grams": 1.13,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "갈근",
+          "grams": 1.13,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "청피",
+          "grams": 1.13,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "맥문동",
+          "grams": 1.13,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.13,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "name": "청위산",
+      "displayName": "청위산",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "승마",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "목단피",
+          "grams": 5.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "당귀",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황련",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생지황",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "name": "팔물탕",
+      "displayName": "팔물탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "인삼",
+          "grams": 4.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "백출",
+          "grams": 4.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "복령",
+          "grams": 4.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 4.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "숙지황",
+          "grams": 4.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "작약",
+          "grams": 4.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "천궁",
+          "grams": 4.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "당귀",
+          "grams": 4.5,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "name": "평위산",
+      "displayName": "평위산",
+      "origin": "東醫寶鑑",
+      "herbs": [
+        {
+          "name": "창출",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 5.25,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "후박",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 2.25,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "대추",
+          "grams": 2.0,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "name": "散)(행소탕(산)",
+      "displayName": "散)(행소탕(산)",
+      "origin": "東醫寶鑑",
+      "herbs": [
+        {
+          "name": "행인",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "자소엽",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "상백피",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "반하",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "절패모",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "백출",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "오미자",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 2.5,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "name": "향사평위산",
+      "displayName": "향사평위산",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "창출",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "진피",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "향부자",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지실",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "곽향",
+          "grams": 3.0,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "후박",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "사인",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "목향",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생강",
+          "grams": 1.5,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "name": "황금작약탕",
+      "displayName": "황금작약탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "황금",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "작약",
+          "grams": 7.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 3.75,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "name": "황련해독탕",
+      "displayName": "황련해독탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "황련",
+          "grams": 4.69,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황금",
+          "grams": 4.69,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황백",
+          "grams": 4.69,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "치자",
+          "grams": 4.69,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "name": "형개연교탕",
+      "displayName": "형개연교탕",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "형개",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "연교",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "방풍",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "당귀",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "천궁",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "시호",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지각",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황금",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "백지",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "길경",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "작약",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "치자",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 1.88,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "name": "회춘양격산",
+      "displayName": "회춘양격산",
+      "origin": "方藥合編",
+      "herbs": [
+        {
+          "name": "연교",
+          "grams": 4.5,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황금",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "치자",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "길경",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "황련",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "박하",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "당귀",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "생지황",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "지각",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "감초",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        },
+        {
+          "name": "작약",
+          "grams": 2.63,
+          "unit": "g",
+          "amount": null
+        }
+      ]
+    }
+  ]
+}

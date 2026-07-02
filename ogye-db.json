@@ -133,13 +133,13 @@
       "matched": true,
       "matchType": "exact",
       "constitutions": {
-        "이제마": null,
-        "원지상": null,
-        "김주": null,
-        "손영석": null,
-        "류주열": null
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
       },
-      "constitutionMatchType": "unclassified"
+      "constitutionMatchType": "alias"
     },
     {
       "name": "감송향",
@@ -1025,13 +1025,13 @@
       "matched": true,
       "matchType": "exact",
       "constitutions": {
-        "이제마": null,
-        "원지상": null,
-        "김주": null,
-        "손영석": null,
-        "류주열": null
+        "이제마": "소양인",
+        "원지상": "소양인",
+        "김주": "소양인",
+        "손영석": "소양인",
+        "류주열": "소양인"
       },
-      "constitutionMatchType": "unclassified"
+      "constitutionMatchType": "alias"
     },
     {
       "name": "괴각",
@@ -2769,13 +2769,13 @@
       "matched": true,
       "matchType": "exact",
       "constitutions": {
-        "이제마": null,
-        "원지상": null,
-        "김주": null,
-        "손영석": null,
-        "류주열": null
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
       },
-      "constitutionMatchType": "unclassified"
+      "constitutionMatchType": "alias"
     },
     {
       "name": "맥아",
@@ -7056,13 +7056,13 @@
       "matched": true,
       "matchType": "exact",
       "constitutions": {
-        "이제마": null,
-        "원지상": null,
-        "김주": null,
-        "손영석": null,
-        "류주열": null
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "태음인"
       },
-      "constitutionMatchType": "unclassified"
+      "constitutionMatchType": "alias"
     },
     {
       "name": "신비",
@@ -9324,13 +9324,13 @@
       "matched": true,
       "matchType": "exact",
       "constitutions": {
-        "이제마": null,
-        "원지상": null,
-        "김주": null,
-        "손영석": null,
-        "류주열": null
+        "이제마": "소음인",
+        "원지상": "소음인",
+        "김주": "소음인",
+        "손영석": "소음인",
+        "류주열": "소음인"
       },
-      "constitutionMatchType": "unclassified"
+      "constitutionMatchType": "alias"
     },
     {
       "name": "잠사",

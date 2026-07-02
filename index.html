@@ -44,8 +44,7 @@
     color: var(--text-primary);
   }
   .viz-root { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
-  h1 { font-size: 20px; margin: 0 0 4px; }
-  .subtitle { color: var(--text-secondary); font-size: 13px; margin: 0 0 20px; }
+  h1 { font-size: 20px; margin: 0 0 20px; }
 
   .controls { display: flex; gap: 8px; align-items: flex-start; margin-bottom: 20px; }
   .combobox { position: relative; flex: 1; }
@@ -145,6 +144,17 @@
   table.data-table td[tabindex]:hover,
   table.data-table td[tabindex]:focus-visible { background: var(--gridline); outline: none; }
 
+  .sources {
+    display: grid; grid-template-columns: max-content 1fr; gap: 12px 32px;
+    margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--gridline);
+  }
+  .sources ul { margin: 0; padding-left: 18px; }
+  .sources li { color: var(--text-muted); font-size: 12px; line-height: 1.7; white-space: nowrap; }
+  @media (max-width: 520px) {
+    .sources { grid-template-columns: 1fr; }
+    .sources li { white-space: normal; }
+  }
+
   .chip-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
   .chip {
     font-size: 13px; padding: 6px 12px; border-radius: 999px;
@@ -159,7 +169,6 @@
 <body>
 <div class="viz-root">
   <h1>한의대 오계내과 교과서 처방 체질 비율 분석기</h1>
-  <p class="subtitle">간계·심계·비계·폐계·신계내과학 교과서 처방 · 이제마·원지상·김주·손영석·류주열 5개 의가 기준 체질본초 비율</p>
 
   <div class="chip-row" id="chip-row">
     <button type="button" class="chip" data-book="" aria-pressed="true">전체</button>
@@ -191,6 +200,23 @@
     </div>
     <div id="chart-view"></div>
     <div id="table-view" hidden></div>
+  </div>
+
+  <div class="sources">
+    <ul>
+      <li>이제마: 《동의수세보원》, 《동의수세보원사상초본권》</li>
+      <li>원지상: 《동의사상신편》</li>
+      <li>김주: 《성리임상론》</li>
+      <li>손영석: 《사상약물방제대전》</li>
+      <li>류주열: 《새로쓴사상의학(개정판)》</li>
+    </ul>
+    <ul>
+      <li>전국한의과대학 간계내과학 교수 공저, 간계내과학, 동양의학연구원, 2001</li>
+      <li>전국한의과대학 심계내과학 교실, 심계내과학, 군자출판사, 2008</li>
+      <li>전국한의과대학 비계내과학 교실, 비계내과학, 군자출판사, 2009</li>
+      <li>전국한의과대학 폐계내과학 교실, 폐계내과학, 나도, 2007</li>
+      <li>두호경, 신계내과학, 성보사, 2006</li>
+    </ul>
   </div>
 
   <div id="tooltip" role="tooltip"></div>
@@ -354,7 +380,6 @@ function renderHerbList(db, formula, weighted) {
   const herbByName = new Map(db.herbs.map((h) => [h.name, h]));
   const el = document.getElementById("herb-list");
   el.innerHTML = "";
-  el.appendChild(document.createTextNode("구성 본초: "));
   formula.herbs.map(normalizeHerbEntry).forEach((entry, i) => {
     if (i > 0) el.appendChild(document.createTextNode(", "));
     const herb = herbByName.get(entry.name);

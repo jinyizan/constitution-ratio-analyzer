@@ -13,11 +13,13 @@ function normalizeHerbEntry(entry) {
   return typeof entry === "string" ? { name: entry, grams: null } : entry;
 }
 
-// 처방의 모든 본초에 유효한 grams(> 0)가 있어야 약재량 반영 계산이 가능하다.
+// 처방의 모든 본초에 grams 값이 정해져 있어야 약재량 반영 계산이 가능하다.
+// "소량"은 grams=0으로 취급된다(실제 0g이 아니라 "계산엔 포함하되 무게는 0"이라는
+// 지정 규칙) - 0도 유효한 값이므로 grams>0이 아니라 숫자인지만 확인한다.
 function formulaHasDosage(formula) {
   return formula.herbs.length > 0 && formula.herbs.every((entry) => {
     const { grams } = normalizeHerbEntry(entry);
-    return typeof grams === "number" && grams > 0;
+    return typeof grams === "number";
   });
 }
 

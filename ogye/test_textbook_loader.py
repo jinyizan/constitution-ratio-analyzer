@@ -27,25 +27,46 @@ class TestLoadTextbookFormulas(unittest.TestCase):
             writer.writerow(_row("FO1", "계지탕", "작약", "9", "g"))
             writer.writerow(_row("FO1", "계지탕", "", "", ""))  # 패딩 행 - 제거되어야 함
             writer.writerow(_row("FO2", "십조탕", "대극", "1", "각등분"))
+            writer.writerow(_row("FO3", "모모탕", "백주", "0.5", "L"))
+            writer.writerow(_row("FO4", "모모산", "사향", "", "소량"))
+            writer.writerow(_row("FO5", "모모환", "생강", "3", "개"))
 
     def tearDown(self):
         os.remove(self.path)
 
     def test_filters_blank_herb_rows_and_groups_by_id(self):
         result = load_textbook_formulas(self.path, "간계내과학")
-        self.assertEqual(len(result), 2)
+        self.assertEqual(len(result), 5)
         self.assertEqual(result[0]["id"], "FO1")
         self.assertEqual(result[0]["name"], "계지탕")
         self.assertEqual(result[0]["source"], "간계내과학")
         self.assertEqual(result[0]["herbs"], [
-            {"name": "계지", "grams": 9.0, "unit": "g"},
-            {"name": "작약", "grams": 9.0, "unit": "g"},
+            {"name": "계지", "grams": 9.0, "unit": "g", "amount": "9"},
+            {"name": "작약", "grams": 9.0, "unit": "g", "amount": "9"},
         ])
 
     def test_non_gram_unit_keeps_herb_but_grams_is_none(self):
         result = load_textbook_formulas(self.path, "간계내과학")
         self.assertEqual(result[1]["herbs"], [
-            {"name": "대극", "grams": None, "unit": "각등분"},
+            {"name": "대극", "grams": None, "unit": "각등분", "amount": "1"},
+        ])
+
+    def test_liter_unit_converts_to_grams(self):
+        result = load_textbook_formulas(self.path, "간계내과학")
+        self.assertEqual(result[2]["herbs"], [
+            {"name": "백주", "grams": 500.0, "unit": "L", "amount": "0.5"},
+        ])
+
+    def test_socryang_unit_counts_as_zero_grams(self):
+        result = load_textbook_formulas(self.path, "간계내과학")
+        self.assertEqual(result[3]["herbs"], [
+            {"name": "사향", "grams": 0.0, "unit": "소량", "amount": None},
+        ])
+
+    def test_count_unit_keeps_amount_but_no_grams(self):
+        result = load_textbook_formulas(self.path, "간계내과학")
+        self.assertEqual(result[4]["herbs"], [
+            {"name": "생강", "grams": None, "unit": "개", "amount": "3"},
         ])
 
 

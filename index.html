@@ -13,10 +13,10 @@
     --text-muted:     #898781;
     --gridline:       #e1e0d9;
     --border:         rgba(11,11,11,0.10);
-    --c-soeum:  #2a78d6;  /* 소음인 */
-    --c-soyang: #1baf7a;  /* 소양인 */
-    --c-taeeum: #eda100;  /* 태음인 */
-    --c-taeyang:#008300;  /* 태양인 */
+    --c-soeum:  #4a3aa7;  /* 소음인 - 보라 */
+    --c-soyang: #e34948;  /* 소양인 - 빨강 */
+    --c-taeeum: #eda100;  /* 태음인 - 노랑 */
+    --c-taeyang:#008300;  /* 태양인 - 초록 */
     --c-none:   #9a9890;  /* 미분류 - 무채색, 범주가 아닌 "정보 없음" */
   }
   @media (prefers-color-scheme: dark) {
@@ -28,8 +28,8 @@
       --text-muted:     #898781;
       --gridline:       #2c2c2a;
       --border:         rgba(255,255,255,0.10);
-      --c-soeum:  #3987e5;
-      --c-soyang: #199e70;
+      --c-soeum:  #9085e9;
+      --c-soyang: #e66767;
       --c-taeeum: #c98500;
       --c-taeyang:#008300;
       --c-none:   #6b6a63;
@@ -89,6 +89,7 @@
   }
   .herb-list { color: var(--text-secondary); font-size: 13px; margin: 0 0 16px; }
   .herb-list .unclassified { color: var(--text-muted); }
+  .herb-list .dose-zero { text-decoration: line-through; text-decoration-color: var(--text-muted); }
 
   .legend { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 18px; }
   .legend-item { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--text-secondary); }
@@ -329,20 +330,34 @@ function renderBar(doctor, ratio) {
   return row;
 }
 
-function renderHerbList(db, formula) {
+// 약재량 반영이 지원되지 않는 단위 - 화면엔 원본 용량+단위(또는 단위만)를 그대로 표기한다.
+const NO_WEIGHT_UNITS = new Set(["각등분", "合", "개", "cm"]);
+
+function formatHerbLabel(entry) {
+  const { name, grams, unit, amount } = entry;
+  if (unit === "소량") return `${name}(소량)`;
+  if (typeof grams === "number" && grams > 0) return `${name}(${grams}g)`;
+  if (NO_WEIGHT_UNITS.has(unit)) return amount ? `${name}(${amount}${unit})` : `${name}(${unit})`;
+  return name;
+}
+
+function renderHerbList(db, formula, weighted) {
   const herbByName = new Map(db.herbs.map((h) => [h.name, h]));
   const el = document.getElementById("herb-list");
   el.innerHTML = "";
   el.appendChild(document.createTextNode("구성 본초: "));
-  formula.herbs.map(normalizeHerbEntry).forEach(({ name, grams }, i) => {
+  formula.herbs.map(normalizeHerbEntry).forEach((entry, i) => {
     if (i > 0) el.appendChild(document.createTextNode(", "));
-    const herb = herbByName.get(name);
+    const herb = herbByName.get(entry.name);
     const span = document.createElement("span");
+    const classes = [];
     if (!herb || herb.constitutionMatchType === "unclassified") {
-      span.className = "unclassified";
+      classes.push("unclassified");
       span.title = herb?.note || "체질 미분류";
     }
-    span.textContent = grams ? `${name}(${grams}g)` : name;
+    if (weighted && entry.unit === "소량") classes.push("dose-zero");
+    if (classes.length > 0) span.className = classes.join(" ");
+    span.textContent = formatHerbLabel(entry);
     el.appendChild(span);
   });
 }
@@ -428,7 +443,7 @@ async function main() {
     weightToggleLabel.title = hasDosage ? "" : "이 처방은 약재량(g) 데이터가 없어 개수 기준으로만 계산됩니다.";
 
     const byDoctor = calcConstitutionRatio(db, name, { weighted: weightToggle.checked });
-    renderHerbList(db, formula);
+    renderHerbList(db, formula, weightToggle.checked);
 
     const chartView = document.getElementById("chart-view");
     chartView.innerHTML = "";

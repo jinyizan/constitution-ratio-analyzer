@@ -77,6 +77,15 @@
   }
   .weight-toggle:has(input:disabled) { color: var(--text-muted); cursor: not-allowed; }
 
+  .app-switch { margin-bottom: 16px; }
+  .app-switch-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    font-size: 13px; color: var(--text-secondary); text-decoration: none;
+    padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border);
+    background: var(--surface-1);
+  }
+  .app-switch-link:hover { background: var(--gridline); color: var(--text-primary); }
+
   button#view-toggle {
     font-size: 13px; padding: 8px 12px; border-radius: 6px;
     border: 1px solid var(--border); background: var(--surface-1);
@@ -152,6 +161,10 @@
 <body>
 <div class="viz-root">
   <h1>보험한약 56종 체질 비율 분석기</h1>
+
+  <div class="app-switch">
+    <a class="app-switch-link" href="../index.html">한의대 오계내과 교과서 처방 체질 비율 분석기 →</a>
+  </div>
 
   <div class="controls">
     <div class="combobox">

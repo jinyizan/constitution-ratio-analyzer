@@ -72,8 +72,9 @@
   .combobox-option[aria-selected="true"] { background: var(--gridline); }
 
   .weight-toggle {
-    display: flex; align-items: center; gap: 6px; margin-bottom: 16px;
+    display: flex; align-items: center; gap: 6px;
     font-size: 13px; color: var(--text-secondary); cursor: pointer; user-select: none;
+    white-space: nowrap;
   }
   .weight-toggle:has(input:disabled) { color: var(--text-muted); cursor: not-allowed; }
 
@@ -91,7 +92,11 @@
   .herb-list .unclassified { color: var(--text-muted); }
   .herb-list .dose-zero { text-decoration: line-through; text-decoration-color: var(--text-muted); }
 
-  .legend { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 18px; }
+  .legend-row {
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 12px; margin-bottom: 18px;
+  }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; }
   .legend-item { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--text-secondary); }
   .legend-swatch { width: 10px; height: 10px; border-radius: 2px; flex: none; }
 
@@ -175,14 +180,15 @@
     <button id="view-toggle" type="button" aria-pressed="false">표로 보기</button>
   </div>
 
-  <label class="weight-toggle" id="weight-toggle-label">
-    <input type="checkbox" id="weight-toggle">
-    약재량(g) 반영
-  </label>
-
   <div class="card">
     <p class="herb-list" id="herb-list"></p>
-    <div class="legend" id="legend"></div>
+    <div class="legend-row">
+      <div class="legend" id="legend"></div>
+      <label class="weight-toggle" id="weight-toggle-label">
+        <input type="checkbox" id="weight-toggle">
+        약재량(g) 반영
+      </label>
+    </div>
     <div id="chart-view"></div>
     <div id="table-view" hidden></div>
   </div>

@@ -85,6 +85,36 @@ class TestDedupeFormulas(unittest.TestCase):
         display_names = sorted(r["displayName"] for r in result)
         self.assertEqual(display_names, ["사군자탕", "사군자탕(용량미상)"])
 
+    def test_single_herb_dose_presence_differs_gets_tagged(self):
+        # 실제 사례(대함흉환): 나머지 본초는 전부 같은 용량인데 "감수" 하나만 한쪽엔 용량이
+        # 있고 다른 쪽엔 없으면, 전체-처방 단위 판정으로는 못 가르므로 본초 단위로 가른다.
+        records = [
+            {"name": "대함흉환", "source": "비계내과학",
+             "herbs": [{"name": "대황", "grams": 20.0, "unit": "g"}, {"name": "정력자", "grams": 12.0, "unit": "g"},
+                       {"name": "행인", "grams": 12.0, "unit": "g"}, {"name": "망초", "grams": 10.0, "unit": "g"},
+                       {"name": "감수", "grams": 2.0, "unit": "g"}]},
+            {"name": "대함흉환", "source": "폐계내과학",
+             "herbs": [{"name": "대황", "grams": 20.0, "unit": "g"}, {"name": "정력자", "grams": 12.0, "unit": "g"},
+                       {"name": "행인", "grams": 12.0, "unit": "g"}, {"name": "망초", "grams": 10.0, "unit": "g"},
+                       {"name": "감수", "grams": None, "unit": ""}]},
+        ]
+        result = dedupe_formulas(records)
+        display_names = sorted(r["displayName"] for r in result)
+        self.assertEqual(display_names, ["대함흉환(감수2g)", "대함흉환(감수미상)"])
+
+    def test_irreducible_tie_still_gets_distinct_suffix(self):
+        # 둘 다 용량 정보가 전혀 없고 단위 표기만 다른 경우(현상설이고 사례) - 구분할 신호가
+        # 없어도 UI에서 선택 가능하도록 순번은 붙어야 한다.
+        records = [
+            {"name": "현상설이고", "source": "폐계내과학",
+             "herbs": [{"name": "소리", "grams": None, "unit": "개"}, {"name": "생지황", "grams": None, "unit": ""}]},
+            {"name": "현상설이고", "source": "폐계내과학",
+             "herbs": [{"name": "소리", "grams": None, "unit": ""}, {"name": "생지황", "grams": None, "unit": ""}]},
+        ]
+        result = dedupe_formulas(records)
+        display_names = sorted(r["displayName"] for r in result)
+        self.assertEqual(display_names, ["현상설이고(①)", "현상설이고(②)"])
+
 
 class TestAssignTagsCollision(unittest.TestCase):
     def test_collision_gets_circled_suffix(self):

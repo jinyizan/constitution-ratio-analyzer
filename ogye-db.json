@@ -34013,7 +34013,7 @@
     },
     {
       "name": "소마죽",
-      "displayName": "소마죽",
+      "displayName": "소마죽(①)",
       "source": [
         "간계내과학"
       ],
@@ -34032,7 +34032,7 @@
     },
     {
       "name": "소마죽",
-      "displayName": "소마죽",
+      "displayName": "소마죽(②)",
       "source": [
         "비계내과학"
       ],
@@ -66528,7 +66528,7 @@
     },
     {
       "name": "소함흉탕",
-      "displayName": "소함흉탕",
+      "displayName": "소함흉탕(①)",
       "source": [
         "비계내과학",
         "폐계내과학"
@@ -66553,7 +66553,7 @@
     },
     {
       "name": "소함흉탕",
-      "displayName": "소함흉탕",
+      "displayName": "소함흉탕(②)",
       "source": [
         "폐계내과학"
       ],
@@ -66751,7 +66751,7 @@
     },
     {
       "name": "수념산",
-      "displayName": "수념산",
+      "displayName": "수념산(①)",
       "source": [
         "심계내과학"
       ],
@@ -66780,7 +66780,7 @@
     },
     {
       "name": "수념산",
-      "displayName": "수념산",
+      "displayName": "수념산(②)",
       "source": [
         "신계내과학"
       ],
@@ -82045,7 +82045,7 @@
     },
     {
       "name": "대함흉환",
-      "displayName": "대함흉환",
+      "displayName": "대함흉환(감수2g)",
       "source": [
         "비계내과학"
       ],
@@ -82079,7 +82079,7 @@
     },
     {
       "name": "대함흉환",
-      "displayName": "대함흉환",
+      "displayName": "대함흉환(감수미상)",
       "source": [
         "폐계내과학"
       ],
@@ -84320,7 +84320,7 @@
     },
     {
       "name": "반하생강탕",
-      "displayName": "반하생강탕",
+      "displayName": "반하생강탕(죽여40g)",
       "source": [
         "비계내과학"
       ],
@@ -84344,7 +84344,7 @@
     },
     {
       "name": "반하생강탕",
-      "displayName": "반하생강탕",
+      "displayName": "반하생강탕(죽여미상)",
       "source": [
         "폐계내과학"
       ],
@@ -103826,7 +103826,7 @@
     },
     {
       "name": "죽력지출환",
-      "displayName": "죽력지출환",
+      "displayName": "죽력지출환(반하미상)",
       "source": [
         "비계내과학"
       ],
@@ -103890,7 +103890,7 @@
     },
     {
       "name": "죽력지출환",
-      "displayName": "죽력지출환",
+      "displayName": "죽력지출환(반하40g)",
       "source": [
         "폐계내과학"
       ],
@@ -119548,7 +119548,7 @@
     },
     {
       "name": "현상설이고",
-      "displayName": "현상설이고",
+      "displayName": "현상설이고(①)",
       "source": [
         "폐계내과학"
       ],
@@ -119587,7 +119587,7 @@
     },
     {
       "name": "현상설이고",
-      "displayName": "현상설이고",
+      "displayName": "현상설이고(②)",
       "source": [
         "폐계내과학"
       ],

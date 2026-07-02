@@ -71,15 +71,33 @@ def _assign_tags(subgroups):
             for sg in no_dose:
                 sg["tag"] = "용량미상"
 
+    # 위 전체-처방 단위 판정으로도 못 가른 경우(둘 다 "용량이 있긴 있음")가 남을 수 있다 - 예:
+    # 대함흉환은 두 변형 모두 대부분 본초에 용량이 있지만 "감수" 하나만 한쪽엔 있고 한쪽엔 없다.
+    # 이런 케이스는 본초 단위로 유무를 비교해 그 본초명을 태그로 쓴다(예: "감수2g" vs "감수미상").
+    still_tied = [sg for sg in untagged if sg["tag"] is None]
+    if len(still_tied) > 1:
+        herb_names = [h["name"] for h in still_tied[0]["herbs"]]
+        for name in herb_names:
+            values = []
+            for sg in still_tied:
+                h = next((h for h in sg["herbs"] if h["name"] == name), None)
+                values.append(h["grams"] if h else None)
+            if any(v is None for v in values) and any(v is not None for v in values):
+                for sg, v in zip(still_tied, values):
+                    sg["tag"] = f"{name}{v:g}g" if v is not None else f"{name}미상"
+                break
+
     # 같은 태그가 여러 항목에 붙으면(예: 감초 용량만 다른 두 변형이 둘 다 "계지"로 구분되는 경우)
-    # 순번을 덧붙여 구분한다. tag가 None인 항목(용량 정보 자체가 없어 끝까지 구분 못한 변형)은 그대로 둔다.
+    # 순번을 덧붙여 구분한다. tag가 None인 항목(용량 정보 자체가 없어 끝까지 구분 못한 변형)도
+    # 2개 이상 모이면 순번만으로 구분한다(선택 UI에서 첫 항목만 찾아지는 것을 방지).
     by_tag = defaultdict(list)
     for sg in subgroups:
         by_tag[sg["tag"]].append(sg)
     for tag, group in by_tag.items():
-        if tag is not None and len(group) > 1:
+        if len(group) > 1:
+            prefix = tag if tag is not None else ""
             for i, sg in enumerate(group):
-                sg["tag"] = f"{tag}{CIRCLED[i]}"
+                sg["tag"] = f"{prefix}{CIRCLED[i]}"
 
 
 def dedupe_formulas(records):

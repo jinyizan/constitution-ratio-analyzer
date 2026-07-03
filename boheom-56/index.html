@@ -146,10 +146,14 @@
   #tooltip .tt-value { font-weight: 700; }
   #tooltip .tt-herbs { margin-top: 4px; opacity: 0.85; }
 
-  table.data-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  table.data-table {
+    width: 100%; border-collapse: collapse; font-size: 13px;
+    background: var(--surface-1); color: var(--text-primary);
+  }
   table.data-table th, table.data-table td {
     text-align: right; padding: 6px 8px; border-bottom: 1px solid var(--gridline);
     font-variant-numeric: tabular-nums;
+    background: inherit; color: inherit;
   }
   table.data-table th:first-child, table.data-table td:first-child { text-align: left; }
   table.data-table thead th { color: var(--text-secondary); font-weight: 600; }

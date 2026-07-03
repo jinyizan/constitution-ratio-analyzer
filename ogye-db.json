@@ -4757,13 +4757,13 @@
       "matched": true,
       "matchType": "exact",
       "constitutions": {
-        "이제마": null,
-        "원지상": null,
-        "김주": null,
-        "손영석": null,
-        "류주열": null
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
       },
-      "constitutionMatchType": "unclassified"
+      "constitutionMatchType": "exact"
     },
     {
       "name": "산자고",
@@ -5440,13 +5440,13 @@
       "matched": true,
       "matchType": "normalized",
       "constitutions": {
-        "이제마": null,
-        "원지상": null,
-        "김주": null,
-        "손영석": null,
-        "류주열": null
+        "이제마": "태음인",
+        "원지상": "태음인",
+        "김주": "태음인",
+        "손영석": "태음인",
+        "류주열": "태음인"
       },
-      "constitutionMatchType": "unclassified"
+      "constitutionMatchType": "normalized"
     },
     {
       "name": "생석결명",
@@ -8122,12 +8122,12 @@
       "matchType": "exact",
       "constitutions": {
         "이제마": null,
-        "원지상": null,
+        "원지상": "소양인",
         "김주": null,
-        "손영석": null,
+        "손영석": "소양인",
         "류주열": null
       },
-      "constitutionMatchType": "unclassified"
+      "constitutionMatchType": "exact"
     },
     {
       "name": "용골",

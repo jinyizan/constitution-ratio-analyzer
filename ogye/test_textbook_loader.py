@@ -42,13 +42,14 @@ class TestLoadTextbookFormulas(unittest.TestCase):
             writer.writerow(_row("FO11", "모모탕4", "생강", "", ""))
             writer.writerow(_row("FO12", "모모환3", "인삼", "", ""))
             writer.writerow(_row("FO12", "모모환3", "감초", "", ""))
+            writer.writerow(_row("FO13", "모모환4", "대조", "2", "개"))
 
     def tearDown(self):
         os.remove(self.path)
 
     def test_filters_blank_herb_rows_and_groups_by_id(self):
         result = load_textbook_formulas(self.path, "간계내과학")
-        self.assertEqual(len(result), 12)
+        self.assertEqual(len(result), 13)
         self.assertEqual(result[0]["id"], "FO1")
         self.assertEqual(result[0]["name"], "계지탕")
         self.assertEqual(result[0]["source"], "간계내과학")
@@ -75,10 +76,18 @@ class TestLoadTextbookFormulas(unittest.TestCase):
             {"name": "사향", "grams": 0.0, "unit": "소량", "amount": None},
         ])
 
-    def test_count_unit_counts_as_zero_grams_but_keeps_amount(self):
+    def test_count_unit_of_known_herb_converts_to_grams(self):
         result = load_textbook_formulas(self.path, "간계내과학")
+        # 생강(개)은 1개 = 1.25g 환산 규칙 적용 - 화면 표시용 amount(원문 개수)는 보존한다.
         self.assertEqual(result[4]["herbs"], [
-            {"name": "생강", "grams": 0.0, "unit": "개", "amount": "3"},
+            {"name": "생강", "grams": 3.75, "unit": "개", "amount": "3"},
+        ])
+
+    def test_count_unit_of_daejo_converts_to_grams(self):
+        result = load_textbook_formulas(self.path, "간계내과학")
+        # 대조(개)은 1매 = 1.875g 환산 규칙 적용 (2매 = 3.75g)
+        self.assertEqual(result[12]["herbs"], [
+            {"name": "대조", "grams": 3.75, "unit": "개", "amount": "2"},
         ])
 
     def test_hap_unit_counts_as_zero_grams_but_keeps_amount(self):

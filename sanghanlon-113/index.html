@@ -13,10 +13,10 @@
     --text-muted:     #898781;
     --gridline:       #e1e0d9;
     --border:         rgba(11,11,11,0.10);
-    --c-soeum:  #2a78d6;  /* 소음인 */
-    --c-soyang: #1baf7a;  /* 소양인 */
-    --c-taeeum: #eda100;  /* 태음인 */
-    --c-taeyang:#008300;  /* 태양인 */
+    --c-soeum:  #4a3aa7;  /* 소음인 - 보라 */
+    --c-soyang: #e34948;  /* 소양인 - 빨강 */
+    --c-taeeum: #eda100;  /* 태음인 - 노랑 */
+    --c-taeyang:#008300;  /* 태양인 - 초록 */
     --c-none:   #9a9890;  /* 미분류 - 무채색, 범주가 아닌 "정보 없음" */
   }
   @media (prefers-color-scheme: dark) {
@@ -28,8 +28,8 @@
       --text-muted:     #898781;
       --gridline:       #2c2c2a;
       --border:         rgba(255,255,255,0.10);
-      --c-soeum:  #3987e5;
-      --c-soyang: #199e70;
+      --c-soeum:  #9085e9;
+      --c-soyang: #e66767;
       --c-taeeum: #c98500;
       --c-taeyang:#008300;
       --c-none:   #6b6a63;
@@ -45,8 +45,23 @@
     color-scheme: light dark;
   }
   .viz-root { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
-  h1 { font-size: 20px; margin: 0 0 4px; }
-  .subtitle { color: var(--text-secondary); font-size: 13px; margin: 0 0 20px; }
+  h1 { font-size: 20px; margin: 0 0 20px; }
+
+  .app-switch {
+    display: flex; flex-wrap: wrap; gap: 6px;
+    margin-bottom: 14px;
+  }
+  .app-switch-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    font-size: 13px; color: var(--text-secondary); text-decoration: none;
+    padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border);
+    background: var(--surface-1);
+  }
+  .app-switch-link:hover { background: var(--gridline); color: var(--text-primary); }
+  .app-switch-link--active,
+  .app-switch-link--active:hover {
+    background: var(--text-primary); color: var(--surface-1); border-color: var(--text-primary);
+  }
 
   .controls { display: flex; gap: 8px; align-items: flex-start; margin-bottom: 20px; }
   .combobox { position: relative; flex: 1; }
@@ -70,12 +85,36 @@
   .combobox-option mark { background: none; color: inherit; font-weight: 700; }
   .combobox-option:hover,
   .combobox-option[aria-selected="true"] { background: var(--gridline); }
-
-  .weight-toggle {
-    display: flex; align-items: center; gap: 6px; margin-bottom: 16px;
-    font-size: 13px; color: var(--text-secondary); cursor: pointer; user-select: none;
+  .combobox input#formula-input { padding-right: 30px; }
+  .combobox .clear-btn {
+    position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
+    width: 22px; height: 22px; border-radius: 50%; border: none;
+    background: transparent; color: var(--text-muted); cursor: pointer;
+    font-size: 13px; line-height: 1;
+    display: flex; align-items: center; justify-content: center;
   }
-  .weight-toggle:has(input:disabled) { color: var(--text-muted); cursor: not-allowed; }
+  .combobox .clear-btn[hidden] { display: none; }
+  .combobox .clear-btn:hover { background: var(--gridline); color: var(--text-primary); }
+  .combobox-status {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    padding: 6px 10px; font-size: 12px; color: var(--text-muted);
+    border-bottom: 1px solid var(--gridline);
+  }
+  .combobox-status .count { font-variant-numeric: tabular-nums; }
+  .combobox-status .hint { opacity: 0.7; letter-spacing: 0.2px; }
+  .combobox-status .count-extra { opacity: 0.75; }
+  .combobox-option-cat { color: var(--text-secondary); font-size: 12px; }
+
+  .formula-meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+  .meta-chip {
+    font-size: 11px; line-height: 1.2; padding: 5px 10px; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--page);
+    color: var(--text-secondary); display: inline-flex; align-items: center; gap: 4px;
+    white-space: nowrap;
+  }
+  .meta-chip strong { color: var(--text-primary); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .meta-chip--warn { border-style: dashed; color: var(--text-muted); }
+  .meta-chip--warn strong { color: var(--text-muted); }
 
   button#view-toggle {
     font-size: 13px; padding: 8px 12px; border-radius: 6px;
@@ -88,7 +127,6 @@
     border-radius: 10px; padding: 20px;
   }
   .herb-list { color: var(--text-secondary); font-size: 13px; margin: 0 0 16px; }
-  .herb-list .unclassified { color: var(--text-muted); }
 
   .legend { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 18px; }
   .legend-item { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--text-secondary); }
@@ -147,25 +185,31 @@
 </head>
 <body>
 <div class="viz-root">
-  <h1>처방 체질 비율 분석기</h1>
-  <p class="subtitle">상한론 처방 113개 · 이제마·원지상·김주·손영석·류주열 5개 의가 기준 체질본초 비율</p>
+  <div class="app-switch" role="navigation" aria-label="분석기 전환">
+    <a class="app-switch-link" href="../index.html">오계내과</a>
+    <a class="app-switch-link" href="../boheom-56/index.html">보험한약 56종</a>
+    <span class="app-switch-link app-switch-link--active" aria-current="page">상한론 113</span>
+  </div>
+  <h1>상한론 113처방 체질 비율 분석기</h1>
 
   <div class="controls">
     <div class="combobox">
       <input id="formula-input" type="text" role="combobox" autocomplete="off"
              aria-expanded="false" aria-controls="formula-listbox" aria-autocomplete="list"
              aria-label="처방 검색" placeholder="처방명 검색 또는 선택...">
-      <ul id="formula-listbox" role="listbox" hidden></ul>
+      <button type="button" class="clear-btn" id="clear-btn" aria-label="검색어 지우기" hidden>✕</button>
+      <ul id="formula-listbox" role="listbox" hidden>
+        <li class="combobox-status" id="listbox-status" role="presentation">
+          <span class="count"></span>
+          <span class="hint">↑↓ 선택 · Enter 확인</span>
+        </li>
+      </ul>
     </div>
     <button id="view-toggle" type="button" aria-pressed="false">표로 보기</button>
   </div>
 
-  <label class="weight-toggle" id="weight-toggle-label">
-    <input type="checkbox" id="weight-toggle">
-    약재량(g) 반영
-  </label>
-
   <div class="card">
+    <div class="formula-meta" id="formula-meta"></div>
     <p class="herb-list" id="herb-list"></p>
     <div class="legend" id="legend"></div>
     <div id="chart-view"></div>
@@ -185,10 +229,9 @@ const CONST_COLOR = {
   "미분류": "var(--c-none)",
 };
 
-// "3종" 또는(약재량 반영 시) "3종 · 15g" - 개수/그램 요약 텍스트
+// "3종" - 개수 기준 요약 텍스트 (상한론 113은 약재량 데이터가 없어 개수 기준으로만 계산)
 function formatDetail(ratio, cat) {
-  const base = `${ratio.counts[cat]}종`;
-  return ratio.weighted ? `${base} · ${ratio.weight[cat]}g` : base;
+  return `${ratio.counts[cat]}종`;
 }
 
 const tooltip = document.getElementById("tooltip");
@@ -231,6 +274,36 @@ function attachTooltip(el, doctor, category, detail, percent, herbNames) {
     showTooltip(r.left, r.bottom, doctor, category, detail, percent, herbNames);
   });
   el.addEventListener("blur", hideTooltip);
+}
+
+// 처방 기본 정보(문헌/본초 수/총 약재량)를 카드 상단에 요약해 주는 칩 목록
+function metaChip(label, value, warn = false) {
+  const chip = document.createElement("span");
+  chip.className = "meta-chip" + (warn ? " meta-chip--warn" : "");
+  if (label) {
+    const l = document.createElement("span");
+    l.textContent = label;
+    chip.appendChild(l);
+    chip.appendChild(document.createTextNode(" "));
+  }
+  const strong = document.createElement("strong");
+  strong.textContent = value;
+  chip.appendChild(strong);
+  return chip;
+}
+
+function renderFormulaMeta(db, formula) {
+  const el = document.getElementById("formula-meta");
+  el.innerHTML = "";
+
+  const chips = [];
+
+  const sources = formula.source?.length ? formula.source : (formula.origin ? [formula.origin] : []);
+  if (sources.length) chips.push(metaChip("문헌", sources.join("·")));
+
+  chips.push(metaChip("본초", `${formula.herbs.length}종`));
+
+  chips.forEach((c) => el.appendChild(c));
 }
 
 function renderLegend() {
@@ -316,18 +389,12 @@ function renderBar(doctor, ratio) {
 }
 
 function renderHerbList(db, formula) {
-  const herbByName = new Map(db.herbs.map((h) => [h.name, h]));
   const el = document.getElementById("herb-list");
   el.innerHTML = "";
   el.appendChild(document.createTextNode("구성 본초: "));
   formula.herbs.map(normalizeHerbEntry).forEach(({ name, grams }, i) => {
     if (i > 0) el.appendChild(document.createTextNode(", "));
-    const herb = herbByName.get(name);
     const span = document.createElement("span");
-    if (!herb || herb.constitutionMatchType === "unclassified") {
-      span.className = "unclassified";
-      span.title = herb?.note || "체질 미분류";
-    }
     span.textContent = grams ? `${name}(${grams}g)` : name;
     el.appendChild(span);
   });
@@ -386,9 +453,8 @@ async function main() {
 
   const input = document.getElementById("formula-input");
   const listbox = document.getElementById("formula-listbox");
-  const weightToggle = document.getElementById("weight-toggle");
-  const weightToggleLabel = document.getElementById("weight-toggle-label");
   const allNames = db.formulas.map((f) => f.name);
+  const formulaByName = new Map(db.formulas.map((f) => [f.name, f]));
   let currentNames = [];
   let activeIndex = -1;
 
@@ -398,12 +464,8 @@ async function main() {
     const formula = db.formulas.find((f) => f.name === name);
     if (!formula) return;
 
-    const hasDosage = formulaHasDosage(formula);
-    weightToggle.disabled = !hasDosage;
-    if (!hasDosage) weightToggle.checked = false;
-    weightToggleLabel.title = hasDosage ? "" : "이 처방은 약재량(g) 데이터가 없어 개수 기준으로만 계산됩니다.";
-
-    const byDoctor = calcConstitutionRatio(db, name, { weighted: weightToggle.checked });
+    const byDoctor = calcConstitutionRatio(db, name);
+    renderFormulaMeta(db, formula);
     renderHerbList(db, formula);
 
     const chartView = document.getElementById("chart-view");
@@ -414,16 +476,24 @@ async function main() {
     renderTable(byDoctor);
   }
 
-  weightToggle.addEventListener("change", () => renderFormula(input.value));
-
   // 입력값을 포함하는 처방을 위로, 나머지 전체 처방은 그 아래에 그대로 이어서 보여준다
   // (검색이 목록을 가리지 않도록 - 필터링이 아니라 재정렬만 한다).
+  // 처방 이름에 없어도 조성(본초)에 포함되면 후순위로 끌어올린다.
+  function matchesHerb(name, q) {
+    const formula = formulaByName.get(name);
+    return !!formula && formula.herbs.some((entry) =>
+      normalizeHerbEntry(entry).name.toLowerCase().includes(q)
+    );
+  }
+
   function orderedNames(query) {
     const q = query.trim().toLowerCase();
     if (!q) return allNames;
-    const matches = allNames.filter((n) => n.toLowerCase().includes(q));
-    const rest = allNames.filter((n) => !n.toLowerCase().includes(q));
-    return [...matches, ...rest];
+    return [
+      ...allNames.filter((n) => n.toLowerCase().includes(q)),
+      ...allNames.filter((n) => !n.toLowerCase().includes(q) && matchesHerb(n, q)),
+      ...allNames.filter((n) => !n.toLowerCase().includes(q) && !matchesHerb(n, q)),
+    ];
   }
 
   function highlightMatch(name, query) {
@@ -447,6 +517,33 @@ async function main() {
     activeIndex = -1;
     input.removeAttribute("aria-activedescendant");
     listbox.innerHTML = "";
+
+    // 검색 결과 개수 표시 (목록 상단 고정 행)
+    const q = query.trim().toLowerCase();
+    const fmt = new Intl.NumberFormat("ko-KR");
+    const nameMatch = q ? allNames.filter((n) => n.toLowerCase().includes(q)).length : 0;
+    const herbMatch = q ? allNames.filter((n) => !n.toLowerCase().includes(q) && matchesHerb(n, q)).length : 0;
+    const status = document.createElement("li");
+    status.className = "combobox-status";
+    status.setAttribute("role", "presentation");
+    const countSpan = document.createElement("span");
+    countSpan.className = "count";
+    countSpan.textContent = q
+      ? `일치 ${fmt.format(nameMatch + herbMatch)} / 전체 ${fmt.format(allNames.length)}`
+      : `전체 ${fmt.format(allNames.length)}개 처방`;
+    if (q && herbMatch > 0) {
+      const sep = document.createElement("span");
+      sep.className = "count-extra";
+      sep.textContent = ` · 조성 ${fmt.format(herbMatch)}`;
+      countSpan.appendChild(sep);
+    }
+    status.appendChild(countSpan);
+    const hint = document.createElement("span");
+    hint.className = "hint";
+    hint.textContent = "↑↓ 선택 · Enter 확인";
+    status.appendChild(hint);
+    listbox.appendChild(status);
+
     currentNames.forEach((name, i) => {
       const li = document.createElement("li");
       li.id = `formula-option-${i}`;
@@ -454,20 +551,39 @@ async function main() {
       li.setAttribute("role", "option");
       li.setAttribute("aria-selected", "false");
       li.appendChild(highlightMatch(name, query));
+      if (q && !name.toLowerCase().includes(q) && matchesHerb(name, q)) {
+        const tag = document.createElement("span");
+        tag.className = "combobox-option-cat";
+        tag.textContent = " [조성]";
+        li.appendChild(tag);
+      }
       li.addEventListener("click", () => selectFormula(name));
       listbox.appendChild(li);
     });
   }
 
+  const clearBtn = document.getElementById("clear-btn");
+  function updateClearBtn() {
+    clearBtn.hidden = listbox.hidden;
+  }
+  clearBtn.addEventListener("click", () => {
+    input.value = "";
+    renderListbox("");
+    openListbox();
+    input.focus();
+  });
+
   function openListbox() {
     listbox.hidden = false;
     input.setAttribute("aria-expanded", "true");
+    updateClearBtn();
   }
   function closeListbox() {
     listbox.hidden = true;
     input.setAttribute("aria-expanded", "false");
     activeIndex = -1;
     input.removeAttribute("aria-activedescendant");
+    updateClearBtn();
   }
 
   function setActive(index) {
